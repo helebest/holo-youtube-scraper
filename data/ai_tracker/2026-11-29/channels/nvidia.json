@@ -20,9 +20,9 @@
       "published_at": "2026-11-28T17:03:54Z",
       "description": "Red Hat’s Chris Wright explains why transparency matters for AI security.\n\nCatch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
       "duration": "PT32S",
-      "view_count": 1206,
-      "like_count": 30,
-      "comment_count": 1,
+      "view_count": 3140,
+      "like_count": 96,
+      "comment_count": 5,
       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-11-27T18:06:08Z",
       "description": "Join Ian Buck, Justin Boitano, Kari Briski, and Rev Lebaredian for a look at what’s next in infrastructure, security, physical AI, open models, and agents.\n\nLive on December 1, starting at 2:00 PM ET.\n\nAdd to your calendar: https://nvda.ws/4ATNJSK",
       "duration": "PT31S",
-      "view_count": 3542,
-      "like_count": 99,
-      "comment_count": 10,
+      "view_count": 4164,
+      "like_count": 120,
+      "comment_count": 4,
       "url": "https://www.youtube.com/watch?v=sHWEMk0l2iU"
     },
     {
@@ -44,8 +44,8 @@
       "published_at": "2026-11-25T16:00:36Z",
       "description": "When principal software systems engineer Rez Nemati set out to scale Alpamayo, the famed pyramidal peak in the Peruvian Andes, he realized the mountain shares more than just a name with NVIDIA’s open ecosystem of reasoning vision-language-action AI models, simulation tools, and datasets for autonomous vehicles and robotaxis. \n\nBoth demand preparation, careful decisions, and layers of protection when the stakes are high. \n\nFollow his climb to explore the connection between mountain and machine.",
       "duration": "PT2M1S",
-      "view_count": 8081,
-      "like_count": 316,
+      "view_count": 8445,
+      "like_count": 331,
       "comment_count": 14,
       "url": "https://www.youtube.com/watch?v=5_peDo1mukg"
     },
@@ -56,8 +56,8 @@
       "published_at": "2026-11-24T16:37:31Z",
       "description": "Eli Lilly and Company’s mission hasn't changed: \"We try to turn science into healing for people around the world.\" \n\nHear how NVIDIA technologies are helping in that journey.",
       "duration": "PT49S",
-      "view_count": 10241,
-      "like_count": 142,
+      "view_count": 10403,
+      "like_count": 147,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=IArSmPMHQug"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-11-24T16:37:11Z",
       "description": "Chris Lesniewski, Associate VP of Enterprise Infrastructure Services at Eli Lilly and Company, explains how AI and NVIDIA technology help turn decades of data into \"an incredible scientific instrument that we can use to discover new medicines.\" \n\nLearn more about how our customers across industries have achieved AI breakthroughs with #NVIDIADGX:\nhttps://resources.nvidia.com/l/en-us-dgx-customer-use-cases/?ncid=so-yout-711500",
       "duration": "PT2M17S",
-      "view_count": 24688,
-      "like_count": 229,
+      "view_count": 25636,
+      "like_count": 238,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=z7tcQiyLK8E"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-11-28T22:30:48Z",
+    "generated_at": "2026-11-29T13:36:59Z",
     "count": 5
   }
 }
