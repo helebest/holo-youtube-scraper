@@ -20,9 +20,9 @@
       "published_at": "2026-11-29T21:13:27Z",
       "description": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.",
       "duration": "PT29S",
-      "view_count": 175,
-      "like_count": 12,
-      "comment_count": 24,
+      "view_count": 3456,
+      "like_count": 99,
+      "comment_count": 9,
       "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-11-28T17:03:54Z",
       "description": "Red Hat’s Chris Wright explains why transparency matters for AI security.\n\nCatch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
       "duration": "PT32S",
-      "view_count": 4258,
-      "like_count": 127,
-      "comment_count": 7,
+      "view_count": 5327,
+      "like_count": 158,
+      "comment_count": 8,
       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
     },
     {
@@ -44,8 +44,8 @@
       "published_at": "2026-11-27T18:06:08Z",
       "description": "Join Ian Buck, Justin Boitano, Kari Briski, and Rev Lebaredian for a look at what’s next in infrastructure, security, physical AI, open models, and agents.\n\nLive on December 1, starting at 2:00 PM ET.\n\nAdd to your calendar: https://nvda.ws/4ATNJSK",
       "duration": "PT31S",
-      "view_count": 4547,
-      "like_count": 133,
+      "view_count": 4949,
+      "like_count": 143,
       "comment_count": 4,
       "url": "https://www.youtube.com/watch?v=sHWEMk0l2iU"
     },
@@ -56,8 +56,8 @@
       "published_at": "2026-11-25T16:00:36Z",
       "description": "When principal software systems engineer Rez Nemati set out to scale Alpamayo, the famed pyramidal peak in the Peruvian Andes, he realized the mountain shares more than just a name with NVIDIA’s open ecosystem of reasoning vision-language-action AI models, simulation tools, and datasets for autonomous vehicles and robotaxis. \n\nBoth demand preparation, careful decisions, and layers of protection when the stakes are high. \n\nFollow his climb to explore the connection between mountain and machine.",
       "duration": "PT2M1S",
-      "view_count": 8617,
-      "like_count": 333,
+      "view_count": 8820,
+      "like_count": 338,
       "comment_count": 14,
       "url": "https://www.youtube.com/watch?v=5_peDo1mukg"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-11-24T16:37:31Z",
       "description": "Eli Lilly and Company’s mission hasn't changed: \"We try to turn science into healing for people around the world.\" \n\nHear how NVIDIA technologies are helping in that journey.",
       "duration": "PT49S",
-      "view_count": 10510,
-      "like_count": 149,
+      "view_count": 10644,
+      "like_count": 150,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=IArSmPMHQug"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-11-29T22:44:33Z",
+    "generated_at": "2026-11-30T15:51:10Z",
     "count": 5
   }
 }
