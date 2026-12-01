@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-01",
+  "result": [
+    {
+      "id": "k_T--WzwLic",
+      "title": "Will AI Prove the Human Mind Isn't Special? – Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-11-30T18:39:26Z",
+      "description": "",
+      "duration": "PT38S",
+      "view_count": 12222,
+      "like_count": 253,
+      "comment_count": 48,
+      "url": "https://www.youtube.com/watch?v=k_T--WzwLic"
+    },
+    {
+      "id": "jo_o7Z5_GWs",
+      "title": "Would an AI Proof of the Riemann Hypothesis Teach Us Anything? - Grant Sanderson",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-11-30T07:47:15Z",
+      "description": "When I interviewed Grant Sanderson in June, I asked him, if an AI (hypothetically) solves the Riemann hypothesis, how likely is it that this feat extends the human understanding of mathematics.",
+      "duration": "PT51S",
+      "view_count": 24507,
+      "like_count": 517,
+      "comment_count": 45,
+      "url": "https://www.youtube.com/watch?v=jo_o7Z5_GWs"
+    },
+    {
+      "id": "MM2nhUsAY0o",
+      "title": "The Real AI Danger Is Power, Not Different Values",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-11-29T20:49:26Z",
+      "description": "",
+      "duration": "PT1M8S",
+      "view_count": 34683,
+      "like_count": 805,
+      "comment_count": 71,
+      "url": "https://www.youtube.com/watch?v=MM2nhUsAY0o"
+    },
+    {
+      "id": "gN_3rAJqd2E",
+      "title": "AI Is Already Better Than the Median Economist",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-11-28T20:59:27Z",
+      "description": "",
+      "duration": "PT1M33S",
+      "view_count": 99363,
+      "like_count": 1595,
+      "comment_count": 294,
+      "url": "https://www.youtube.com/watch?v=gN_3rAJqd2E"
+    },
+    {
+      "id": "7YLqyt5lCXg",
+      "title": "AI Just Did a Decade of Math in a Month - Paul Christiano",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-11-27T22:53:12Z",
+      "description": "",
+      "duration": "PT1M27S",
+      "view_count": 47566,
+      "like_count": 827,
+      "comment_count": 63,
+      "url": "https://www.youtube.com/watch?v=7YLqyt5lCXg"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-01T07:03:05Z",
+    "count": 5
+  }
+}
