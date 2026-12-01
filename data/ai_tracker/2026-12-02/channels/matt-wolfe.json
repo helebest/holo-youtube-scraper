@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Matt Wolfe",
+    "tier": "news_tools",
+    "handle": "@mreflow",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UChpleBmo18P08aKCIgti38g"
+  },
+  "date": "2026-12-02",
+  "result": [
+    {
+      "id": "7URsZ4F9BNs",
+      "title": "3D Printing in OPEN SPACE?!",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-11-30T16:02:33Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\nResources From Today's Video:\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nTime Stamps:",
+      "duration": "PT1M49S",
+      "view_count": 40081,
+      "like_count": 1109,
+      "comment_count": 74,
+      "url": "https://www.youtube.com/watch?v=7URsZ4F9BNs"
+    },
+    {
+      "id": "gUlFwEG_lD0",
+      "title": "They're Making Robot Bees Now?",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-11-28T06:28:30Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\nMIT has engineered a tiny flying microrobot that weighs less than a paper clip and achieves independent flight. \n\nThis miniature robot flaps its wings 330 times per second using an onboard chip and three sensors to navigate without external cameras. It represents a significant jump in autonomous micro aerial vehicles, demonstrating how advanced robotics can function without being tethered to a motion capture system. \n\nEngineers and robotics enthusiasts will appreciate how this autonomous flying robot maintains stability while carrying its own brain. The hardware design shows how far we have come in creating insect-sized technology that can operate in the real world. \n\nThis breakthrough highlights the future of small-scale autonomous flight. Subscribe for weekly tech and robotics breakdowns, and let me know in the comments if you think these tiny bots will eventually be used for search and rescue.\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT1M1S",
+      "view_count": 13737,
+      "like_count": 444,
+      "comment_count": 28,
+      "url": "https://www.youtube.com/watch?v=gUlFwEG_lD0"
+    },
+    {
+      "id": "4omPdu3mAEE",
+      "title": "Get Your Uber Eats Via Drone",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-11-27T01:01:54Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\nResources From Today's Video:\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nTime Stamps:",
+      "duration": "PT1M2S",
+      "view_count": 17371,
+      "like_count": 526,
+      "comment_count": 55,
+      "url": "https://www.youtube.com/watch?v=4omPdu3mAEE"
+    },
+    {
+      "id": "BWpsNrkt6Z4",
+      "title": "I've never seen a drone do this...",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-11-25T16:37:45Z",
+      "description": "This shape-shifting drone can bend, bounce off walls, and squeeze through spaces other drones could never fit through!\n\n#ai #futuretech #artificialintelligence",
+      "duration": "PT1M15S",
+      "view_count": 12300,
+      "like_count": 424,
+      "comment_count": 18,
+      "url": "https://www.youtube.com/watch?v=BWpsNrkt6Z4"
+    },
+    {
+      "id": "PQYURWk9-w0",
+      "title": "Most futuristic helmet ever!",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-11-24T20:11:42Z",
+      "description": "This motorcycle helmet puts GPS directions right in your field of vision, like something straight out of a video game!\n\n#AI #futuretech",
+      "duration": "PT1M9S",
+      "view_count": 11626,
+      "like_count": 552,
+      "comment_count": 15,
+      "url": "https://www.youtube.com/watch?v=PQYURWk9-w0"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-01T22:53:50Z",
+    "count": 5
+  }
+}

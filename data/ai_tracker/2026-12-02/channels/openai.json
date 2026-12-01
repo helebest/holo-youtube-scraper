@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-02",
+  "result": [
+    {
+      "id": "LmvFi7__9fc",
+      "title": "Codex Cloud Updates",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-01T21:29:07Z",
+      "description": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
+      "duration": "PT1M35S",
+      "view_count": 2512,
+      "like_count": 178,
+      "comment_count": 19,
+      "url": "https://www.youtube.com/watch?v=LmvFi7__9fc"
+    },
+    {
+      "id": "rpBDJkxxut8",
+      "title": "Inside Quadrillion’s “research lab in a box”",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-01T20:14:44Z",
+      "description": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
+      "duration": "PT1M25S",
+      "view_count": 2558,
+      "like_count": 53,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=rpBDJkxxut8"
+    },
+    {
+      "id": "rO0NibB0lS4",
+      "title": "Hello from AWS re:Invent 👋",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-01T19:33:32Z",
+      "description": "A little of what we’ve been up to at AWS re:Invent. Come see us at booth #1012. \n\nhttps://openai.com/events/aws-reinvent/",
+      "duration": "PT17S",
+      "view_count": 1034,
+      "like_count": 48,
+      "comment_count": 2,
+      "url": "https://www.youtube.com/watch?v=rO0NibB0lS4"
+    },
+    {
+      "id": "JlOGuapN_5k",
+      "title": "Cooking with Codex: Ep. 2",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-01T19:24:18Z",
+      "description": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove.\n\nAlso covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol.\n\nThijs Simonian joins to show how he uses Astra and a few cameras to guide a robot arm as it paints a portrait of the grilled cheese.\n\nPlus, a showcase of community hardware projects, from a rover that picks up trash to a tabletop soccer game you play with your hands.",
+      "duration": "PT7M10S",
+      "view_count": 6235,
+      "like_count": 113,
+      "comment_count": 26,
+      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k"
+    },
+    {
+      "id": "S01Brt-Svdw",
+      "title": "4 years of ChatGPT",
+      "channel_title": "OpenAI",
+      "published_at": "2026-11-30T18:46:13Z",
+      "description": "",
+      "duration": "PT2M7S",
+      "view_count": 37951,
+      "like_count": 924,
+      "comment_count": 165,
+      "url": "https://www.youtube.com/watch?v=S01Brt-Svdw"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-01T22:53:48Z",
+    "count": 5
+  }
+}
