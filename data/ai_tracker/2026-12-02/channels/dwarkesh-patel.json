@@ -20,9 +20,9 @@
       "published_at": "2026-12-01T19:23:58Z",
       "description": "",
       "duration": "PT1M44S",
-      "view_count": 4660,
-      "like_count": 120,
-      "comment_count": 7,
+      "view_count": 21358,
+      "like_count": 457,
+      "comment_count": 45,
       "url": "https://www.youtube.com/watch?v=1n2Ia2WWM84"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-11-30T18:39:26Z",
       "description": "",
       "duration": "PT38S",
-      "view_count": 15203,
-      "like_count": 307,
-      "comment_count": 62,
+      "view_count": 16912,
+      "like_count": 341,
+      "comment_count": 76,
       "url": "https://www.youtube.com/watch?v=k_T--WzwLic"
     },
     {
@@ -44,9 +44,9 @@
       "published_at": "2026-11-30T07:47:15Z",
       "description": "When I interviewed Grant Sanderson in June, I asked him, if an AI (hypothetically) solves the Riemann hypothesis, how likely is it that this feat extends the human understanding of mathematics.",
       "duration": "PT51S",
-      "view_count": 26948,
-      "like_count": 541,
-      "comment_count": 45,
+      "view_count": 28881,
+      "like_count": 567,
+      "comment_count": 48,
       "url": "https://www.youtube.com/watch?v=jo_o7Z5_GWs"
     },
     {
@@ -56,9 +56,9 @@
       "published_at": "2026-11-29T20:49:26Z",
       "description": "",
       "duration": "PT1M8S",
-      "view_count": 37352,
-      "like_count": 846,
-      "comment_count": 77,
+      "view_count": 38186,
+      "like_count": 864,
+      "comment_count": 80,
       "url": "https://www.youtube.com/watch?v=MM2nhUsAY0o"
     },
     {
@@ -68,15 +68,15 @@
       "published_at": "2026-11-28T20:59:27Z",
       "description": "",
       "duration": "PT1M33S",
-      "view_count": 107615,
-      "like_count": 1701,
-      "comment_count": 313,
+      "view_count": 114100,
+      "like_count": 1785,
+      "comment_count": 329,
       "url": "https://www.youtube.com/watch?v=gN_3rAJqd2E"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-01T22:53:44Z",
+    "generated_at": "2026-12-02T13:58:24Z",
     "count": 5
   }
 }

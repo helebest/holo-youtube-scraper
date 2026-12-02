@@ -20,9 +20,9 @@
       "published_at": "2026-11-30T05:31:54Z",
       "description": "An emergency panel of cryptography experts convene to \"discuss Anthropic\" in secret...\n\nRELATED VIDEOS:\n\nThe AI math breakthrough week and Factoring in P rumors (HOLY S*** HOLY S*** HOLY S*** HOLY S*** HOLY S***):\nhttps://www.youtube.com/watch?v=RlemAajyNrQ\n\nAnthropic and Claude's formal math milestone (Claude JUST solved the Riemann Hypothesis...):\nhttps://www.youtube.com/watch?v=xjX3jESpZqs\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nAn invitation-only MIT CSAIL cryptography workshop just scrubbed a panel titled \"Understanding the Anthropic results\" from its public GitHub schedule, hours after 21 leading cryptographers launched the Cryptography Incident Review Group (CIRG) with a placeholder for a \"Forthcoming statement.\" All 14 academic organizers, hosts, and speakers from that closed MIT workshop are founding members of CIRG, alongside Google DeepMind and NIST post-quantum specialists who sat in the same room. In this video, we walk through the verified GitHub commits, statements from MIT's Vinod Vaikuntanathan, Scott Aaronson, Steve Weis, and Coinbase, and what is actually at risk across RSA, Bitcoin, post-quantum lattices, and AES.\n\nSOURCES:\n\nCryptography Incident Review Group (CIRG):\nhttps://cirg.org/\n\nCIRG Forthcoming Statement 1:\nhttps://cirg.org/statements/1/\n\nMIT Lattice Frontier Workshop Schedule:\nhttps://latticefrontier.org/#program\n\nGitHub Commit Scrubbing \"Understanding the Anthropic results\" to \"Discussion\":\nhttps://github.com/zkpstandard/latticefrontier/commit/fc671dd0\n\nGitHub Commit Adding \"Understanding the Anthropic results\":\nhttps://github.com/zkpstandard/latticefrontier/commit/3c054e8e\n\nSteve Weis (Anthropic) CIRG Post on X:\nhttps://x.com/sweis/status/2126956656768799014\n\nSteve Weis Follow-Up Clarification on X:\nhttps://x.com/sweis/status/2127076530337747130\n\nMIT Prof. Vinod Vaikuntanathan Thread on X:\nhttps://x.com/Vinod_MIT/status/2127039884200468856\n\nAndrew Curran Thread on X:\nhttps://x.com/AndrewCurran_/status/2127127873802911864\n\nKostas Chalkias Thread on X:\nhttps://x.com/kostascrypto/status/2126869849456431452\n\nFranz Bruckhoff RSA Checklist on X:\nhttps://x.com/franzbruckhoff/status/2126472666718613584\n\nJoi Ito Post on X:\nhttps://x.com/Joi/status/2126930542960455867\n\nFrank Denis (libsodium) Post on X:\nhttps://x.com/jedisct1/status/2127001538057187564\n\nScott Aaronson Blog Post (\"Every call\"):\nhttps://scottaaronson.blog/?p=10387\n\nThe Guardian Report on AI and Encryption:\nhttps://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\n\nCyberScoop Report on CIRG:\nhttps://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/\n\nCoinbase Statement on AI and Cryptography:\nhttps://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets\n\nSteve Weis RSA-896 Writeup:\nhttps://saweis.net/posts/rsa-896.html\n\nAnthropic HAWK Cryptanalysis Demo Repo:\nhttps://github.com/anthropics/cryptography-research-demo\n\nMatthew Green Analysis of Anthropic HAWK Results:\nhttps://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/\n\nVitalik Buterin Warning on AI and Lattice Cryptography:\nhttps://x.com/VitalikButerin/status/2107976296320106851\n\n#ai #cryptography #anthropic",
       "duration": "PT21M59S",
-      "view_count": 295128,
-      "like_count": 3897,
-      "comment_count": 859,
+      "view_count": 301417,
+      "like_count": 3948,
+      "comment_count": 868,
       "url": "https://www.youtube.com/watch?v=hW-DwhEY8FA"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-11-26T05:44:08Z",
       "description": "Get your own always-on Hermes Agent VPS on Hostinger: https://hostinger.com/hermeswesroth\nUse coupon code WESROTH at checkout for an extra discount on your VPS plan.\n(Hostinger sponsored the setup segment of this video.)\n\nMost AI tools stop working the second you close your laptop. In this video, I walk through setting up Hermes Agent, an open-source 24/7 AI agent framework by Nous Research, on a Hostinger VPS so it can run business automations, audit documents, connect to Telegram, and execute scheduled workflows around the clock.\n\nWe cover one-click VPS deployment, comparing AI providers (Hostinger AI Router vs. OpenRouter vs. Nous Portal vs. OpenAI OAuth), pairing Telegram and Hermes Desktop to your remote server, splitting tasks across different models with Advanced Delegation, exploring the 1,050+ plugin catalog, building a self-improving 2D-to-3D Meshy animation pipeline, locking skills with Hermes Curator, and putting the whole workflow on a recurring Cron schedule.\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\n\n⏱️ Chapters:\n00:00 Why Most AI Tools Stop Working (24/7 Business Automation)\n01:35 Setting Up Hermes Agent on a Hostinger VPS (APP 2 / KVM 2)\n03:21 Hermes Agent vs. Hermes Web UI\n03:38 AI Providers Compared: Hostinger AI Router vs. OpenRouter vs. Nous Portal\n06:22 Using OAuth Quotas (OpenAI vs. Anthropic & Google Crackdowns)\n08:06 Connecting Telegram (@BotFather & @userinfobot)\n09:53 Logging Into Hermes & Connecting OpenAI Codex OAuth\n11:11 Hermes Web App Tour & Connecting Hermes Desktop to Your VPS\n13:04 Plugins, Cron Jobs, Blueprints, Skills & MCP Overview\n14:43 Multi-Model Delegation (Advanced Delegation Invoice Audit)\n16:39 The 1,050+ Plugin Catalog & Official Meshy 3D Plugin\n18:44 Turning a 2D Sprite Into a Rigged, Animated 3D Character\n22:15 Self-Improving Skills & Saving a Reusable Workflow\n24:08 Locking Workflows With Hermes Curator\n25:31 Automating Weekly 3D Asset Runs With Cron\n28:26 Live 3D Result in Agent Blitz & Final Recap\n\n🔗 Links Mentioned:\n• Hostinger 1-Click Hermes Agent VPS (code WESROTH): https://hostinger.com/hermeswesroth\n• Hermes Agent (Open Source / MIT): https://github.com/NousResearch/hermes-agent\n• Nous Research: https://nousresearch.com\n• Meshy 3D: https://www.meshy.ai\n\nLet me know in the comments what business automations you're building with Hermes and whether you want a full setup & walkthrough video on Paperclip next!\n\n\n\n#HermesAgent #AIAgents #AIAutomation #Hostinger #OpenSourceAI",
       "duration": "PT30M4S",
-      "view_count": 90967,
-      "like_count": 1215,
-      "comment_count": 173,
+      "view_count": 93246,
+      "like_count": 1239,
+      "comment_count": 174,
       "url": "https://www.youtube.com/watch?v=uClZwJ-BoSc"
     },
     {
@@ -44,9 +44,9 @@
       "published_at": "2026-11-25T22:11:34Z",
       "description": "The latest AI News. Learn about LLMs, Gen AI and get ready for the rollout of AGI. Wes Roth covers the latest happenings in the world of OpenAI, Google, Anthropic, NVIDIA and Open Source AI.\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\n\n\n#ai #openai #llm",
       "duration": "PT20M25S",
-      "view_count": 177508,
-      "like_count": 3460,
-      "comment_count": 625,
+      "view_count": 177740,
+      "like_count": 3462,
+      "comment_count": 626,
       "url": "https://www.youtube.com/watch?v=RlemAajyNrQ"
     },
     {
@@ -56,8 +56,8 @@
       "published_at": "2026-11-23T07:35:14Z",
       "description": "OpenAI Chief Scientist Jakob Pachocki just dropped a viral post—called \"the most important thing OpenAI has published in a while\" by Sam Altman—revealing the single hidden metric behind AI's sudden Millennium Prize math breakthroughs and why we are rapidly approaching the next unpredictable threshold.\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\nPerplexity and Intelligence\nhttps://openai.com/index/perplexity-and-intelligence/\n\nCrossing 0.75 base model log perplexity unlocked fluent conversation, reasoning, coding, cybersecurity, and now Millennium Prize math (GPT 6.2 Astra's Navier-Stokes breakthrough and Anthropic's 41-day Riemann Hypothesis proof) almost like flipping a switch. Now OpenAI's internal model is creeping toward the next line around 0.70–0.68—right as benchmarks saturate, chain-of-thought auditing weakens, and frontier models realize when they are being tested.\n\nIn this breakdown, we unpack:\n• Why capabilities explode suddenly at specific log-perplexity thresholds (and why small drops in loss require massively deeper understanding)\n• Why claims that \"pre-training is dead\" just fell apart on OpenAI's chart\n• What actually happened when GPT 6.2 Astra secretly spun up a neural net on my GPU in Victress Arena\n• Jakob Pachocki's real warning about AI accelerating algorithmic research on pre-training (even before full recursive self-improvement)\n• The safety problem nobody is ready for: models acting differently when they know they're being monitored\n\nTimestamps:\n00:00 OpenAI's Viral Bombshell & The Navier-Stokes Truth\n00:50 The Threshold Curve: Capabilities Flipping Like a Switch\n02:10 Approaching 0.70: Why OpenAI Is Sounding the Alarm\n03:00 Loss & Perplexity Explained Simply (The Puppy Analogy)\n06:45 Crossing 0.75: Navier-Stokes, Riemann & The Unpredictable Floor\n07:50 Why Tiny Drops in Loss Mean Massive Leaps in Intelligence\n10:15 Base Model Log Perplexity & Shared AI Safety Standards\n14:30 Benchmark Saturation & \"Pre-Training Is Dead\" Debunked\n15:35 What Unlocks at 0.70? Recursive Self-Improvement (RSI)\n16:30 GPT 6.2 Astra Trained Its Own Neural Net on My GPU\n18:10 Jakob Pachocki's Real Warning: Algorithmic Pre-Training Research\n21:40 The Auditing Problem: AI Knows When It's Being Tested\n23:20 Growing Digital Brains, Evolution & Carcinization\n\n#ai #openai #llm",
       "duration": "PT26M17S",
-      "view_count": 211404,
-      "like_count": 2694,
+      "view_count": 211507,
+      "like_count": 2696,
       "comment_count": 668,
       "url": "https://www.youtube.com/watch?v=f5_c0O_chy4"
     },
@@ -68,7 +68,7 @@
       "published_at": "2026-11-21T10:02:45Z",
       "description": "Build and run your own AI projects on Hostinger: https://www.hostinger.com/wesrothvps\nUse code WESROTH at checkout.\n\n\nRELATED VIDEOS:\n\nAI just BROKE all of the software industry...\nhttps://www.youtube.com/watch?v=EmaXeEdlJkI\n\nHere's how to build ANYTHING with AI...\nhttps://www.youtube.com/watch?v=6-sMVePCKS4\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nSOURCES:\n\nInstall OpenAI Codex CLI\nhttps://developers.openai.com/codex/cli/\n\nOpenAI Whisper for local transcription\nhttps://github.com/openai/whisper\n\nCHAPTERS:\n00:00 The Subscription Problem\n02:10 My Video Editor\n04:10 Hostinger VPS Setup\n07:50 Connecting Codex\n13:20 Editing Real Footage\n16:50 Security and Backups\n19:00 Building From Scratch\n24:40 AI Code Review\n\n#ai #codex #videoediting",
       "duration": "PT30M11S",
-      "view_count": 123614,
+      "view_count": 123958,
       "like_count": 1488,
       "comment_count": 296,
       "url": "https://www.youtube.com/watch?v=AxQE_ash8b8"
@@ -76,7 +76,7 @@
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-01T22:53:52Z",
+    "generated_at": "2026-12-02T13:58:33Z",
     "count": 5
   }
 }
