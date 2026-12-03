@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-04",
+  "result": [
+    {
+      "id": "QJC_-z-UkeU",
+      "title": "Finding real vulnerabilities with NightFalcon: Intuit + OpenAI",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-03T14:03:53Z",
+      "description": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed.\n\nHear from Intuit’s Erick Lee about NightFalcon, an AI-powered security-review system built by Intuit and OpenAI to investigate potential vulnerabilities across complex workflows.",
+      "duration": "PT36S",
+      "view_count": 713,
+      "like_count": 15,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=QJC_-z-UkeU"
+    },
+    {
+      "id": "hAIsY_z8Z28",
+      "title": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-03T14:01:35Z",
+      "description": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed.\n\nNightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and guide remediation across complex workflows.\n\nHear from Erick Lee, Vice President of Cybersecurity at Intuit, about the team’s work with OpenAI and what it means for security review.\n\nRead the full story: http://openai.com/business/customer-stories/intuit",
+      "duration": "PT1M6S",
+      "view_count": 332,
+      "like_count": 32,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=hAIsY_z8Z28"
+    },
+    {
+      "id": "UXA68zWpO3M",
+      "title": "An underrated way to use ChatGPT: Bringing VFX ideas to life",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-03T14:00:06Z",
+      "description": "VFX artist Zahra Hussain shares how she uses ChatGPT to help with visual effects to bring her creative ideas to life.\n\nYT: @zarooza",
+      "duration": "PT21S",
+      "view_count": 1117,
+      "like_count": 45,
+      "comment_count": 2,
+      "url": "https://www.youtube.com/watch?v=UXA68zWpO3M"
+    },
+    {
+      "id": "4WYkWDsXSRI",
+      "title": "One more round of ideas | OpenAI at AWS re:Invent",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-03T02:47:25Z",
+      "description": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/",
+      "duration": "PT16S",
+      "view_count": 1836,
+      "like_count": 51,
+      "comment_count": 5,
+      "url": "https://www.youtube.com/watch?v=4WYkWDsXSRI"
+    },
+    {
+      "id": "RF7Tv4AF4tU",
+      "title": "Building Pico Cam with Codex",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-03T01:06:40Z",
+      "description": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch.\n\nSarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/\nSoon’s post: https://x.com/soontiago/status/2115511010794823936\n\nChapters\n00:00  Meet Soon, the creator of Pico Cam\n00:25  Take a photo, add stickers and save it in Apple Wallet\n01:20  Why Soon chose Codex\n02:07  Why the viewfinder is so small\n03:19  A camera shaped like a beer can\n04:20  Recording a guitar pedal for the shutter sound\n05:30  Making filter clicks from a comb\n06:34  Deciding when to release the app\n07:29  Switching to an ultrawide lens\n08:55  Using the Action button and Live Activities\n10:01  Showing Codex a bug with a second phone",
+      "duration": "PT11M13S",
+      "view_count": 18470,
+      "like_count": 177,
+      "comment_count": 13,
+      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-03T18:18:27Z",
+    "count": 5
+  }
+}
