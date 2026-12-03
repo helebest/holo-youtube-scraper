@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-03",
+  "result": [
+    {
+      "id": "4WYkWDsXSRI",
+      "title": "One more round of ideas | OpenAI at AWS re:Invent",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-03T02:47:25Z",
+      "description": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/",
+      "duration": "PT16S",
+      "view_count": 277,
+      "like_count": 6,
+      "comment_count": 5,
+      "url": "https://www.youtube.com/watch?v=4WYkWDsXSRI"
+    },
+    {
+      "id": "RF7Tv4AF4tU",
+      "title": "Building Pico Cam with Codex",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-03T01:06:40Z",
+      "description": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch.\n\nSarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/\nSoon’s post: https://x.com/soontiago/status/2115511010794823936\n\nChapters\n00:00  Meet Soon, the creator of Pico Cam\n00:25  Take a photo, add stickers and save it in Apple Wallet\n01:20  Why Soon chose Codex\n02:07  Why the viewfinder is so small\n03:19  A camera shaped like a beer can\n04:20  Recording a guitar pedal for the shutter sound\n05:30  Making filter clicks from a comb\n06:34  Deciding when to release the app\n07:29  Switching to an ultrawide lens\n08:55  Using the Action button and Live Activities\n10:01  Showing Codex a bug with a second phone",
+      "duration": "PT11M13S",
+      "view_count": 2794,
+      "like_count": 62,
+      "comment_count": 10,
+      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU"
+    },
+    {
+      "id": "oAZtaKR4Ws4",
+      "title": "Inside Quadrillion’s “research lab in a box”",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-02T23:49:37Z",
+      "description": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
+      "duration": "PT1M25S",
+      "view_count": 2688,
+      "like_count": 43,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4"
+    },
+    {
+      "id": "NXDwvNO4_HI",
+      "title": "Unleash your creativity with Codex",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-02T20:42:54Z",
+      "description": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. \n\nIn this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
+      "duration": "PT7M15S",
+      "view_count": 23661,
+      "like_count": 366,
+      "comment_count": 36,
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI"
+    },
+    {
+      "id": "psqFjxfPap0",
+      "title": "Meet your dot in ChatGPT | Will",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-02T20:17:07Z",
+      "description": "Will’s dot takes on software builds and code reviews, helping him bring ideas to life without spending his whole day at a screen.",
+      "duration": "PT1M17S",
+      "view_count": 15353,
+      "like_count": 257,
+      "comment_count": 31,
+      "url": "https://www.youtube.com/watch?v=psqFjxfPap0"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-03T04:01:38Z",
+    "count": 5
+  }
+}
