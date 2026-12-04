@@ -20,9 +20,9 @@
       "published_at": "2026-12-02T16:35:32Z",
       "description": "Jensen Huang stopped by #NVIDIAGTC in Washington, D.C., and chatted with Ian Buck about Kyber Galaxy, our new platform for computing in orbit.",
       "duration": "PT54S",
-      "view_count": 38665,
-      "like_count": 1177,
-      "comment_count": 132,
+      "view_count": 45359,
+      "like_count": 1222,
+      "comment_count": 139,
       "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI"
     },
     {
@@ -32,8 +32,8 @@
       "published_at": "2026-12-01T22:30:34Z",
       "description": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI.\n\nJoin us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustrializing America with physical AI.\n\nFeatured sessions:\n\n• NVIDIA’s Full-Stack Platform: Accelerating U.S. Innovation, Industry, and Economic Growth — Ian Buck\n• Building Trust in the Age of Agents — Justin Boitano\n• Own Your Intelligence: From Open Models to Agents — Kari Briski\n• Reindustrializing America With Physical AI — Rev Lebaredian\n\nExplore the Spotlight Sessions:\nhttps://www.nvidia.com/gtc/dc/spotlight-sessions/\n\n#nvidiagtc \n\n0:00 Introduction\n4:06 NVIDIA’s Full-Stack Platform: Accelerating U.S. Innovation, Industry, and Economic Growth \n59:56 Building Trust in the Age of Agents \n1:44:10 Own Your Intelligence: From Open Models to Agents\n2:32:16 Reindustrializing America With Physical AI",
       "duration": "PT3H23M11S",
-      "view_count": 1943734,
-      "like_count": 1138,
+      "view_count": 2764185,
+      "like_count": 1322,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=RqZM1E16sDc"
     },
@@ -44,8 +44,8 @@
       "published_at": "2026-12-01T22:06:26Z",
       "description": "Explore the technologies powering the next wave of industrial and physical AI.\n\nNVIDIA accelerated computing and CUDA-X libraries bring together simulation, robotics, and autonomous systems, helping developers turn breakthroughs in science and engineering into real-world applications.\n\nExplore CUDA-X libraries: https://www.nvidia.com/en-us/technologies/cuda-x",
       "duration": "PT3M",
-      "view_count": 22831,
-      "like_count": 302,
+      "view_count": 24287,
+      "like_count": 316,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=aW-ehZLLXQY"
     },
@@ -56,8 +56,8 @@
       "published_at": "2026-12-01T21:31:34Z",
       "description": "America’s manufacturing comeback spans chip fabrication, component production, system assembly, and factories that produce intelligence. See how NVIDIA and its partners are helping build this ecosystem and create new opportunities for American workers.\n\nFrom a revived auto plant in Shreveport, Louisiana, to new manufacturing facilities across the country, explore the people and technologies driving America’s industrial expansion. Engineers use NVIDIA Omniverse to design and test factories as digital twins before construction begins. Electricians, steelworkers, carpenters, and technicians bring them to life—laying the foundation for new businesses, scientific discovery, and the next industrial revolution.\n\nLearn more about America’s manufacturing comeback: https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
       "duration": "PT2M25S",
-      "view_count": 11000,
-      "like_count": 182,
+      "view_count": 11566,
+      "like_count": 197,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=25I8ht0uqmg"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-12-01T21:12:04Z",
       "description": "See how Synopsys, Danaher, and Rockwell Automation use super agents powered by NVIDIA Agent Toolkit to put enterprise expertise to work.\n\nFrom turning circuit schematics into verified layouts to studying how water bear proteins survive radiation and testing industrial control code in digital twins, these agents tackle specialized work in chip design, scientific discovery, and manufacturing. Explore how domain-specialized models, expert knowledge, accelerated tools, a secure runtime, and a harness that learns from agent traces help companies build and improve super agents.\n\nExplore Specialized Super Agents: https://www.nvidia.com/en-us/ai/nemoclaw",
       "duration": "PT2M13S",
-      "view_count": 7552,
-      "like_count": 82,
+      "view_count": 7785,
+      "like_count": 80,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=_2VmshgnBWQ"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-03T18:18:26Z",
+    "generated_at": "2026-12-04T05:23:19Z",
     "count": 5
   }
 }
