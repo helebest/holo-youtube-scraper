@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-05",
+  "result": [
+    {
+      "id": "ESTdF_XFAYM",
+      "title": "Say the US Wins the AI Race. Then What?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-04T19:26:00Z",
+      "description": "",
+      "duration": "PT1M41S",
+      "view_count": 4756,
+      "like_count": 184,
+      "comment_count": 34,
+      "url": "https://www.youtube.com/watch?v=ESTdF_XFAYM"
+    },
+    {
+      "id": "21nNieRNHdI",
+      "title": "How Would AI Actually Take Over the World?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-03T21:13:33Z",
+      "description": "",
+      "duration": "PT1M58S",
+      "view_count": 23144,
+      "like_count": 774,
+      "comment_count": 109,
+      "url": "https://www.youtube.com/watch?v=21nNieRNHdI"
+    },
+    {
+      "id": "t6p1rKll2BM",
+      "title": "Why do so many people still doubt AI? - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-02T21:52:02Z",
+      "description": "",
+      "duration": "PT1M8S",
+      "view_count": 41960,
+      "like_count": 849,
+      "comment_count": 176,
+      "url": "https://www.youtube.com/watch?v=t6p1rKll2BM"
+    },
+    {
+      "id": "f-D4266zN_U",
+      "title": "Mr. Amodei, tear down this wall",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-02T19:25:15Z",
+      "description": "Read the essay here: https://www.dwarkesh.com/p/no-internal-external-gap\n\n(00:00:00) – Too dangerous for the public, too dangerous for RSI\n(00:04:02) – By default, the gap between the best internal and external models will increase\n(00:06:55) – The real world is the only alignment eval we have\n(00:11:28) – The public can't wake up to models it never sees\n(00:14:51) – Labs should be utilities, not everything companies\n(00:20:47) – Guaranteed access to superintelligence lowers the stakes of the race\n(00:22:27) – Labs can unilaterally close the internal-external gap\n(00:23:45) – Lawmakers should encourage, not block, deployment\n\nMusic by @tomfoxcatalog",
+      "duration": "PT24M41S",
+      "view_count": 239707,
+      "like_count": 4706,
+      "comment_count": 723,
+      "url": "https://www.youtube.com/watch?v=f-D4266zN_U"
+    },
+    {
+      "id": "1n2Ia2WWM84",
+      "title": "Why AI Will Speed Up AI Research",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-01T19:23:58Z",
+      "description": "",
+      "duration": "PT1M44S",
+      "view_count": 32125,
+      "like_count": 613,
+      "comment_count": 66,
+      "url": "https://www.youtube.com/watch?v=1n2Ia2WWM84"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-04T23:21:07Z",
+    "count": 5
+  }
+}
