@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-06",
+  "result": [
+    {
+      "id": "q89YH3uDUY8",
+      "title": "The Programming Language That Verified the Riemann Proof - Adam Marblestone",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-05T21:30:30Z",
+      "description": "",
+      "duration": "PT1M26S",
+      "view_count": 903,
+      "like_count": 44,
+      "comment_count": 10,
+      "url": "https://www.youtube.com/watch?v=q89YH3uDUY8"
+    },
+    {
+      "id": "mBu_db35RcI",
+      "title": "The two ways we could lose control to AI - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-05T20:01:08Z",
+      "description": "",
+      "duration": "PT1M25S",
+      "view_count": 2813,
+      "like_count": 100,
+      "comment_count": 13,
+      "url": "https://www.youtube.com/watch?v=mBu_db35RcI"
+    },
+    {
+      "id": "ESTdF_XFAYM",
+      "title": "Say the US Wins the AI Race. Then What?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-04T19:26:00Z",
+      "description": "",
+      "duration": "PT1M41S",
+      "view_count": 15446,
+      "like_count": 478,
+      "comment_count": 62,
+      "url": "https://www.youtube.com/watch?v=ESTdF_XFAYM"
+    },
+    {
+      "id": "21nNieRNHdI",
+      "title": "How Would AI Actually Take Over the World?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-03T21:13:33Z",
+      "description": "",
+      "duration": "PT1M58S",
+      "view_count": 42995,
+      "like_count": 1178,
+      "comment_count": 180,
+      "url": "https://www.youtube.com/watch?v=21nNieRNHdI"
+    },
+    {
+      "id": "t6p1rKll2BM",
+      "title": "Why do so many people still doubt AI? - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-02T21:52:02Z",
+      "description": "",
+      "duration": "PT1M8S",
+      "view_count": 45455,
+      "like_count": 910,
+      "comment_count": 182,
+      "url": "https://www.youtube.com/watch?v=t6p1rKll2BM"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-05T22:43:52Z",
+    "count": 5
+  }
+}
