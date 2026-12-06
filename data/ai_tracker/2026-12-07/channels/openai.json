@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-07",
+  "result": [
+    {
+      "id": "v_8JKG3rwQc",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T22:31:42Z",
+      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing.\n\nWith OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entrepreneurs who rely on it to build and grow their businesses.\n\nRead the full story: https://openai.com/business/customer-stories/godaddy/",
+      "duration": "PT30S",
+      "view_count": 3038,
+      "like_count": 44,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc"
+    },
+    {
+      "id": "HyOg_PdrvGg",
+      "title": "Getting started with dots",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T18:00:05Z",
+      "description": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention.\n\nIn this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand off your first task.\n\nYou can reach your dot in ChatGPT on web, desktop, and mobile. And protip, users in the U.S., Canada, and Mexico can reach their dot through iMessage or RCS on Android.\n\nGet started with your dot in ChatGPT: https://chatgpt.com/dots/?utm_source=youtube&utm_medium=organic_social&utm_campaign=getting_started_dots&utm_content=description",
+      "duration": "PT5M16S",
+      "view_count": 269141,
+      "like_count": 3706,
+      "comment_count": 303,
+      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg"
+    },
+    {
+      "id": "82q_tzFR-BI",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T16:00:37Z",
+      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing.\n\nWith OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entrepreneurs who rely on it to build and grow their businesses.\n\nRead the full story: https://openai.com/business/customer-stories/godaddy/",
+      "duration": "PT53S",
+      "view_count": 11193,
+      "like_count": 50,
+      "comment_count": 3,
+      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI"
+    },
+    {
+      "id": "la8wDFOcAbM",
+      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T07:00:38Z",
+      "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to choose who can use your Site and who can edit it.\n\n00:00 A game and a shared shopping list\n00:40 Collecting design requests\n00:57 Database and file storage\n01:25 Sign in with ChatGPT\n01:54 Sharing on a personal plan\n02:51 Workspace viewers and editors",
+      "duration": "PT3M27S",
+      "view_count": 8095,
+      "like_count": 116,
+      "comment_count": 10,
+      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM"
+    },
+    {
+      "id": "Y0TCFh57s2A",
+      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T07:00:26Z",
+      "description": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we show you how to connect your own Slack account and review the message before you post it.\n\n00:00 How plugins work with Sites\n00:39 Build a dashboard with connected tools\n01:27 Schedule dashboard updates\n02:01 A visitor’s Slack connection\n02:39 Gmail drafts from a template",
+      "duration": "PT3M16S",
+      "view_count": 6038,
+      "like_count": 86,
+      "comment_count": 5,
+      "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-06T22:50:05Z",
+    "count": 5
+  }
+}

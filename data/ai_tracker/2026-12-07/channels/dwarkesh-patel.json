@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-07",
+  "result": [
+    {
+      "id": "msX_xrSKo0Y",
+      "title": "Pausing AI now probably won't help alignment - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-06T18:56:48Z",
+      "description": "",
+      "duration": "PT1M6S",
+      "view_count": 4803,
+      "like_count": 147,
+      "comment_count": 9,
+      "url": "https://www.youtube.com/watch?v=msX_xrSKo0Y"
+    },
+    {
+      "id": "q89YH3uDUY8",
+      "title": "The Programming Language That Verified the Riemann Proof - Adam Marblestone",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-05T21:30:30Z",
+      "description": "",
+      "duration": "PT1M26S",
+      "view_count": 30957,
+      "like_count": 1093,
+      "comment_count": 56,
+      "url": "https://www.youtube.com/watch?v=q89YH3uDUY8"
+    },
+    {
+      "id": "mBu_db35RcI",
+      "title": "The two ways we could lose control to AI - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-05T20:01:08Z",
+      "description": "",
+      "duration": "PT1M25S",
+      "view_count": 14465,
+      "like_count": 431,
+      "comment_count": 47,
+      "url": "https://www.youtube.com/watch?v=mBu_db35RcI"
+    },
+    {
+      "id": "ESTdF_XFAYM",
+      "title": "Say the US Wins the AI Race. Then What?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-04T19:26:00Z",
+      "description": "",
+      "duration": "PT1M41S",
+      "view_count": 17003,
+      "like_count": 518,
+      "comment_count": 64,
+      "url": "https://www.youtube.com/watch?v=ESTdF_XFAYM"
+    },
+    {
+      "id": "21nNieRNHdI",
+      "title": "How Would AI Actually Take Over the World?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-03T21:13:33Z",
+      "description": "",
+      "duration": "PT1M58S",
+      "view_count": 53899,
+      "like_count": 1372,
+      "comment_count": 203,
+      "url": "https://www.youtube.com/watch?v=21nNieRNHdI"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-06T22:50:02Z",
+    "count": 5
+  }
+}
