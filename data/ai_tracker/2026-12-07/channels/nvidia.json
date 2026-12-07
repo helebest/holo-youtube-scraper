@@ -20,9 +20,9 @@
       "published_at": "2026-12-05T16:05:36Z",
       "description": "Here’s how that went. 🤖☕",
       "duration": "PT1M",
-      "view_count": 5579,
-      "like_count": 160,
-      "comment_count": 13,
+      "view_count": 7510,
+      "like_count": 204,
+      "comment_count": 15,
       "url": "https://www.youtube.com/watch?v=L9gUT4N1Duk"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-12-02T16:35:32Z",
       "description": "Jensen Huang stopped by #NVIDIAGTC in Washington, D.C., and chatted with Ian Buck about Kyber Galaxy, our new platform for computing in orbit.",
       "duration": "PT54S",
-      "view_count": 64277,
-      "like_count": 1401,
-      "comment_count": 154,
+      "view_count": 66065,
+      "like_count": 1453,
+      "comment_count": 157,
       "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI"
     },
     {
@@ -44,8 +44,8 @@
       "published_at": "2026-12-01T22:30:34Z",
       "description": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI.\n\nJoin us for four Spotlight Sessions exploring the NVIDIA AI platform and ecosystem, building trust in agents, and reindustrializing America with physical AI.\n\nFeatured sessions:\n\n• NVIDIA’s Full-Stack Platform: Accelerating U.S. Innovation, Industry, and Economic Growth — Ian Buck\n• Building Trust in the Age of Agents — Justin Boitano\n• Own Your Intelligence: From Open Models to Agents — Kari Briski\n• Reindustrializing America With Physical AI — Rev Lebaredian\n\nExplore the Spotlight Sessions:\nhttps://www.nvidia.com/gtc/dc/spotlight-sessions/\n\n#nvidiagtc \n\n0:00 Introduction\n4:06 NVIDIA’s Full-Stack Platform: Accelerating U.S. Innovation, Industry, and Economic Growth \n59:56 Building Trust in the Age of Agents \n1:44:10 Own Your Intelligence: From Open Models to Agents\n2:32:16 Reindustrializing America With Physical AI",
       "duration": "PT3H23M11S",
-      "view_count": 17369774,
-      "like_count": 3306,
+      "view_count": 19988391,
+      "like_count": 3721,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=RqZM1E16sDc"
     },
@@ -56,8 +56,8 @@
       "published_at": "2026-12-01T22:06:26Z",
       "description": "Explore the technologies powering the next wave of industrial and physical AI.\n\nNVIDIA accelerated computing and CUDA-X libraries bring together simulation, robotics, and autonomous systems, helping developers turn breakthroughs in science and engineering into real-world applications.\n\nExplore CUDA-X libraries: https://www.nvidia.com/en-us/technologies/cuda-x",
       "duration": "PT3M",
-      "view_count": 29183,
-      "like_count": 366,
+      "view_count": 30306,
+      "like_count": 375,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=aW-ehZLLXQY"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-12-01T21:31:34Z",
       "description": "America’s manufacturing comeback spans chip fabrication, component production, system assembly, and factories that produce intelligence. See how NVIDIA and its partners are helping build this ecosystem and create new opportunities for American workers.\n\nFrom a revived auto plant in Shreveport, Louisiana, to new manufacturing facilities across the country, explore the people and technologies driving America’s industrial expansion. Engineers use NVIDIA Omniverse to design and test factories as digital twins before construction begins. Electricians, steelworkers, carpenters, and technicians bring them to life—laying the foundation for new businesses, scientific discovery, and the next industrial revolution.\n\nLearn more about America’s manufacturing comeback: https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
       "duration": "PT2M25S",
-      "view_count": 13784,
-      "like_count": 252,
+      "view_count": 14165,
+      "like_count": 257,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=25I8ht0uqmg"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-06T22:50:05Z",
+    "generated_at": "2026-12-07T15:50:20Z",
     "count": 5
   }
 }
