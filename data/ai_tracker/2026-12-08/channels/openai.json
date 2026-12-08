@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-08",
+  "result": [
+    {
+      "id": "rS0mS78XcGY",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-07T20:26:37Z",
+      "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use.\n\nCo-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They found smart professionals spending their time on human copy-paste.\n\nIn this Startup Spotlight, hear what changed when their agents could complete longer workflows, and why insurance’s “last mile” is everything.",
+      "duration": "PT1M26S",
+      "view_count": 8315,
+      "like_count": 85,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
+    },
+    {
+      "id": "v_8JKG3rwQc",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T22:31:42Z",
+      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing.\n\nWith OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entrepreneurs who rely on it to build and grow their businesses.\n\nRead the full story: https://openai.com/business/customer-stories/godaddy/",
+      "duration": "PT30S",
+      "view_count": 3678,
+      "like_count": 56,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc"
+    },
+    {
+      "id": "HyOg_PdrvGg",
+      "title": "Getting started with dots",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T18:00:05Z",
+      "description": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention.\n\nIn this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand off your first task.\n\nYou can reach your dot in ChatGPT on web, desktop, and mobile. And protip, users in the U.S., Canada, and Mexico can reach their dot through iMessage or RCS on Android.\n\nGet started with your dot in ChatGPT: https://chatgpt.com/dots/?utm_source=youtube&utm_medium=organic_social&utm_campaign=getting_started_dots&utm_content=description",
+      "duration": "PT5M16S",
+      "view_count": 333924,
+      "like_count": 4282,
+      "comment_count": 336,
+      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg"
+    },
+    {
+      "id": "82q_tzFR-BI",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T16:00:37Z",
+      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing.\n\nWith OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entrepreneurs who rely on it to build and grow their businesses.\n\nRead the full story: https://openai.com/business/customer-stories/godaddy/",
+      "duration": "PT53S",
+      "view_count": 12357,
+      "like_count": 58,
+      "comment_count": 3,
+      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI"
+    },
+    {
+      "id": "la8wDFOcAbM",
+      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-04T07:00:38Z",
+      "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to choose who can use your Site and who can edit it.\n\n00:00 A game and a shared shopping list\n00:40 Collecting design requests\n00:57 Database and file storage\n01:25 Sign in with ChatGPT\n01:54 Sharing on a personal plan\n02:51 Workspace viewers and editors",
+      "duration": "PT3M27S",
+      "view_count": 8924,
+      "like_count": 130,
+      "comment_count": 10,
+      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-08T05:12:35Z",
+    "count": 5
+  }
+}
