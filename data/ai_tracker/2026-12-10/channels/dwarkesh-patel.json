@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-10",
+  "result": [
+    {
+      "id": "lF3RKmMJhHI",
+      "title": "AI Labs Are Hiding Their Best Models to Build Better Ones",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-09T16:00:15Z",
+      "description": "",
+      "duration": "PT57S",
+      "view_count": 1858,
+      "like_count": 85,
+      "comment_count": 14,
+      "url": "https://www.youtube.com/watch?v=lF3RKmMJhHI"
+    },
+    {
+      "id": "2EyvKdkSy0M",
+      "title": "AI Labs Are Hiding How Powerful Their Models Really Are",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-07T19:52:08Z",
+      "description": "",
+      "duration": "PT1M2S",
+      "view_count": 120003,
+      "like_count": 2007,
+      "comment_count": 240,
+      "url": "https://www.youtube.com/watch?v=2EyvKdkSy0M"
+    },
+    {
+      "id": "msX_xrSKo0Y",
+      "title": "Pausing AI now probably won't help alignment - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-06T18:56:48Z",
+      "description": "",
+      "duration": "PT1M6S",
+      "view_count": 17422,
+      "like_count": 383,
+      "comment_count": 22,
+      "url": "https://www.youtube.com/watch?v=msX_xrSKo0Y"
+    },
+    {
+      "id": "q89YH3uDUY8",
+      "title": "The Programming Language That Verified the Riemann Proof - Adam Marblestone",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-05T21:30:30Z",
+      "description": "",
+      "duration": "PT1M26S",
+      "view_count": 44908,
+      "like_count": 1355,
+      "comment_count": 73,
+      "url": "https://www.youtube.com/watch?v=q89YH3uDUY8"
+    },
+    {
+      "id": "mBu_db35RcI",
+      "title": "The two ways we could lose control to AI - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-05T20:01:08Z",
+      "description": "",
+      "duration": "PT1M25S",
+      "view_count": 17535,
+      "like_count": 489,
+      "comment_count": 55,
+      "url": "https://www.youtube.com/watch?v=mBu_db35RcI"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-09T18:05:35Z",
+    "count": 5
+  }
+}
