@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-09",
+  "result": [
+    {
+      "id": "5dsbNngehvs",
+      "title": "Now available: ChatGPT for Real Estate",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-08T23:25:27Z",
+      "description": "Just listed 🏡: ChatGPT for Real Estate.\n\nHere’s what our new Real Estate Agent plugin and partner plugins can help you do:\n\n- Build personalized home search sites\n- Draft buyer follow-ups with Cloze and Follow Up Boss\n- Virtually stage rooms with Pedra and QuickStage\n- Build closing checklists from Docusign and BoldTrail BackOffice \n- Create marketing materials with Adobe and Canva\n\nTake busywork off your plate so you can spend more time with clients: https://chatgpt.com/plugins/plugins_6b0e1de3428c8191968e3b99cd999547",
+      "duration": "PT1M6S",
+      "view_count": 5439,
+      "like_count": 209,
+      "comment_count": 23,
+      "url": "https://www.youtube.com/watch?v=5dsbNngehvs"
+    },
+    {
+      "id": "xs5EmF0Wg_g",
+      "title": "How Sierra used Codex to test 100+ pull requests",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-08T18:38:59Z",
+      "description": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it.\n\nAllen explains how Codex agents wrote pull requests in parallel and how he had Codex test each one in a browser. Before rolling out 80 permissions across Sierra, he could see which scenarios Codex had checked.\n\nRead Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+      "duration": "PT1M18S",
+      "view_count": 8379,
+      "like_count": 96,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g"
+    },
+    {
+      "id": "jMTZpXBFiaw",
+      "title": "How Sierra built role-based access control in 2 days with Codex",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-08T18:37:36Z",
+      "description": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex.\n\nRead Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+      "duration": "PT31S",
+      "view_count": 1125,
+      "like_count": 29,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=jMTZpXBFiaw"
+    },
+    {
+      "id": "bZEEQGVNAdA",
+      "title": "How ChatGPT saved my wedding",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-08T15:42:57Z",
+      "description": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites.\n\nLearn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/",
+      "duration": "PT52S",
+      "view_count": 2177,
+      "like_count": 56,
+      "comment_count": 4,
+      "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA"
+    },
+    {
+      "id": "rS0mS78XcGY",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-07T20:26:37Z",
+      "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use.\n\nCo-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They found smart professionals spending their time on human copy-paste.\n\nIn this Startup Spotlight, hear what changed when their agents could complete longer workflows, and why insurance’s “last mile” is everything.",
+      "duration": "PT1M26S",
+      "view_count": 15169,
+      "like_count": 116,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-09T01:57:04Z",
+    "count": 5
+  }
+}

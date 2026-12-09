@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Google",
+    "tier": "tier3_official",
+    "handle": "@google",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA"
+  },
+  "date": "2026-12-09",
+  "result": [
+    {
+      "id": "JCR6OzPjFsI",
+      "title": "POV: You’re spending the holidays in a haunted castle 🕯️",
+      "channel_title": "Google",
+      "published_at": "2026-12-04T16:59:43Z",
+      "description": "Whether you’re decorating, gifting, or hosting, Search has you covered.\n\n#HolidayDecor #HolidaySeason #GoogleSearch",
+      "duration": "PT13S",
+      "view_count": 14999,
+      "like_count": 506,
+      "comment_count": 83,
+      "url": "https://www.youtube.com/watch?v=JCR6OzPjFsI"
+    },
+    {
+      "id": "LT1VOFzSLxo",
+      "title": "Are we measuring what really matters? | Prof. Dame Diane Coyle & Fabien Curto Millet",
+      "channel_title": "Google",
+      "published_at": "2026-12-03T20:00:21Z",
+      "description": "How do you measure productivity in the age of AI? Traditional economic metrics like GDP were built for the 20th century, missing the true economic impact of AI and digital tools.\n\nIn this episode of Dialogues, Google’s Chief Economist Fabien Curto Millet and Cambridge University economist Professor Dame Diane Coyle discuss the new Google 's AI & Economy ATLAS V1.0 (Activity, Task, Landscape, and Adoption Study) project– the most comprehensive look to date at how real people are using AI at scale.\n\nThey examine how artificial intelligence is changing work and labor economics to reveal what AI means for productivity both at home and at work, and for the future of our economy.\n\nChapters\n00:00 - Introductions\n00:40 - GDP and economic measurement\n03:13 - AI diffusion \n05:05 - Project ATLAS\n07:03 - Jevons paradox and AI\n07:55 - Economic value of household activities\n08:41 - AI use cases\n13:28 - Questions worth exploring\n15:43 - Importance of relationships\n17:22 - The role of economists \n\nExplore More\nWatch the full Dialogues series: https://www.youtube.com/playlist?list=PL590L5WQmH8f8ID51T0_9JkWpeL9Dcb-S\nLearn more about ATLAS: https://ai.google/economy/atlas/\n\nAbout Dialogues\nDialogues is a series that connects global leaders, thinkers, and historians to discuss the ideas shaping technology, culture, and society.\n\nAbout the Guests \n• Fabien Curto Millet is the Chief Economist at Google, leading economic research on technology, productivity, and artificial intelligence\n\n• Professor Dame Diane Coyle is the Bennett Professor of Public Policy at the Bennett School of Public Policy, University of Cambridge, and a member of Google’s AI & Economy Academic Advisory Group.\n\n#AI #Economics #GoogleATLAS #TechTrends #Productivity\n\n\nSubscribe to our Channel: https://www.youtube.com/google\nFind us on X: https://twitter.com/google\nWatch us on TikTok: https://tiktok.com/@google\nFollow us on Instagram: https://www.instagram.com/google\nJoin us on Facebook: https://www.facebook.com/Google",
+      "duration": "PT19M2S",
+      "view_count": 141025,
+      "like_count": 233,
+      "comment_count": 28,
+      "url": "https://www.youtube.com/watch?v=LT1VOFzSLxo"
+    },
+    {
+      "id": "0zDPquLAT2I",
+      "title": "Holiday cheer has reached the search bar ✨",
+      "channel_title": "Google",
+      "published_at": "2026-12-01T22:55:59Z",
+      "description": "Visit Google for an extra festive #GoogleDoodle ✨",
+      "duration": "PT12S",
+      "view_count": 27175,
+      "like_count": 1285,
+      "comment_count": 138,
+      "url": "https://www.youtube.com/watch?v=0zDPquLAT2I"
+    },
+    {
+      "id": "8AHYLrvxuSw",
+      "title": "Fifty years, zero skips 🎶",
+      "channel_title": "Google",
+      "published_at": "2026-11-26T03:00:17Z",
+      "description": "One of the most iconic bands in history – and they’re just getting started. Drop your #1 track in the comments👇 @U2official",
+      "duration": "PT31S",
+      "view_count": 46243,
+      "like_count": 948,
+      "comment_count": 82,
+      "url": "https://www.youtube.com/watch?v=8AHYLrvxuSw"
+    },
+    {
+      "id": "oAruxERyZOc",
+      "title": "Good food. Great friends  🍽️",
+      "channel_title": "Google",
+      "published_at": "2026-11-25T16:59:54Z",
+      "description": "Head over to the search bar and grab a plate with Snoopy and Woodstock. #GoogleDoodle \n\n🎶 \"Linus and Lucy\" from \"A Charlie Brown Thanksgiving\" Vince Guaraldi, courtesy of Lee Mendelson Film Productions Inc.",
+      "duration": "PT24S",
+      "view_count": 27039,
+      "like_count": 811,
+      "comment_count": 55,
+      "url": "https://www.youtube.com/watch?v=oAruxERyZOc"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-09T01:57:05Z",
+    "count": 5
+  }
+}
