@@ -14,14 +14,50 @@
   "date": "2026-12-10",
   "result": [
     {
+      "id": "zWJG0_u9ClU",
+      "title": "Driving Mission Impact in Government With Accelerated Computing",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-10T00:36:20Z",
+      "description": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs shape choices about data, models, infrastructure, security, and deployment, and what it takes to scale trusted AI across agencies.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT40M59S",
+      "view_count": 2338,
+      "like_count": 18,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU"
+    },
+    {
+      "id": "7af1WflDD2U",
+      "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-09T22:18:23Z",
+      "description": "See what it takes to make a million GPUs work as one AI factory. This GTC Washington, D.C. Spotlight Session covers how to design compute and networking together, how co-packaged optics can improve power efficiency and resiliency, and which metrics show whether the network is keeping GPUs productive.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT48M45S",
+      "view_count": 4519,
+      "like_count": 53,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=7af1WflDD2U"
+    },
+    {
+      "id": "-bVgfKB3t-g",
+      "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-09T20:36:14Z",
+      "description": "See how AI can give clinicians more time with patients, help extend specialist care to rural and underserved communities, and speed up the search for new medicines. This GTC Washington, D.C. Spotlight Session explores where AI can help address rising costs, workforce shortages, and gaps in access.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT38M34S",
+      "view_count": 5210,
+      "like_count": 85,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=-bVgfKB3t-g"
+    },
+    {
       "id": "wPoXRWqbUe4",
       "title": "How to Use AI to Accelerate Quantum Computing",
       "channel_title": "NVIDIA",
       "published_at": "2026-12-09T17:30:50Z",
       "description": "Get the latest on NVIDIA quantum computing and the broader quantum ecosystem. This GTC Washington, D.C. Spotlight Session looks at progress in quantum error correction and what it will take to move toward fault-tolerant quantum computing.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT40M31S",
-      "view_count": 184,
-      "like_count": 30,
+      "view_count": 5753,
+      "like_count": 76,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=wPoXRWqbUe4"
     },
@@ -32,51 +68,15 @@
       "published_at": "2026-12-09T16:41:34Z",
       "description": "Boltz’s Gabriele Corso joins the NVIDIA AI Podcast for a conversation on AI-driven molecular design and open science.\n\nExplore a perspective on bringing molecular AI into research workflows and helping scientists choose what to test next.",
       "duration": "PT44S",
-      "view_count": 156,
-      "like_count": 4,
+      "view_count": 1293,
+      "like_count": 27,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=1gU7bYJtAag"
-    },
-    {
-      "id": "T7MbX0Lcnrc",
-      "title": "Advancing Autonomous Vehicle Safety with NVIDIA Halos",
-      "channel_title": "NVIDIA",
-      "published_at": "2026-12-09T16:33:33Z",
-      "description": "Autonomous vehicles earn trust one mile at a time, and no single company gets there alone. It takes collaboration across the industry: automakers, independent assessors, fleet operators, and technology providers. We asked four leaders across the AV ecosystem what it takes to make autonomy safe.\n\nHear from:\nAlwin Bakkenes, Head of Software Engineering, Volvo Cars\nThomas Quernheim, Senior Vice President, Mobility Engineering & Homologation, TÜV Rheinland\nTino Schulze, Vice President, Automated Driving & Software Solutions, dSPACE\nCharlotte Eisner, Head of Commercialisation and Corporate Partnerships, Autonomous Driving, Bolt\n\nRead more about NVIDIA Halos ➡️ https://www.nvidia.com/en-us/ai-trust-center/halos/autonomous-vehicles",
-      "duration": "PT2M43S",
-      "view_count": 446,
-      "like_count": 59,
-      "comment_count": 0,
-      "url": "https://www.youtube.com/watch?v=T7MbX0Lcnrc"
-    },
-    {
-      "id": "dZ47mLPSqGY",
-      "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
-      "channel_title": "NVIDIA",
-      "published_at": "2026-12-09T16:15:32Z",
-      "description": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical trials, how protein-folding models work, and why we might one day do the clinical trials on the model itself.\n\n 0:00 Why drug discovery takes so long\n 2:08 How Boltz started, from AlphaFold to open source\n 5:21 How protein-folding models work\n 8:39 Could AI shorten the path to market?\n 10:19 Fine-tuning open models on pharma data\n 13:32 Boltz's platform and agents\n 16:34 Compute as the bottleneck\n 20:13 What AI means for everyday health\n 22:34 What's next for Boltz\n 23:52 How to get started with Boltz\n\nMore from the NVIDIA AI Podcast: https://open.spotify.com/show/4TB4pnynaiZ6YHoKmyVN0L?si=595d63d0dcc44276\nFollow on Spotify: https://open.spotify.com/show/4TB4pnynaiZ6YHoKmyVN0L\nFollow on Apple Podcasts: https://podcasts.apple.com/us/podcast/nvidia-ai-podcast/id1186480811",
-      "duration": "PT24M47S",
-      "view_count": 154,
-      "like_count": 25,
-      "comment_count": 0,
-      "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY"
-    },
-    {
-      "id": "rlro5E4qhkw",
-      "title": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
-      "channel_title": "NVIDIA",
-      "published_at": "2026-12-08T17:54:40Z",
-      "description": "“RTX Spark is the first system where I don’t have to compromise.”\n\nGerardo uses on-device AI to turn his family's ideas into personalized bedtime stories, all on the same laptop he takes on the road for work and gaming.\n\nLearn more about RTX Spark: https://www.nvidia.com/en-us/products/rtx-spark/",
-      "duration": "PT1M29S",
-      "view_count": 10040,
-      "like_count": 103,
-      "comment_count": 0,
-      "url": "https://www.youtube.com/watch?v=rlro5E4qhkw"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-09T18:05:38Z",
+    "generated_at": "2026-12-10T06:18:31Z",
     "count": 5
   }
 }
