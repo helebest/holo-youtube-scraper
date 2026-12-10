@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "NVIDIA",
+    "tier": "tier3_official",
+    "handle": "@NVIDIA",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCHuiy8bXnmK5nisYHUd1J5g"
+  },
+  "date": "2026-12-11",
+  "result": [
+    {
+      "id": "aR-FiR0kMeQ",
+      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-10T18:45:59Z",
+      "description": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC Washington, D.C. panel explores how researchers, government, and industry can adapt open models to local needs and help people make better-informed decisions.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT41M8S",
+      "view_count": 175,
+      "like_count": 29,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
+    },
+    {
+      "id": "zWJG0_u9ClU",
+      "title": "Driving Mission Impact in Government With Accelerated Computing",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-10T00:36:20Z",
+      "description": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs shape choices about data, models, infrastructure, security, and deployment, and what it takes to scale trusted AI across agencies.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT40M59S",
+      "view_count": 5889,
+      "like_count": 33,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU"
+    },
+    {
+      "id": "7af1WflDD2U",
+      "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-09T22:18:23Z",
+      "description": "See what it takes to make a million GPUs work as one AI factory. This GTC Washington, D.C. Spotlight Session covers how to design compute and networking together, how co-packaged optics can improve power efficiency and resiliency, and which metrics show whether the network is keeping GPUs productive.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT48M45S",
+      "view_count": 8146,
+      "like_count": 79,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=7af1WflDD2U"
+    },
+    {
+      "id": "-bVgfKB3t-g",
+      "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-09T20:36:14Z",
+      "description": "See how AI can give clinicians more time with patients, help extend specialist care to rural and underserved communities, and speed up the search for new medicines. This GTC Washington, D.C. Spotlight Session explores where AI can help address rising costs, workforce shortages, and gaps in access.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT38M34S",
+      "view_count": 7153,
+      "like_count": 102,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=-bVgfKB3t-g"
+    },
+    {
+      "id": "wPoXRWqbUe4",
+      "title": "How to Use AI to Accelerate Quantum Computing",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-09T17:30:50Z",
+      "description": "Get the latest on NVIDIA quantum computing and the broader quantum ecosystem. This GTC Washington, D.C. Spotlight Session looks at progress in quantum error correction and what it will take to move toward fault-tolerant quantum computing.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT40M31S",
+      "view_count": 6970,
+      "like_count": 92,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=wPoXRWqbUe4"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-10T19:55:39Z",
+    "count": 5
+  }
+}

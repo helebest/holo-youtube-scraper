@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "TED",
+    "tier": "tier1_forum",
+    "handle": "@TED",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCAuUUnT6oDeKwE6v1NGQxug"
+  },
+  "date": "2026-12-11",
+  "result": [
+    {
+      "id": "oVWem9yjsLY",
+      "title": "Your Phone Is Disgusting. Here’s How to Clean It | Lotti Tajouri | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-10T16:00:32Z",
+      "description": "What’s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there’s a gaping hole in our hygiene routine. We scrub our hands clean, then reach right for the phone — a warm, humid and mobile home for bacteria and viruses. He explores the unnervingly vibrant microbial world living on your phone and shows how you can keep this “third hand” clean. (Recorded at TEDxBrisbane on April 24, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/lottitajouri\n\nhttps://youtu.be/oVWem9yjsLY\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Science",
+      "duration": "PT14M21S",
+      "view_count": 14201,
+      "like_count": 169,
+      "comment_count": 14,
+      "url": "https://www.youtube.com/watch?v=oVWem9yjsLY"
+    },
+    {
+      "id": "oTupgrHS4GU",
+      "title": "What You Hear When You Stop Talking | John Lloyd | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-10T16:00:23Z",
+      "description": "Scientists have estimated how many colors we can see and how many scents we can smell … but director John Lloyd can't find anyone who has counted how many sounds we can hear. Drawing on a legendary career in radio, film and TV, he makes a funny case for paying closer attention to sound — and for listening more than you talk. (Plus: find out why almost every frog noise you hear in movies sounds the same.) (Recorded at TED2026 on April 15, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/johnlloyd\n\nhttps://youtu.be/oTupgrHS4GU\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Film",
+      "duration": "PT9M41S",
+      "view_count": 8760,
+      "like_count": 98,
+      "comment_count": 5,
+      "url": "https://www.youtube.com/watch?v=oTupgrHS4GU"
+    },
+    {
+      "id": "6OaNijVeeE4",
+      "title": "Can love really be unconditional? #TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-09T00:00:02Z",
+      "description": "Check out the full episode of @cornerpiecepod here https://link.mgln.ai/nHLHg8",
+      "duration": "PT1M4S",
+      "view_count": 12228,
+      "like_count": 340,
+      "comment_count": 17,
+      "url": "https://www.youtube.com/watch?v=6OaNijVeeE4"
+    },
+    {
+      "id": "kNRkTGH8vR0",
+      "title": "This 5-year-old has some burning questions about solar power for environmentalist Bill McKibben!",
+      "channel_title": "TED",
+      "published_at": "2026-12-08T16:30:01Z",
+      "description": "Author and environmentalist Bill McKibben sits down with three curious kids to answer a big question: Can the sun power everything? Together they explore how solar power became the cheapest energy source ever, how batteries keep the lights on after dark and why we’re all better off with a world that runs on sunshine instead of fire. (This episode is part of Actually Possible, where experts and kids explore how a better future is actually possible. This series is made with TED Countdown, an initiative to champion and accelerate solutions to the climate crisis.)",
+      "duration": "PT53S",
+      "view_count": 11199,
+      "like_count": 223,
+      "comment_count": 20,
+      "url": "https://www.youtube.com/watch?v=kNRkTGH8vR0"
+    },
+    {
+      "id": "K3XG7ndEq74",
+      "title": "Can the Sun Power Your Entire Life? | Actually Possible | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-08T16:00:28Z",
+      "description": "Author and environmentalist Bill McKibben sits down with three curious kids to answer a big question: Can the sun power everything? Together they explore how solar power became the cheapest energy source ever, how batteries keep the lights on after dark and why we’re all better off with a world that runs on sunshine instead of fire. (This episode is part of Actually Possible, where experts and kids explore how a better future is actually possible. This series is made with TED Countdown, an initiative to champion and accelerate solutions to the climate crisis.)\n\nWatch Bill's TED Talk: https://youtu.be/9LTGzEzDat0\n\n0:00 - Actually Possible: Experts + Kids Explore a Better Future\n0:58 - The sun is a secret superpower\n2:41 - What if the sun isn't shining?\n4:39 - Our history with fossil fuels \n7:41- Sooo, why aren't we using sola for everythingr?\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nhttps://go.ted.com/billmckibben2026\nhttps://youtu.be/K3XG7ndEq74\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #SolarPower",
+      "duration": "PT9M14S",
+      "view_count": 67566,
+      "like_count": 330,
+      "comment_count": 25,
+      "url": "https://www.youtube.com/watch?v=K3XG7ndEq74"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-10T19:55:37Z",
+    "count": 5
+  }
+}

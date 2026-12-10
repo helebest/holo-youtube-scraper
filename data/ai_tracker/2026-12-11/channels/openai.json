@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-11",
+  "result": [
+    {
+      "id": "yMjaeaVdmm8",
+      "title": "You & Dot",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-10T19:07:27Z",
+      "description": "Meet your dot in ChatGPT— it can help you with just about anything.\n\nAvailable now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
+      "duration": "PT1M1S",
+      "view_count": 1804,
+      "like_count": 167,
+      "comment_count": 25,
+      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8"
+    },
+    {
+      "id": "2JThQ9PPw7s",
+      "title": "Getting started with ChatGPT Space",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-10T17:00:02Z",
+      "description": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and presentations with ChatGPT and invite others to work on them with you.\n\nIn this video, we’ll show you how to create your first page from scratch or from an existing chat, edit it with ChatGPT, and invite others to collaborate. We’ll also cover how to use connected apps to keep your page up to date automatically.\n\nGet started with ChatGPT Space: https://chatgpt.com/space?utm_source=youtube&utm_medium=organic_social&utm_campaign=getting_started_space&utm_content=description",
+      "duration": "PT3M27S",
+      "view_count": 7303,
+      "like_count": 230,
+      "comment_count": 17,
+      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s"
+    },
+    {
+      "id": "8Goad9DKtM0",
+      "title": "Build decision workflows with Decisions API",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-09T21:33:10Z",
+      "description": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests.\n\nTry the Decisions Playground: https://platform.openai.com/decisions\nRead the guide: https://developers.openai.com/api/docs/guides/decisions",
+      "duration": "PT1M9S",
+      "view_count": 19339,
+      "like_count": 235,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0"
+    },
+    {
+      "id": "Inf8K0wTALQ",
+      "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-09T18:14:05Z",
+      "description": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents like Codex to build an app, then bring it to Netlify to run it and share it with the world. Watch full video here: https://youtu.be/q3b7xJ_6svY",
+      "duration": "PT24S",
+      "view_count": 3397,
+      "like_count": 80,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=Inf8K0wTALQ"
+    },
+    {
+      "id": "q3b7xJ_6svY",
+      "title": "How coding agents like Codex are expanding Netlify’s audience",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-09T18:10:59Z",
+      "description": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day.\n\nNetlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million professional developers to billions of people.",
+      "duration": "PT1M22S",
+      "view_count": 11552,
+      "like_count": 86,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-10T19:55:40Z",
+    "count": 5
+  }
+}
