@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Marques Brownlee",
+    "tier": "tier2_consumer",
+    "handle": "@mkbhd",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCBJycsmduvYEL83R_U4JriQ"
+  },
+  "date": "2026-12-12",
+  "result": [
+    {
+      "id": "E-LHnS-93Do",
+      "title": "10Gbps!",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-09T19:40:07Z",
+      "description": "MKBHQ Internet",
+      "duration": "PT1M33S",
+      "view_count": 1543477,
+      "like_count": 54194,
+      "comment_count": 1477,
+      "url": "https://www.youtube.com/watch?v=E-LHnS-93Do"
+    },
+    {
+      "id": "m4sSThxGQL4",
+      "title": "Is Motorola... Back?",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-06T20:48:09Z",
+      "description": "Out of nowhere, Moto Signature 27 is literally one of the best phones of the year.\n\nGet your last-minute Holiday shopping done with Best Buy at https://creatorlink.shop/4jXyrqT\n\n(Affiliate Link) Motorola Series 27: https://geni.us/rofwD\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\nPhone provided by Motorola for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+      "duration": "PT15M17S",
+      "view_count": 8143150,
+      "like_count": 101455,
+      "comment_count": 6328,
+      "url": "https://www.youtube.com/watch?v=m4sSThxGQL4"
+    },
+    {
+      "id": "0PFOp-3L1mE",
+      "title": "YouTube Recap 2026 #YouTubePartner",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-01T15:13:28Z",
+      "description": "I hope they do this every year #YouTubeRecap",
+      "duration": "PT45S",
+      "view_count": 681226,
+      "like_count": 18154,
+      "comment_count": 566,
+      "url": "https://www.youtube.com/watch?v=0PFOp-3L1mE"
+    },
+    {
+      "id": "ZvqYNSnsIDY",
+      "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-11-27T18:06:02Z",
+      "description": "Welcome to MKBHQ!\n\nFor the desk mat and hiring forms soon: http://twitter.com/MKBHD\n\nLearn more about Synology at https://sy.to/lcpkt\nGet connected with AT&T Business Internet for fast and reliable internet at https://bit.ly/4zKj89d\nSet up your own network with Unifi at https://geni.us/Z7nULc\nBest Buy won’t be beat with home appliances. Check out their prices and selection at https://geni.us/BWj9\nCheck out the Wahoo Fitness gear at https://geni.us/fRiG0s\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD\n\n0:00 Intro\n0:55 Storage and guest spaces\n5:17 Rec area and kitchen\n6:43 Gym\n10:12 Robot room and workshop\n11:50 Shooting rooms\n14:03 Editing Rooms\n16:35 Podcast Studio\n17:49 Gear Room\n18:38 Shooting and top down rooms\n21:12 Storage and Internet\n24:29 The bullpen\n26:36 Meeting rooms and creative corner\n29:18 Outro",
+      "duration": "PT30M22S",
+      "view_count": 5260799,
+      "like_count": 123432,
+      "comment_count": 10517,
+      "url": "https://www.youtube.com/watch?v=ZvqYNSnsIDY"
+    },
+    {
+      "id": "-Cd_JmKG1SM",
+      "title": "I've Been Keeping This A Secret",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-11-25T18:32:40Z",
+      "description": "The biggest project I've ever done\n\nGet dbrand’s Black Friday’s deals at https://dbrand.com/shop/black-friday\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+      "duration": "PT17M31S",
+      "view_count": 4584352,
+      "like_count": 105520,
+      "comment_count": 5375,
+      "url": "https://www.youtube.com/watch?v=-Cd_JmKG1SM"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-11T21:07:00Z",
+    "count": 5
+  }
+}

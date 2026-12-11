@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-12",
+  "result": [
+    {
+      "id": "zuZvZBu6YiA",
+      "title": "Would it really be that bad if AI replaced us? - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-11T16:30:35Z",
+      "description": "",
+      "duration": "PT1M14S",
+      "view_count": 7136,
+      "like_count": 195,
+      "comment_count": 43,
+      "url": "https://www.youtube.com/watch?v=zuZvZBu6YiA"
+    },
+    {
+      "id": "QGT3zR8XKfg",
+      "title": "The Fix for the AI Race: Make Losing Less Scary",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-10T19:18:37Z",
+      "description": "",
+      "duration": "PT1M21S",
+      "view_count": 44923,
+      "like_count": 1303,
+      "comment_count": 115,
+      "url": "https://www.youtube.com/watch?v=QGT3zR8XKfg"
+    },
+    {
+      "id": "lF3RKmMJhHI",
+      "title": "AI Labs Are Hiding Their Best Models to Build Better Ones",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-09T16:00:15Z",
+      "description": "",
+      "duration": "PT57S",
+      "view_count": 31177,
+      "like_count": 756,
+      "comment_count": 64,
+      "url": "https://www.youtube.com/watch?v=lF3RKmMJhHI"
+    },
+    {
+      "id": "2EyvKdkSy0M",
+      "title": "AI Labs Are Hiding How Powerful Their Models Really Are",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-07T19:52:08Z",
+      "description": "",
+      "duration": "PT1M2S",
+      "view_count": 146986,
+      "like_count": 2365,
+      "comment_count": 264,
+      "url": "https://www.youtube.com/watch?v=2EyvKdkSy0M"
+    },
+    {
+      "id": "msX_xrSKo0Y",
+      "title": "Pausing AI now probably won't help alignment - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-06T18:56:48Z",
+      "description": "",
+      "duration": "PT1M6S",
+      "view_count": 19078,
+      "like_count": 406,
+      "comment_count": 23,
+      "url": "https://www.youtube.com/watch?v=msX_xrSKo0Y"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-11T21:06:57Z",
+    "count": 5
+  }
+}
