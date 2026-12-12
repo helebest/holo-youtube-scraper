@@ -14,15 +14,51 @@
   "date": "2026-12-12",
   "result": [
     {
+      "id": "jgPRijtENYI",
+      "title": "GPT-6.3 Astra at work",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-11T22:21:53Z",
+      "description": "Meet GPT-6.3 Astra, our most powerful model yet.\n\nFrom turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work.\n\nOn Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per task.\n\nLearn more at https://openai.com/index/introducing-gpt-6-3-astra/",
+      "duration": "PT26S",
+      "view_count": 69613,
+      "like_count": 1166,
+      "comment_count": 98,
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
+    },
+    {
+      "id": "w8gtRpm40QA",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-11T21:26:27Z",
+      "description": "“I have not seen a model do that before.”\n\nAnton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough instead.\n\nWatch Anton share his “holy moly” moment and his first impressions of GPT-6.3 Astra.\n\nExplore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
+      "duration": "PT41S",
+      "view_count": 20070,
+      "like_count": 209,
+      "comment_count": 11,
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA"
+    },
+    {
+      "id": "DGDYHz6j2-8",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-11T21:07:55Z",
+      "description": "What will you build now that your projects can see and hear?\n\nGPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API.\n\nAstra can understand how speech, sound, and motion fit together over time.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+      "duration": "PT2M31S",
+      "view_count": 60716,
+      "like_count": 1394,
+      "comment_count": 96,
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
+    },
+    {
       "id": "i-dwTuumiPA",
-      "title": "This video was made by GPT-6.3 Astra",
+      "title": "GPT-6.3 Astra made this entire video",
       "channel_title": "OpenAI",
       "published_at": "2026-12-11T19:26:15Z",
       "description": "GPT-6.3 Astra is all you need. It made this entire video.\n\nIt’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a site where people will see it.\n\nGPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you’re on Plus, Pro, or Business, you get 3× the usage you had with GPT-6.2 Astra on the same plan.\n\nWe can’t wait to see what you create ✨\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT1M17S",
-      "view_count": 5289,
-      "like_count": 1664,
-      "comment_count": 248,
+      "view_count": 243324,
+      "like_count": 4806,
+      "comment_count": 411,
       "url": "https://www.youtube.com/watch?v=i-dwTuumiPA"
     },
     {
@@ -32,51 +68,15 @@
       "published_at": "2026-12-11T19:22:27Z",
       "description": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. \n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT1M15S",
-      "view_count": 5637,
-      "like_count": 584,
-      "comment_count": 49,
+      "view_count": 62478,
+      "like_count": 1088,
+      "comment_count": 77,
       "url": "https://www.youtube.com/watch?v=0WppbTW8nb4"
-    },
-    {
-      "id": "DqJv5m-Tr6s",
-      "title": "Introducing GPT-6.3 Astra",
-      "channel_title": "OpenAI",
-      "published_at": "2026-12-11T18:59:32Z",
-      "description": "GPT-6.3 Astra is building things end to end no model could complete before.\n\nIncluding this video.\n\nIt advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
-      "duration": "PT2M10S",
-      "view_count": 51399,
-      "like_count": 9112,
-      "comment_count": 1153,
-      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
-    },
-    {
-      "id": "bh7FcWQdr7A",
-      "title": "Breaking world records with ChatGPT",
-      "channel_title": "OpenAI",
-      "published_at": "2026-12-11T15:14:45Z",
-      "description": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go.\n\nHis first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing to a beat and gradually picking up the pace.\n\nJoshua kept at it. And what once seemed impossible became 453 punches in one minute — and three world records.",
-      "duration": "PT2M17S",
-      "view_count": 12484,
-      "like_count": 241,
-      "comment_count": 22,
-      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A"
-    },
-    {
-      "id": "yMjaeaVdmm8",
-      "title": "You & Dot",
-      "channel_title": "OpenAI",
-      "published_at": "2026-12-10T19:07:27Z",
-      "description": "Meet your dot in ChatGPT— it can help you with just about anything.\n\nAvailable now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
-      "duration": "PT1M1S",
-      "view_count": 51221,
-      "like_count": 958,
-      "comment_count": 103,
-      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-11T21:07:01Z",
+    "generated_at": "2026-12-12T08:16:58Z",
     "count": 5
   }
 }

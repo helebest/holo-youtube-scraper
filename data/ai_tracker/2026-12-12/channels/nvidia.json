@@ -20,8 +20,8 @@
       "published_at": "2026-12-11T20:30:17Z",
       "description": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT39M44S",
-      "view_count": 124,
-      "like_count": 25,
+      "view_count": 4561,
+      "like_count": 67,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
     },
@@ -32,8 +32,8 @@
       "published_at": "2026-12-10T18:45:59Z",
       "description": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC Washington, D.C. panel explores how researchers, government, and industry can adapt open models to local needs and help people make better-informed decisions.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT41M8S",
-      "view_count": 6093,
-      "like_count": 56,
+      "view_count": 6675,
+      "like_count": 59,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
     },
@@ -44,8 +44,8 @@
       "published_at": "2026-12-10T00:36:20Z",
       "description": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs shape choices about data, models, infrastructure, security, and deployment, and what it takes to scale trusted AI across agencies.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT40M59S",
-      "view_count": 7311,
-      "like_count": 33,
+      "view_count": 7483,
+      "like_count": 34,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU"
     },
@@ -56,8 +56,8 @@
       "published_at": "2026-12-09T22:18:23Z",
       "description": "See what it takes to make a million GPUs work as one AI factory. This GTC Washington, D.C. Spotlight Session covers how to design compute and networking together, how co-packaged optics can improve power efficiency and resiliency, and which metrics show whether the network is keeping GPUs productive.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT48M45S",
-      "view_count": 9882,
-      "like_count": 103,
+      "view_count": 10353,
+      "like_count": 109,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=7af1WflDD2U"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-12-09T20:36:14Z",
       "description": "See how AI can give clinicians more time with patients, help extend specialist care to rural and underserved communities, and speed up the search for new medicines. This GTC Washington, D.C. Spotlight Session explores where AI can help address rising costs, workforce shortages, and gaps in access.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT38M34S",
-      "view_count": 8109,
-      "like_count": 116,
+      "view_count": 8260,
+      "like_count": 118,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=-bVgfKB3t-g"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-11T21:07:00Z",
+    "generated_at": "2026-12-12T08:16:58Z",
     "count": 5
   }
 }
