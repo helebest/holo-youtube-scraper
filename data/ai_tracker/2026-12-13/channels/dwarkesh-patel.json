@@ -14,15 +14,27 @@
   "date": "2026-12-13",
   "result": [
     {
+      "id": "HcaejOboGlk",
+      "title": "AI labs shouldn’t get to keep the best AI for themselves",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-12T20:00:22Z",
+      "description": "",
+      "duration": "PT1M35S",
+      "view_count": 7735,
+      "like_count": 306,
+      "comment_count": 28,
+      "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
+    },
+    {
       "id": "zuZvZBu6YiA",
       "title": "Would it really be that bad if AI replaced us? - Ege Erdil",
       "channel_title": "Dwarkesh Patel",
       "published_at": "2026-12-11T16:30:35Z",
       "description": "",
       "duration": "PT1M14S",
-      "view_count": 33573,
-      "like_count": 630,
-      "comment_count": 129,
+      "view_count": 36123,
+      "like_count": 654,
+      "comment_count": 131,
       "url": "https://www.youtube.com/watch?v=zuZvZBu6YiA"
     },
     {
@@ -32,9 +44,9 @@
       "published_at": "2026-12-10T19:18:37Z",
       "description": "",
       "duration": "PT1M21S",
-      "view_count": 63354,
-      "like_count": 1735,
-      "comment_count": 148,
+      "view_count": 69580,
+      "like_count": 1854,
+      "comment_count": 154,
       "url": "https://www.youtube.com/watch?v=QGT3zR8XKfg"
     },
     {
@@ -44,9 +56,9 @@
       "published_at": "2026-12-09T16:00:15Z",
       "description": "",
       "duration": "PT57S",
-      "view_count": 33809,
-      "like_count": 807,
-      "comment_count": 66,
+      "view_count": 35222,
+      "like_count": 827,
+      "comment_count": 69,
       "url": "https://www.youtube.com/watch?v=lF3RKmMJhHI"
     },
     {
@@ -56,27 +68,15 @@
       "published_at": "2026-12-07T19:52:08Z",
       "description": "",
       "duration": "PT1M2S",
-      "view_count": 151988,
-      "like_count": 2426,
-      "comment_count": 265,
+      "view_count": 155068,
+      "like_count": 2456,
+      "comment_count": 268,
       "url": "https://www.youtube.com/watch?v=2EyvKdkSy0M"
-    },
-    {
-      "id": "msX_xrSKo0Y",
-      "title": "Pausing AI now probably won't help alignment - Ege Erdil",
-      "channel_title": "Dwarkesh Patel",
-      "published_at": "2026-12-06T18:56:48Z",
-      "description": "",
-      "duration": "PT1M6S",
-      "view_count": 19538,
-      "like_count": 408,
-      "comment_count": 25,
-      "url": "https://www.youtube.com/watch?v=msX_xrSKo0Y"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-12T19:53:20Z",
+    "generated_at": "2026-12-13T06:29:58Z",
     "count": 5
   }
 }

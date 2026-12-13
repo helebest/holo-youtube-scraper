@@ -20,9 +20,9 @@
       "published_at": "2026-12-11T22:21:53Z",
       "description": "Meet GPT-6.3 Astra, our most powerful model yet.\n\nFrom turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work.\n\nOn Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per task.\n\nLearn more at https://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT26S",
-      "view_count": 113550,
-      "like_count": 1705,
-      "comment_count": 130,
+      "view_count": 139144,
+      "like_count": 1921,
+      "comment_count": 146,
       "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
     },
     {
@@ -32,8 +32,8 @@
       "published_at": "2026-12-11T21:26:27Z",
       "description": "“I have not seen a model do that before.”\n\nAnton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough instead.\n\nWatch Anton share his “holy moly” moment and his first impressions of GPT-6.3 Astra.\n\nExplore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT41S",
-      "view_count": 30894,
-      "like_count": 284,
+      "view_count": 35804,
+      "like_count": 320,
       "comment_count": 15,
       "url": "https://www.youtube.com/watch?v=w8gtRpm40QA"
     },
@@ -44,9 +44,9 @@
       "published_at": "2026-12-11T21:07:55Z",
       "description": "What will you build now that your projects can see and hear?\n\nGPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API.\n\nAstra can understand how speech, sound, and motion fit together over time.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT2M31S",
-      "view_count": 112878,
-      "like_count": 2073,
-      "comment_count": 138,
+      "view_count": 138901,
+      "like_count": 2373,
+      "comment_count": 164,
       "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
     },
     {
@@ -56,9 +56,9 @@
       "published_at": "2026-12-11T19:26:15Z",
       "description": "GPT-6.3 Astra is all you need. It made this entire video.\n\nIt’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a site where people will see it.\n\nGPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you’re on Plus, Pro, or Business, you get 3× the usage you had with GPT-6.2 Astra on the same plan.\n\nWe can’t wait to see what you create ✨\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT1M17S",
-      "view_count": 399247,
-      "like_count": 6982,
-      "comment_count": 565,
+      "view_count": 443304,
+      "like_count": 7534,
+      "comment_count": 601,
       "url": "https://www.youtube.com/watch?v=i-dwTuumiPA"
     },
     {
@@ -68,15 +68,15 @@
       "published_at": "2026-12-11T19:22:27Z",
       "description": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. \n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT1M15S",
-      "view_count": 85526,
-      "like_count": 1397,
-      "comment_count": 89,
+      "view_count": 97436,
+      "like_count": 1488,
+      "comment_count": 93,
       "url": "https://www.youtube.com/watch?v=0WppbTW8nb4"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-12T19:53:23Z",
+    "generated_at": "2026-12-13T06:30:01Z",
     "count": 5
   }
 }
