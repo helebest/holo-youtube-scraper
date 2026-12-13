@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Google",
+    "tier": "tier3_official",
+    "handle": "@google",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA"
+  },
+  "date": "2026-12-14",
+  "result": [
+    {
+      "id": "WToXCpxPB9g",
+      "title": "The questions the world asked and the moments that shaped the year. #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-12T14:00:16Z",
+      "description": "Year in Search 2026 is here.",
+      "duration": "PT7S",
+      "view_count": 19984,
+      "like_count": 564,
+      "comment_count": 64,
+      "url": "https://www.youtube.com/watch?v=WToXCpxPB9g"
+    },
+    {
+      "id": "UieBPQqXqNY",
+      "title": "In 2026, Alex Honnold’s 101-story free solo became a top trending climb 🧗 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-11T22:16:26Z",
+      "description": "With only climbing shoes and chalk, Alex Honnold ascended a 101 story building in 91 minutes, all while the world watched live.",
+      "duration": "PT16S",
+      "view_count": 12984,
+      "like_count": 333,
+      "comment_count": 31,
+      "url": "https://www.youtube.com/watch?v=UieBPQqXqNY"
+    },
+    {
+      "id": "_N3GdJBAh3E",
+      "title": "What does it take to star in Year in Search? 🤔",
+      "channel_title": "Google",
+      "published_at": "2026-12-10T17:19:35Z",
+      "description": "It’s not about the biggest numbers. This Year in Search is highlighting 2026’s top trending searches – the moments searched at least 10x more this year compared to last year.\n\n#YearInSearch #GoogleSearch #GoogleTrends",
+      "duration": "PT14S",
+      "view_count": 16609,
+      "like_count": 446,
+      "comment_count": 47,
+      "url": "https://www.youtube.com/watch?v=_N3GdJBAh3E"
+    },
+    {
+      "id": "3yZ9dgIt_2M",
+      "title": "In 2026, Sooryavanshi’s swing made him a top trending athlete 🏏 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-10T13:00:14Z",
+      "description": "Imagine breaking cricket records before you’re old enough to drive 😮‍💨 #GooglePartner #VaibhavSooryavanshi #Cricket",
+      "duration": "PT34S",
+      "view_count": 17042,
+      "like_count": 417,
+      "comment_count": 30,
+      "url": "https://www.youtube.com/watch?v=3yZ9dgIt_2M"
+    },
+    {
+      "id": "iBSXzLx78f4",
+      "title": "2026 — Year in Search",
+      "channel_title": "Google",
+      "published_at": "2026-12-09T14:39:07Z",
+      "description": "From space launches to buzzer-beater miracles, here’s to the questions that shaped 2026 and the moments that made us feel it all. #YearInSearch \n\nExplore more trends of the year → https://goo.gle/YearinSearch2026\n\nGo back in time to the moments the world searched for over the years → https://youtube.com/playlist?list=PL590L5WQmH8fmto8QIHxA9oU7PLVa3ntk&si=oVhKqGd2B6sRjSNJ\n\nEver wonder how something makes it into Year in Search? Learn more about the Google Trends methodology here → https://www.youtube.com/shorts/_N3GdJBAh3E\n\nMusic by:\n“Baby” performed by Justin Bieber\n\"Light of a Clear Blue Morning\" performed by Dolly Parton\n\nComposer: Marcel Neumann & Hugh O’Neill\nAdditional Vocals: Hugh O'Neill & Kate O'Connor\nSfx & Mix: Marcel Neumann\n\nFootage courtesy of: \nAEG Presents \nNetflix\nGetty Images\nNASA\nA-Lin\nUse of Olympic footage authorized by the IOC and by the USOPC (36 U.S.C. § 220506)\nEMA Infoca. Andalusia Emergency Agency\nNepali Army\nGrant Handsley\nWVUE-TV\nHawaii News Now\nGener8tion\nSamuel Snow\nGrant Hindsley\nGonzalo Estrella\n© Lylee Gibbs – USA TODAY NETWORK via Reuters\nJimothy by Ryan Henry Ward itsahenry.com\nMPI Stock Footage Archive\nABC NEWS VIDEOSOURCE\nWZTV-TV \n© NASCAR Media Group, LLC. All rights reserved.”  \n\"\"Courtesy of Country Music Association, Inc.\"\"\n\"2026 BET Awards\" used with permission by Paramount Skydance Corporation\nCarson Footage Supplied Courtesy Of Carson Entertainment Group\nGetty Images\nBBC\nTele Quebec \nCBC Radio\nKEXP\nIchikawa City Zoo and Botanical Garden\nVincent Jolly\nCBS News\nDenver Summit\nNational Women's Soccer League (NWSL)\nCOPA90\nGochi Estrella\nLight of a Clear Blue Morning - cover performance by Grace Rusnica\nCOPA90 Limited\nGrand Ole Opry Archives\n\nSubscribe to our Channel: https://www.youtube.com/google\nFind us on X: https://twitter.com/google\nWatch us on TikTok: https://tiktok.com/@google\nFollow us on Instagram: https://www.instagram.com/google\nJoin us on Facebook: https://www.facebook.com/Google",
+      "duration": "PT3M1S",
+      "view_count": 147887549,
+      "like_count": 80380,
+      "comment_count": 5104,
+      "url": "https://www.youtube.com/watch?v=iBSXzLx78f4"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-13T19:17:39Z",
+    "count": 5
+  }
+}
