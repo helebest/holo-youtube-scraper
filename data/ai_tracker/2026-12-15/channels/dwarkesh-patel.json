@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-15",
+  "result": [
+    {
+      "id": "-8I-Vfmd66Q",
+      "title": "What will AI actually look like next year?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-14T18:18:44Z",
+      "description": "",
+      "duration": "PT1M25S",
+      "view_count": 4846,
+      "like_count": 167,
+      "comment_count": 21,
+      "url": "https://www.youtube.com/watch?v=-8I-Vfmd66Q"
+    },
+    {
+      "id": "HcaejOboGlk",
+      "title": "AI labs shouldn’t get to keep the best AI for themselves",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-12T20:00:22Z",
+      "description": "",
+      "duration": "PT1M35S",
+      "view_count": 18371,
+      "like_count": 826,
+      "comment_count": 55,
+      "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
+    },
+    {
+      "id": "zuZvZBu6YiA",
+      "title": "Would it really be that bad if AI replaced us? - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-11T16:30:35Z",
+      "description": "",
+      "duration": "PT1M14S",
+      "view_count": 39174,
+      "like_count": 691,
+      "comment_count": 134,
+      "url": "https://www.youtube.com/watch?v=zuZvZBu6YiA"
+    },
+    {
+      "id": "QGT3zR8XKfg",
+      "title": "The Fix for the AI Race: Make Losing Less Scary",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-10T19:18:37Z",
+      "description": "",
+      "duration": "PT1M21S",
+      "view_count": 87462,
+      "like_count": 2259,
+      "comment_count": 175,
+      "url": "https://www.youtube.com/watch?v=QGT3zR8XKfg"
+    },
+    {
+      "id": "lF3RKmMJhHI",
+      "title": "AI Labs Are Hiding Their Best Models to Build Better Ones",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-09T16:00:15Z",
+      "description": "",
+      "duration": "PT57S",
+      "view_count": 38312,
+      "like_count": 876,
+      "comment_count": 75,
+      "url": "https://www.youtube.com/watch?v=lF3RKmMJhHI"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-14T21:16:50Z",
+    "count": 5
+  }
+}

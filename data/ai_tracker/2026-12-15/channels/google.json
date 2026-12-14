@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Google",
+    "tier": "tier3_official",
+    "handle": "@google",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA"
+  },
+  "date": "2026-12-15",
+  "result": [
+    {
+      "id": "24IxGmElMHE",
+      "title": "In 2026, Dune fans sandwalked to Search, making Dune: Part Three a top trending movie #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-14T20:00:00Z",
+      "description": "This finale had #Dune fans searching all year long.",
+      "duration": "PT13S",
+      "view_count": 497,
+      "like_count": 30,
+      "comment_count": 4,
+      "url": "https://www.youtube.com/watch?v=24IxGmElMHE"
+    },
+    {
+      "id": "pv1-9c_n2-M",
+      "title": "In 2026, Artemis II went to space and became a top trending mission 🚀 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-14T16:30:09Z",
+      "description": "This year, astronauts aboard Artemis II went farther from home than ever before. 🚀",
+      "duration": "PT46S",
+      "view_count": 2729,
+      "like_count": 171,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=pv1-9c_n2-M"
+    },
+    {
+      "id": "WToXCpxPB9g",
+      "title": "The questions the world asked and the moments that shaped the year. #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-12T14:00:16Z",
+      "description": "Year in Search 2026 is here.",
+      "duration": "PT7S",
+      "view_count": 27058,
+      "like_count": 719,
+      "comment_count": 73,
+      "url": "https://www.youtube.com/watch?v=WToXCpxPB9g"
+    },
+    {
+      "id": "UieBPQqXqNY",
+      "title": "In 2026, Alex Honnold’s 101-story free solo became a top trending climb 🧗 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-11T22:16:26Z",
+      "description": "With only climbing shoes and chalk, Alex Honnold ascended a 101 story building in 91 minutes, all while the world watched live.",
+      "duration": "PT16S",
+      "view_count": 15810,
+      "like_count": 393,
+      "comment_count": 35,
+      "url": "https://www.youtube.com/watch?v=UieBPQqXqNY"
+    },
+    {
+      "id": "_N3GdJBAh3E",
+      "title": "What does it take to star in Year in Search? 🤔",
+      "channel_title": "Google",
+      "published_at": "2026-12-10T17:19:35Z",
+      "description": "It’s not about the biggest numbers. This Year in Search is highlighting 2026’s top trending searches – the moments searched at least 10x more this year compared to last year.\n\n#YearInSearch #GoogleSearch #GoogleTrends",
+      "duration": "PT14S",
+      "view_count": 19018,
+      "like_count": 511,
+      "comment_count": 53,
+      "url": "https://www.youtube.com/watch?v=_N3GdJBAh3E"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-14T21:16:55Z",
+    "count": 5
+  }
+}
