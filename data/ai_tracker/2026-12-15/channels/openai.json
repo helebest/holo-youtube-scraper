@@ -14,15 +14,39 @@
   "date": "2026-12-15",
   "result": [
     {
+      "id": "kqCv05HrLrU",
+      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-15T00:13:44Z",
+      "description": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is!\n\nJonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19.\n\nThe piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians, choosing when to cut between camera angles and when to show them together.\n\nJonah Kim — Cello\nhttps://www.youtube.com/@jonahcello\nhttps://www.instagram.com/jonahkimcello\n\nChristine McLeavey — Piano\nhttps://x.com/mcleavey\n\nWatch how we made the music video with Codex.\nhttps://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "duration": "PT5M37S",
+      "view_count": 14129,
+      "like_count": 149,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU"
+    },
+    {
+      "id": "HyCI00V-rDA",
+      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-14T22:52:47Z",
+      "description": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.”\n\n- Steve Way to Danny Kurtzman of THEGOODBADTHINGS when he tried Skydive in ChatGPT for the first time.\n\nhttps://openai.com/index/meet-skydive/",
+      "duration": "PT4M6S",
+      "view_count": 35484,
+      "like_count": 791,
+      "comment_count": 74,
+      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA"
+    },
+    {
       "id": "PTuBIC_1tmc",
       "title": "Meet Skydive in ChatGPT",
       "channel_title": "OpenAI",
       "published_at": "2026-12-14T19:52:50Z",
       "description": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nSkydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family.\n\nIt can start working while you’re still talking, and you can switch between text and voice at any time. You stay in control throughout. See what it’s doing, guide it, or stop it at any time.\n\nSkydive is rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.\n\nWe’re working to bring it to Pro users in these areas, and to Windows, soon.\n\nhttps://openai.com/index/meet-skydive/",
       "duration": "PT2M20S",
-      "view_count": 4949,
-      "like_count": 4381,
-      "comment_count": 606,
+      "view_count": 768598,
+      "like_count": 15934,
+      "comment_count": 2107,
       "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc"
     },
     {
@@ -32,9 +56,9 @@
       "published_at": "2026-12-14T19:31:56Z",
       "description": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
       "duration": "PT23M14S",
-      "view_count": 226653,
+      "view_count": 1656797,
       "like_count": 0,
-      "comment_count": 945,
+      "comment_count": 4021,
       "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
     },
     {
@@ -44,39 +68,15 @@
       "published_at": "2026-12-14T16:04:39Z",
       "description": "Decades of security engineering meet OpenAI’s GPT‑6 Cyber. Mozilla Distinguished Engineer Brian Grinstead shares how his team is building on its existing security tools to help keep Firefox secure.\n\nRead Mozilla’s story: https://openai.com/business/customer-stories/mozilla-firefox-security/",
       "duration": "PT23S",
-      "view_count": 1714,
-      "like_count": 25,
-      "comment_count": 3,
+      "view_count": 3718,
+      "like_count": 55,
+      "comment_count": 7,
       "url": "https://www.youtube.com/watch?v=Z7DGtitGhp4"
-    },
-    {
-      "id": "dl9dNV0OlAs",
-      "title": "LVMH and OpenAI | Bringing AI to every Maison",
-      "channel_title": "OpenAI",
-      "published_at": "2026-12-14T16:01:46Z",
-      "description": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury?\n\nAt Adopt AI in Paris, Franck Le Moal, Group IT & Technology Director at LVMH, and Emmanuel Marill, Managing Director EMEA at OpenAI, announce our partnership and explore what we can achieve together.\n\nWith direct access to OpenAI’s latest models and engineers, LVMH is exploring how AI can support the distinct expertise of each Maison, from craftsmanship and client service to technology and operations.\n\nFranck shares his vision for “quiet AI,” where technology works behind the scenes to help people deliver more personal experiences. He also discusses LVMH’s internal AI assistant, MaIA, and how more than 1,000 employees across its technology teams are already using Codex.\n\nLearn more about our partnership with LVMH’s Media Division:\nhttps://openai.com/index/lvmh-media-division-partnership/",
-      "duration": "PT15M36S",
-      "view_count": 9745,
-      "like_count": 85,
-      "comment_count": 0,
-      "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs"
-    },
-    {
-      "id": "jgPRijtENYI",
-      "title": "GPT-6.3 Astra at work",
-      "channel_title": "OpenAI",
-      "published_at": "2026-12-11T22:21:53Z",
-      "description": "Meet GPT-6.3 Astra, our most powerful model yet.\n\nFrom turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work.\n\nOn Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per task.\n\nLearn more at https://openai.com/index/introducing-gpt-6-3-astra/",
-      "duration": "PT26S",
-      "view_count": 182753,
-      "like_count": 2375,
-      "comment_count": 185,
-      "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-14T21:16:54Z",
+    "generated_at": "2026-12-15T12:50:35Z",
     "count": 5
   }
 }
