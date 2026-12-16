@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-17",
+  "result": [
+    {
+      "id": "07CPHWmm988",
+      "title": "AI Labs Will Stop Releasing Their Best Models",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-15T20:15:11Z",
+      "description": "",
+      "duration": "PT1M38S",
+      "view_count": 98056,
+      "like_count": 1677,
+      "comment_count": 155,
+      "url": "https://www.youtube.com/watch?v=07CPHWmm988"
+    },
+    {
+      "id": "-8I-Vfmd66Q",
+      "title": "What will AI actually look like next year?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-14T18:18:44Z",
+      "description": "",
+      "duration": "PT1M25S",
+      "view_count": 49423,
+      "like_count": 774,
+      "comment_count": 78,
+      "url": "https://www.youtube.com/watch?v=-8I-Vfmd66Q"
+    },
+    {
+      "id": "HcaejOboGlk",
+      "title": "AI labs shouldn’t get to keep the best AI for themselves",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-12T20:00:22Z",
+      "description": "",
+      "duration": "PT1M35S",
+      "view_count": 23099,
+      "like_count": 995,
+      "comment_count": 80,
+      "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
+    },
+    {
+      "id": "zuZvZBu6YiA",
+      "title": "Would it really be that bad if AI replaced us? - Ege Erdil",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-11T16:30:35Z",
+      "description": "",
+      "duration": "PT1M14S",
+      "view_count": 41662,
+      "like_count": 715,
+      "comment_count": 137,
+      "url": "https://www.youtube.com/watch?v=zuZvZBu6YiA"
+    },
+    {
+      "id": "QGT3zR8XKfg",
+      "title": "The Fix for the AI Race: Make Losing Less Scary",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-10T19:18:37Z",
+      "description": "",
+      "duration": "PT1M21S",
+      "view_count": 101534,
+      "like_count": 2543,
+      "comment_count": 187,
+      "url": "https://www.youtube.com/watch?v=QGT3zR8XKfg"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-16T23:08:08Z",
+    "count": 5
+  }
+}

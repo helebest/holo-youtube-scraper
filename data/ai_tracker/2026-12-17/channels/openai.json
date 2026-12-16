@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-17",
+  "result": [
+    {
+      "id": "qGPcbMvx6ew",
+      "title": "How Brex is testing OpenAI Daybreak for security reviews",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-16T16:38:28Z",
+      "description": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations.\n\nhttps://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
+      "duration": "PT27S",
+      "view_count": 1630,
+      "like_count": 19,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=qGPcbMvx6ew"
+    },
+    {
+      "id": "QVjQIHkpx1I",
+      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-16T16:37:59Z",
+      "description": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak in application security. With fewer false alarms to review, experienced engineers could spend more time on complex investigations. They still decide which findings need a fix.\n\nExplore how Brex is testing Daybreak to speed up security reviews: https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
+      "duration": "PT1M14S",
+      "view_count": 8007,
+      "like_count": 72,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I"
+    },
+    {
+      "id": "dh-zHx-YEYU",
+      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-16T09:30:28Z",
+      "description": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product development, making AI feel like a natural part of a conversation while maintaining the trust of its customers.\n\nRead the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "duration": "PT2M5S",
+      "view_count": 10960,
+      "like_count": 75,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU"
+    },
+    {
+      "id": "8wvDmeVVdVY",
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-16T09:30:27Z",
+      "description": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind real-time translation, from understanding different accents and interruptions to balancing speed and accuracy.\n\nRead the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "duration": "PT1M51S",
+      "view_count": 7181,
+      "like_count": 38,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY"
+    },
+    {
+      "id": "AcJdHN6pkE8",
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-16T09:30:25Z",
+      "description": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part of Intelligence at Work, a series exploring how businesses are putting AI to work.\n\nRead the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "duration": "PT3M7S",
+      "view_count": 6296,
+      "like_count": 47,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-16T23:08:12Z",
+    "count": 5
+  }
+}

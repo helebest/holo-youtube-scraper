@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Google",
+    "tier": "tier3_official",
+    "handle": "@google",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA"
+  },
+  "date": "2026-12-17",
+  "result": [
+    {
+      "id": "mBQf3uEftcY",
+      "title": "In 2026, the #NYKnicks brought the @NBA championship title home and became a top trending team 🏆",
+      "channel_title": "Google",
+      "published_at": "2026-12-16T16:55:13Z",
+      "description": "This year, the New York Knicks broke a 53-year drought and gave New Yorkers a championship summer they’ll never forget. #Ad #NBA #YearInSearch",
+      "duration": "PT43S",
+      "view_count": 1449,
+      "like_count": 59,
+      "comment_count": 8,
+      "url": "https://www.youtube.com/watch?v=mBQf3uEftcY"
+    },
+    {
+      "id": "F3rkJMdbvjg",
+      "title": "Dolly Parton: The most searched country icon | Year in Search",
+      "channel_title": "Google",
+      "published_at": "2026-12-15T21:10:19Z",
+      "description": "For decades, Dolly Parton captivated hearts and kept people searching for more. Her iconic songs, service to others, and style will forever inspire the world. We will always love you 🦋 #YearInSearch \n\nWatch Google’s 2026 Year in Search here → [https://youtu.be/iBSXzLx78f4]\n\nGo back in time to the moments the world searched for over the years → [https://youtube.com/playlist?list=PLNDHxM3Qb4_Y&si=OI9E656OBBsdMklh]",
+      "duration": "PT53S",
+      "view_count": 61367,
+      "like_count": 461,
+      "comment_count": 45,
+      "url": "https://www.youtube.com/watch?v=F3rkJMdbvjg"
+    },
+    {
+      "id": "3sRTtMl3ZXk",
+      "title": "Search “dune 3” if you think you can survive Arrakis 🏜️",
+      "channel_title": "Google",
+      "published_at": "2026-12-14T22:00:25Z",
+      "description": "Whatever you do, watch your step.",
+      "duration": "PT7S",
+      "view_count": 18022,
+      "like_count": 506,
+      "comment_count": 51,
+      "url": "https://www.youtube.com/watch?v=3sRTtMl3ZXk"
+    },
+    {
+      "id": "24IxGmElMHE",
+      "title": "In 2026, Dune fans sandwalked to Search, making Dune: Part Three a top trending movie #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-14T20:00:00Z",
+      "description": "This finale had #Dune fans searching all year long.",
+      "duration": "PT13S",
+      "view_count": 1621124,
+      "like_count": 3846,
+      "comment_count": 33,
+      "url": "https://www.youtube.com/watch?v=24IxGmElMHE"
+    },
+    {
+      "id": "pv1-9c_n2-M",
+      "title": "In 2026, Artemis II went to space and became a top trending mission 🚀 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-14T16:30:09Z",
+      "description": "This year, astronauts aboard Artemis II went farther from home than ever before. 🚀",
+      "duration": "PT46S",
+      "view_count": 22269,
+      "like_count": 615,
+      "comment_count": 29,
+      "url": "https://www.youtube.com/watch?v=pv1-9c_n2-M"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-16T23:08:13Z",
+    "count": 5
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Marques Brownlee",
+    "tier": "tier2_consumer",
+    "handle": "@mkbhd",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCBJycsmduvYEL83R_U4JriQ"
+  },
+  "date": "2026-12-17",
+  "result": [
+    {
+      "id": "FKPw0JcmFrE",
+      "title": "Smartphone Awards 2026!",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-16T22:47:30Z",
+      "description": "The best (and worst) smartphones of 2026!\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD\n\n0:00 Intro\n1:03 Best Big Phone\n2:43 Best Small Phone\n3:51 Best Feature\n7:17 Best Camera\n10:52 Best Value\n13:14 Best Battery\n15:28 Best Design\n18:43 Best Foldable\n22:20 Most Improved\n25:00 Bust of the Year\n28:20 Phone of the Year",
+      "duration": "PT33M33S",
+      "view_count": 29807,
+      "like_count": 2663,
+      "comment_count": 572,
+      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE"
+    },
+    {
+      "id": "E-LHnS-93Do",
+      "title": "10Gbps!",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-09T19:40:07Z",
+      "description": "MKBHQ Internet",
+      "duration": "PT1M33S",
+      "view_count": 2044153,
+      "like_count": 71214,
+      "comment_count": 1876,
+      "url": "https://www.youtube.com/watch?v=E-LHnS-93Do"
+    },
+    {
+      "id": "m4sSThxGQL4",
+      "title": "Is Motorola... Back?",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-06T20:48:09Z",
+      "description": "Out of nowhere, Moto Signature 27 is literally one of the best phones of the year.\n\nGet your last-minute Holiday shopping done with Best Buy at https://creatorlink.shop/4jXyrqT\n\n(Affiliate Link) Motorola Series 27: https://geni.us/rofwD\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\nPhone provided by Motorola for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+      "duration": "PT15M17S",
+      "view_count": 8925900,
+      "like_count": 106169,
+      "comment_count": 6584,
+      "url": "https://www.youtube.com/watch?v=m4sSThxGQL4"
+    },
+    {
+      "id": "0PFOp-3L1mE",
+      "title": "YouTube Recap 2026 #YouTubePartner",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-01T15:13:28Z",
+      "description": "I hope they do this every year #YouTubeRecap",
+      "duration": "PT45S",
+      "view_count": 707815,
+      "like_count": 18645,
+      "comment_count": 577,
+      "url": "https://www.youtube.com/watch?v=0PFOp-3L1mE"
+    },
+    {
+      "id": "ZvqYNSnsIDY",
+      "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-11-27T18:06:02Z",
+      "description": "Welcome to MKBHQ!\n\nFor the desk mat and hiring forms soon: http://twitter.com/MKBHD\n\nLearn more about Synology at https://sy.to/lcpkt\nGet connected with AT&T Business Internet for fast and reliable internet at https://bit.ly/4zKj89d\nSet up your own network with Unifi at https://geni.us/Z7nULc\nBest Buy won’t be beat with home appliances. Check out their prices and selection at https://geni.us/BWj9\nCheck out the Wahoo Fitness gear at https://geni.us/fRiG0s\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD\n\n0:00 Intro\n0:55 Storage and guest spaces\n5:17 Rec area and kitchen\n6:43 Gym\n10:12 Robot room and workshop\n11:50 Shooting rooms\n14:03 Editing Rooms\n16:35 Podcast Studio\n17:49 Gear Room\n18:38 Shooting and top down rooms\n21:12 Storage and Internet\n24:29 The bullpen\n26:36 Meeting rooms and creative corner\n29:18 Outro",
+      "duration": "PT30M22S",
+      "view_count": 5380324,
+      "like_count": 124459,
+      "comment_count": 10577,
+      "url": "https://www.youtube.com/watch?v=ZvqYNSnsIDY"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-16T23:08:11Z",
+    "count": 5
+  }
+}
