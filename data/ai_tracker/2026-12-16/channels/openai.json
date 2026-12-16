@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-16",
+  "result": [
+    {
+      "id": "v7i4x1S1PqQ",
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-15T19:30:15Z",
+      "description": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves?\n\nWith ChatGPT, you can take on things you’ve never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT.\n\nMusic:\n“Gimme Some Lovin” by The Spencer Davis Group\n“Can you get to that” by Funkadelic",
+      "duration": "PT2M15S",
+      "view_count": 16714,
+      "like_count": 283,
+      "comment_count": 48,
+      "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ"
+    },
+    {
+      "id": "F0Dq9X8X9TY",
+      "title": "Make ChatGPT sound like you",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-15T18:00:41Z",
+      "description": "Personalize ChatGPT so it can draft emails, messages, and documents in your writing style. Choose which apps to connect, then try it on an email you need to answer.\n\nTry it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn.\nhttps://learn.chatgpt.com/training/walkthroughs/write-in-your-voice?utm_source=youtube&utm_medium=social&utm_campaign=CNT-chatgpt-101&utm_content=video_03_personalization\n\nChapters\n00:00 Make a draft sound like you\n00:13 Choose which apps ChatGPT can learn from\n00:33 Draft an email reply in your voice\n00:57 Try it with your own email",
+      "duration": "PT1M10S",
+      "view_count": 36872,
+      "like_count": 592,
+      "comment_count": 52,
+      "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY"
+    },
+    {
+      "id": "K2RBo4Sety4",
+      "title": "From notes to polished work with ChatGPT",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-15T18:00:41Z",
+      "description": "Use ChatGPT to turn meeting notes into a project plan, create slides with your team’s templates, and build an interactive site to share the results. Bring it all together in one Space where your team can collaborate.\n\nTry it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn.\nhttps://learn.chatgpt.com/training/walkthroughs/create-from-your-notes?utm_source=youtube&utm_medium=social&utm_campaign=CNT-chatgpt-101&utm_content=video_04_artifacts\n\nChapters\n00:00 From meeting notes to a finished project\n00:33 Turn notes into a project plan\n01:18 Create slides using your team’s template\n01:53 Build an interactive site to share results\n02:43 Schedule daily updates to the site\n03:07 Edit a draft or mark up a document\n03:33 Keep the project together in a Space",
+      "duration": "PT4M3S",
+      "view_count": 21244,
+      "like_count": 189,
+      "comment_count": 18,
+      "url": "https://www.youtube.com/watch?v=K2RBo4Sety4"
+    },
+    {
+      "id": "UyZe41IiQzU",
+      "title": "Let ChatGPT take on the work you do often",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-15T18:00:41Z",
+      "description": "Automate the work you do often, from updating your to-do list to preparing a weekly team update. See how to schedule a slide deck refresh and ask for a draft to review before it’s shared.\n\nTry it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn.\nhttps://learn.chatgpt.com/training/walkthroughs/automate-tasks?utm_source=youtube&utm_medium=social&utm_campaign=CNT-chatgpt-101&utm_content=video_06_automation\n\nChapters\n00:00 Pick a task you repeat\n00:36 Build a daily to-do list\n01:05 Schedule a morning refresh\n01:27 Update a deck every Monday\n02:02 Draft a Friday team update\n03:19 Choose where to get notified\n03:34 Review and change scheduled tasks",
+      "duration": "PT3M48S",
+      "view_count": 9634,
+      "like_count": 134,
+      "comment_count": 10,
+      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU"
+    },
+    {
+      "id": "liKb8Gef6F0",
+      "title": "Connect ChatGPT to your work",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-15T18:00:41Z",
+      "description": "Prepare for your next meeting with a brief based on your emails, messages, and calendar. Then turn a Slack thread into an action plan and see how ChatGPT can use your computer to handle everyday tasks across apps and browser tabs.\n\nTry it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn.\nhttps://learn.chatgpt.com/training/walkthroughs/connect-your-apps?utm_source=youtube&utm_medium=social&utm_campaign=CNT-chatgpt-101&utm_content=video_02_plugins\n\nChapters\n00:00 Get ready for a meeting\n00:33 Choose how long ChatGPT thinks\n00:46 Connect your apps with plugins\n01:19 Build an agenda from your calendar, email, and Slack\n01:46 Share a window with an appshot\n02:25 Fill out an expense report with computer use",
+      "duration": "PT2M48S",
+      "view_count": 7141,
+      "like_count": 92,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-16T00:33:54Z",
+    "count": 5
+  }
+}

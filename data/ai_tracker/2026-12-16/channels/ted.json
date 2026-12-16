@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "TED",
+    "tier": "tier1_forum",
+    "handle": "@TED",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCAuUUnT6oDeKwE6v1NGQxug"
+  },
+  "date": "2026-12-16",
+  "result": [
+    {
+      "id": "jJUaPyorIbQ",
+      "title": "Direct air capture seems great, but it’s trickier than it sounds #TEDTalks",
+      "channel_title": "TED",
+      "published_at": "2026-12-16T00:00:08Z",
+      "description": "If too much carbon dioxide is heating up the planet, why can’t we just suck it out of the sky? Kate the Chemist explains how direct air capture works and why it’s harder than it sounds. With the help of two kids and 10,000 beans, she shows why catching CO2 takes so much energy — and why the best fix is keeping it out of the air in the first place. (This episode is part of Actually Possible, where experts and kids explore how a better future is actually possible. This series is made with TED Countdown, an initiative to champion and accelerate solutions to the climate crisis.)",
+      "duration": "PT57S",
+      "view_count": 278,
+      "like_count": 21,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=jJUaPyorIbQ"
+    },
+    {
+      "id": "XWT_poqg3PM",
+      "title": "Can We Just Suck the Bad Stuff out of the Air? | Actually Possible | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-15T16:00:09Z",
+      "description": "If too much carbon dioxide is heating up the planet, why can’t we just suck it out of the sky? Kate the Chemist explains how direct air capture works and why it’s harder than it sounds. With the help of two kids and 10,000 beans, she shows why catching CO2 takes so much energy — and why the best fix is keeping it out of the air in the first place. (This episode is part of Actually Possible, where experts and kids explore how a better future is actually possible. This series is made with TED Countdown, an initiative to champion and accelerate solutions to the climate crisis.) \n\n0:00 - Actually Possible: Experts + Kids Explore a Better Future\n0:13 - Can we vacuum up climate change?\n1:05 - What is CO2 doing to the planet?\n2:33 - Doesn't nature clean the sky?\n3:38 - Can we just suck the bad stuff out?\n4:56 - Can you find the 4 in 10,000?\n7:24 - What makes direct air capture hard?\n8:21- The most ideal solution....\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nhttps://youtu.be/XWT_poqg3PM\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Climate",
+      "duration": "PT9M28S",
+      "view_count": 25330,
+      "like_count": 100,
+      "comment_count": 19,
+      "url": "https://www.youtube.com/watch?v=XWT_poqg3PM"
+    },
+    {
+      "id": "Gos4iY0LpNo",
+      "title": "Who Should Profit When AI Comes to Town? | Brian Janous | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-15T04:00:39Z",
+      "description": "AI data centers are popping up across the US — and the people living next to them are increasingly upset. Brian Janous, whose company finds land for some of the biggest data centers, hears those objections firsthand. He proposes a solution that would change who benefits from the AI boom, putting a bigger share of the wealth directly into the hands of local communities. (Recorded at TED Countdown: The Next Ten on October 15, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/brianjanous\n\nhttps://youtu.be/Gos4iY0LpNo\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #AI",
+      "duration": "PT10M13S",
+      "view_count": 46472,
+      "like_count": 191,
+      "comment_count": 41,
+      "url": "https://www.youtube.com/watch?v=Gos4iY0LpNo"
+    },
+    {
+      "id": "tHqKXs9NqoA",
+      "title": "This artist shares how she trained an AI chatbot from her late grandfather’s archives. #TEDTalk",
+      "channel_title": "TED",
+      "published_at": "2026-12-14T21:00:33Z",
+      "description": "Amy Kurzweil is a cartoonist for The New Yorker and the author of Artificial: A Love Story, a memoir of her father's quest to construct an AI chatbot modeled on her grandfather's writings. Kurzweil's cartoons and long-form comics explore the questions surrounding family, identity, technology and the future of memory.",
+      "duration": "PT2M8S",
+      "view_count": 7667,
+      "like_count": 100,
+      "comment_count": 13,
+      "url": "https://www.youtube.com/watch?v=tHqKXs9NqoA"
+    },
+    {
+      "id": "-X4BIE1yTn8",
+      "title": "Could This Ancient Greek Idea Make Us Better Citizens? | Scott Reich | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-14T16:00:12Z",
+      "description": "More than 2,000 years ago in ancient Athens, young citizens were required to complete \"ephebeia,\" a two-year civic service program that taught them the laws of the city and how to defend their democracy. Author and historian Scott Reich believes this practice reflects something crucial we often forget: citizens aren't born — they're trained. In a hopeful talk, he shares his plan to bring a modern version of this program to the United States and explains why it could benefit everyone. (Recorded at TED Democracy Philadelphia on June 13, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/scottreich\n\nhttps://youtu.be/-X4BIE1yTn8\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Society",
+      "duration": "PT8M52S",
+      "view_count": 41784,
+      "like_count": 233,
+      "comment_count": 16,
+      "url": "https://www.youtube.com/watch?v=-X4BIE1yTn8"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-16T00:33:50Z",
+    "count": 5
+  }
+}

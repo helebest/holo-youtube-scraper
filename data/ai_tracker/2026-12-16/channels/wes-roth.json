@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Wes Roth",
+    "tier": "news_tools",
+    "handle": "@WesRoth",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw"
+  },
+  "date": "2026-12-16",
+  "result": [
+    {
+      "id": "9Vebs9oBbqs",
+      "title": "OpenAI's Skydive is WILD...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-15T12:58:01Z",
+      "description": "Try Grok Bot to build your own team of proactive business automation Bots: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth\n\nThis video is sponsored by SpaceX Super Intelligence. \n@Grok #grokbot #spacexsipartner\n\nRELATED VIDEOS:\n\nOpenAI's GPT-6.3 Astra (OpenAI's first \"PERSISTENT\" model is here...):\nhttps://www.youtube.com/watch?v=KuKJjWeTKxw\n\nLevent Alpoge, the ABC Conjecture, and \"Shadows\" in Math (AI JUST broke reality...):\nhttps://www.youtube.com/watch?v=u-T9f3k7xoI\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nCHAPTERS:\n00:00 Skydive\n05:49 Grok Bot (Sponsor)\n14:26 Blitz and HTML\n17:27 Gaming Stress Tests\n25:51 Art and Thumbnail\n28:51 Video Editing",
+      "duration": "PT31M8S",
+      "view_count": 49024,
+      "like_count": 707,
+      "comment_count": 166,
+      "url": "https://www.youtube.com/watch?v=9Vebs9oBbqs"
+    },
+    {
+      "id": "KuKJjWeTKxw",
+      "title": "OpenAI's first \"PERSISTENT\" model is here...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-12T00:49:58Z",
+      "description": "My two game benchmarks are coming soon, let me know if you want to participate!\n\nquick note: at 11:58 I say \"15% percent, for some reason the audio makes it sound like 50%\"\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\n\n\n#ai #openai #llm",
+      "duration": "PT15M59S",
+      "view_count": 206280,
+      "like_count": 2399,
+      "comment_count": 482,
+      "url": "https://www.youtube.com/watch?v=KuKJjWeTKxw"
+    },
+    {
+      "id": "u-T9f3k7xoI",
+      "title": "AI JUST broke reality...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-09T01:22:46Z",
+      "description": "What if everything we think of as numbers, from geometry and algebra to prime numbers and cryptography, are just shadows of a deeper mathematical object we never knew existed? We break down Anthropic researcher Levent Alpöge's viral claim of a unified breakthrough (\"absolute shtukas\") that could topple math's biggest open problems, why Elon Musk weighed in, and what Anthropic's sudden ban on cryptographic research in Claude's Terms of Service could mean for encryption and science.\n\nThe latest AI News. Learn about LLMs, Gen AI and get ready for the rollout of AGI. Wes Roth covers the latest happenings in the world of OpenAI, Google, Anthropic, NVIDIA and Open Source AI.\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nChapters:\n00:00 What If Numbers Are Just Shadows?\n01:53 Anthropic Researcher Claims to Topple Math's Biggest Problems\n04:32 What Is an \"Absolute Shtuka\"?\n05:30 The Shadow Puppet Analogy Explained\n08:15 Finding \"The Right Definition\"\n09:51 Elon Musk Weighs In & \"Meeting the Integers for the First Time\"\n13:51 Why AI Sees Solutions Humans Can't\n16:01 A Century of Scientific Progress in a Day\n16:57 Anthropic Bans Cryptographic Research on Claude\n18:00 AI Discovers a 5-Star System\n18:18 Welcome to the Singularity\n\n#ai #anthropic #claude",
+      "duration": "PT19M22S",
+      "view_count": 580461,
+      "like_count": 8449,
+      "comment_count": 2786,
+      "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI"
+    },
+    {
+      "id": "JPbv050mJhQ",
+      "title": "Manus AI built a FULL game and trailer...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-05T14:30:08Z",
+      "description": "Try Manus 2.0 and get 1,000 free credits: \nhttps://manus.im/redeem?c=WR32MN20\n\nPlay Guildhaven, the game I built in this video: \nhttps://guildtown-wys27gn4.manus.game\n\nThis video is sponsored by Manus.\n\nI wanted to build the town that adventurers come home to between quests. In Guildhaven, you run that town, equip a party, and send them out to fight. I used Manus to build the game, then asked it for a way to jump straight to the dragon so I could film the launch trailer.\n\nRELATED VIDEOS:\nMy first hands-on test (Manus is out of control)\nhttps://www.youtube.com/watch?v=D6jxT0E7tzU\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nCHAPTERS:\n00:00 Manus 2.0\n03:12 Building Guildhaven\n06:49 Trailer Brief\n09:33 Boss Showcase\n12:01 Town and Quests\n14:41 Animated Trailer\n17:36 Gameplay Trailer\n18:33 Solo Development\n\n#manus #gamedev #ai",
+      "duration": "PT21M38S",
+      "view_count": 43069,
+      "like_count": 504,
+      "comment_count": 101,
+      "url": "https://www.youtube.com/watch?v=JPbv050mJhQ"
+    },
+    {
+      "id": "uM1_BbokF6Y",
+      "title": "OpenAI's denies P=BQP  claims",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-05T10:22:52Z",
+      "description": "Martin Shkreli just revealed that P=BQP.\nOpenAI denied it.\nNSA told OpenAI to stop crypto research.\n\n...what is going on?\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\n\n\n#ai #openai #llm",
+      "duration": "PT21M34S",
+      "view_count": 82827,
+      "like_count": 1158,
+      "comment_count": 240,
+      "url": "https://www.youtube.com/watch?v=uM1_BbokF6Y"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-16T00:33:57Z",
+    "count": 5
+  }
+}
