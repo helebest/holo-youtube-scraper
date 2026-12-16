@@ -20,9 +20,9 @@
       "published_at": "2026-12-15T20:15:11Z",
       "description": "",
       "duration": "PT1M38S",
-      "view_count": 60110,
-      "like_count": 1073,
-      "comment_count": 101,
+      "view_count": 82334,
+      "like_count": 1439,
+      "comment_count": 147,
       "url": "https://www.youtube.com/watch?v=07CPHWmm988"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-12-14T18:18:44Z",
       "description": "",
       "duration": "PT1M25S",
-      "view_count": 44992,
-      "like_count": 740,
-      "comment_count": 70,
+      "view_count": 47211,
+      "like_count": 756,
+      "comment_count": 79,
       "url": "https://www.youtube.com/watch?v=-8I-Vfmd66Q"
     },
     {
@@ -44,9 +44,9 @@
       "published_at": "2026-12-12T20:00:22Z",
       "description": "",
       "duration": "PT1M35S",
-      "view_count": 22361,
-      "like_count": 974,
-      "comment_count": 77,
+      "view_count": 22794,
+      "like_count": 988,
+      "comment_count": 78,
       "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
     },
     {
@@ -56,9 +56,9 @@
       "published_at": "2026-12-11T16:30:35Z",
       "description": "",
       "duration": "PT1M14S",
-      "view_count": 41100,
-      "like_count": 710,
-      "comment_count": 136,
+      "view_count": 41432,
+      "like_count": 714,
+      "comment_count": 137,
       "url": "https://www.youtube.com/watch?v=zuZvZBu6YiA"
     },
     {
@@ -68,15 +68,15 @@
       "published_at": "2026-12-10T19:18:37Z",
       "description": "",
       "duration": "PT1M21S",
-      "view_count": 98772,
-      "like_count": 2497,
-      "comment_count": 185,
+      "view_count": 100122,
+      "like_count": 2521,
+      "comment_count": 187,
       "url": "https://www.youtube.com/watch?v=QGT3zR8XKfg"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-16T07:43:36Z",
+    "generated_at": "2026-12-16T15:30:03Z",
     "count": 5
   }
 }
