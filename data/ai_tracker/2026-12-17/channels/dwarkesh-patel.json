@@ -14,15 +14,27 @@
   "date": "2026-12-17",
   "result": [
     {
+      "id": "CLvemZ1GMH8",
+      "title": "How One AI Lab Could Outpower Every Nation",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-17T01:03:16Z",
+      "description": "",
+      "duration": "PT1M49S",
+      "view_count": 35305,
+      "like_count": 702,
+      "comment_count": 66,
+      "url": "https://www.youtube.com/watch?v=CLvemZ1GMH8"
+    },
+    {
       "id": "07CPHWmm988",
       "title": "AI Labs Will Stop Releasing Their Best Models",
       "channel_title": "Dwarkesh Patel",
       "published_at": "2026-12-15T20:15:11Z",
       "description": "",
       "duration": "PT1M38S",
-      "view_count": 98056,
-      "like_count": 1677,
-      "comment_count": 155,
+      "view_count": 106748,
+      "like_count": 1807,
+      "comment_count": 163,
       "url": "https://www.youtube.com/watch?v=07CPHWmm988"
     },
     {
@@ -32,9 +44,9 @@
       "published_at": "2026-12-14T18:18:44Z",
       "description": "",
       "duration": "PT1M25S",
-      "view_count": 49423,
-      "like_count": 774,
-      "comment_count": 78,
+      "view_count": 52595,
+      "like_count": 814,
+      "comment_count": 83,
       "url": "https://www.youtube.com/watch?v=-8I-Vfmd66Q"
     },
     {
@@ -44,8 +56,8 @@
       "published_at": "2026-12-12T20:00:22Z",
       "description": "",
       "duration": "PT1M35S",
-      "view_count": 23099,
-      "like_count": 995,
+      "view_count": 23511,
+      "like_count": 1003,
       "comment_count": 80,
       "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
     },
@@ -56,27 +68,15 @@
       "published_at": "2026-12-11T16:30:35Z",
       "description": "",
       "duration": "PT1M14S",
-      "view_count": 41662,
-      "like_count": 715,
+      "view_count": 42076,
+      "like_count": 722,
       "comment_count": 137,
       "url": "https://www.youtube.com/watch?v=zuZvZBu6YiA"
-    },
-    {
-      "id": "QGT3zR8XKfg",
-      "title": "The Fix for the AI Race: Make Losing Less Scary",
-      "channel_title": "Dwarkesh Patel",
-      "published_at": "2026-12-10T19:18:37Z",
-      "description": "",
-      "duration": "PT1M21S",
-      "view_count": 101534,
-      "like_count": 2543,
-      "comment_count": 187,
-      "url": "https://www.youtube.com/watch?v=QGT3zR8XKfg"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-16T23:08:08Z",
+    "generated_at": "2026-12-17T11:06:03Z",
     "count": 5
   }
 }
