@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-18",
+  "result": [
+    {
+      "id": "ATvEGA9jpeM",
+      "title": "Calling your dot from Apple CarPlay",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-17T20:13:07Z",
+      "description": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear?\n\nBefore they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update them for GPT Live 1.1, test the demo, and open a draft pull request for review.",
+      "duration": "PT1M47S",
+      "view_count": 3127,
+      "like_count": 209,
+      "comment_count": 46,
+      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM"
+    },
+    {
+      "id": "OdtnEOckO10",
+      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-17T18:00:11Z",
+      "description": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files.\n\nIn early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates.\n\nCodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and his advice for founders building with the latest models.\n\nExplore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
+      "duration": "PT1M4S",
+      "view_count": 4891,
+      "like_count": 52,
+      "comment_count": 14,
+      "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
+    },
+    {
+      "id": "orzfno7-BBo",
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-17T09:09:39Z",
+      "description": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further. \n\nRead the full story: https://openai.com/business/customer-stories/perfectted/",
+      "duration": "PT3M22S",
+      "view_count": 19097,
+      "like_count": 252,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=orzfno7-BBo"
+    },
+    {
+      "id": "UOM938uBhm0",
+      "title": "How MIXI uses Codex to test games and help employees build software",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-17T04:55:00Z",
+      "description": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software.\n\nSee how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day.\n\nRead the full story:\nhttps://openai.com/business/customer-stories/mixi-codex/",
+      "duration": "PT2M14S",
+      "view_count": 58007,
+      "like_count": 379,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
+    },
+    {
+      "id": "7XmtxeF4mck",
+      "title": "Messi asks ChatGPT to plan a family vacation",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-16T23:39:22Z",
+      "description": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned.\n\nTry it yourself: “Help us plan a trip with something fun for everyone.”",
+      "duration": "PT19S",
+      "view_count": 20975,
+      "like_count": 640,
+      "comment_count": 38,
+      "url": "https://www.youtube.com/watch?v=7XmtxeF4mck"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-17T20:38:53Z",
+    "count": 5
+  }
+}

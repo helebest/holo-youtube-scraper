@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Google",
+    "tier": "tier3_official",
+    "handle": "@google",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA"
+  },
+  "date": "2026-12-18",
+  "result": [
+    {
+      "id": "MsmzgBwz2vM",
+      "title": "Doomsday is upon us ⏳",
+      "channel_title": "Google",
+      "published_at": "2026-12-17T20:06:32Z",
+      "description": "Search “Avengers: Doomsday” on Google and get ready for DOOM.",
+      "duration": "PT16S",
+      "view_count": 328,
+      "like_count": 29,
+      "comment_count": 4,
+      "url": "https://www.youtube.com/watch?v=MsmzgBwz2vM"
+    },
+    {
+      "id": "yIW01ViuCm4",
+      "title": "In 2026, @marvel fans made Avengers: Doomsday a top trending movie #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-17T17:31:59Z",
+      "description": "Doctor Doom had MCU fans searching all year, making Avengers: Doomsday a top trending movie of 2026. #Marvel #Avengers #Doomsday",
+      "duration": "PT13S",
+      "view_count": 2240,
+      "like_count": 94,
+      "comment_count": 7,
+      "url": "https://www.youtube.com/watch?v=yIW01ViuCm4"
+    },
+    {
+      "id": "6v-wKtTz_FE",
+      "title": "2026 – Year in Search (Audio Described)",
+      "channel_title": "Google",
+      "published_at": "2026-12-17T15:52:37Z",
+      "description": "From space launches to buzzer-beater miracles, here’s to the questions that shaped 2026 and the moments that made us feel it all. #YearInSearch \n\nExplore more trends of the year → https://goo.gle/YearinSearch2026\n\nGo back in time to the moments the world searched for over the years → https://youtube.com/playlist?list=PL590L5WQmH8fmto8QIHxA9oU7PLVa3ntk&si=oVhKqGd2B6sRjSNJ\n\nEver wonder how something makes it into Year in Search? Learn more about the Google Trends methodology here → https://www.youtube.com/shorts/_N3GdJBAh3E\n\nVersion of this video without audio description → https://youtu.be/iBSXzLx78f4\n\nMusic by:\n“Baby” performed by Justin Bieber\n\"Light of a Clear Blue Morning\" performed by Dolly Parton\n\nComposer: Marcel Neumann & Hugh O’Neill\nAdditional Vocals: Hugh O'Neill & Kate O'Connor\nSfx & Mix: Marcel Neumann\n\nFootage courtesy of: \nAEG Presents \nNetflix\nGetty Images\nNASA\nA-Lin\nUse of Olympic footage authorized by the IOC and by the USOPC (36 U.S.C. § 220506)\nEMA Infoca. Andalusia Emergency Agency\nNepali Army\nGrant Handsley\nWVUE-TV\nHawaii News Now\nGener8tion\nSamuel Snow\nGrant Hindsley\nGonzalo Estrella\n© Lylee Gibbs – USA TODAY NETWORK via Reuters\nJimothy by Ryan Henry Ward itsahenry.com\nMPI Stock Footage Archive\nABC NEWS VIDEOSOURCE\nWZTV-TV \n© NASCAR Media Group, LLC. All rights reserved.”  \n\"\"Courtesy of Country Music Association, Inc.\"\"\n\"2026 BET Awards\" used with permission by Paramount Skydance Corporation\nCarson Footage Supplied Courtesy Of Carson Entertainment Group\nGetty Images\nBBC\nTele Quebec \nCBC Radio\nKEXP\nIchikawa City Zoo and Botanical Garden\nVincent Jolly\nCBS News\nDenver Summit\nNational Women's Soccer League (NWSL)\nCOPA90\nGochi Estrella\nLight of a Clear Blue Morning - cover performance by Grace Rusnica\nCOPA90 Limited\nGrand Ole Opry Archives\n\nSubscribe to our Channel: https://www.youtube.com/google\nFind us on X: https://twitter.com/google\nWatch us on TikTok: https://tiktok.com/@google\nFollow us on Instagram: https://www.instagram.com/google\nJoin us on Facebook: https://www.facebook.com/Google",
+      "duration": "PT9M49S",
+      "view_count": 1394,
+      "like_count": 21,
+      "comment_count": 13,
+      "url": "https://www.youtube.com/watch?v=6v-wKtTz_FE"
+    },
+    {
+      "id": "EDesX6m673o",
+      "title": "In 2026, the mysterious polka-dotted @AnginePoitrine became a top trending rock duo #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-17T15:03:09Z",
+      "description": "The hypnotic grooves and papier-mâché masks of #AngineDePoitrine had the world hooked.",
+      "duration": "PT12S",
+      "view_count": 2351,
+      "like_count": 87,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=EDesX6m673o"
+    },
+    {
+      "id": "mBQf3uEftcY",
+      "title": "In 2026, the #NYKnicks brought the @NBA championship title home and became a top trending team 🏆",
+      "channel_title": "Google",
+      "published_at": "2026-12-16T16:55:13Z",
+      "description": "This year, the New York Knicks broke a 53-year drought and gave New Yorkers a championship summer they’ll never forget. #Ad #NBA #YearInSearch",
+      "duration": "PT43S",
+      "view_count": 4743,
+      "like_count": 141,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=mBQf3uEftcY"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-17T20:38:54Z",
+    "count": 5
+  }
+}
