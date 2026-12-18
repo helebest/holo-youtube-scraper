@@ -14,69 +14,69 @@
   "date": "2026-12-18",
   "result": [
     {
-      "id": "ATvEGA9jpeM",
-      "title": "Calling your dot from Apple CarPlay",
+      "id": "c0lNaI0BaUM",
+      "title": "Access your dot on Apple Watch",
       "channel_title": "OpenAI",
-      "published_at": "2026-12-17T20:13:07Z",
-      "description": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear?\n\nBefore they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update them for GPT Live 1.1, test the demo, and open a draft pull request for review.",
-      "duration": "PT1M47S",
-      "view_count": 3127,
-      "like_count": 209,
-      "comment_count": 46,
-      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM"
+      "published_at": "2026-12-18T02:54:31Z",
+      "description": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist.\n\nTo get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch face.\n\nLearn more at https://chatgpt.com/dots\n\nChapters\n00:00 Notifications from your dot\n00:41 Three ways to reach your dot\n01:01 Adding a shortcut to your watch face\n01:16 A proactive update from your dot\n01:40 Getting started",
+      "duration": "PT1M52S",
+      "view_count": 120424,
+      "like_count": 1729,
+      "comment_count": 159,
+      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM"
     },
     {
-      "id": "OdtnEOckO10",
-      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+      "id": "bu_S9DR5cjs",
+      "title": "What’s new for ChatGPT plugin developers",
       "channel_title": "OpenAI",
-      "published_at": "2026-12-17T18:00:11Z",
-      "description": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files.\n\nIn early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates.\n\nCodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and his advice for founders building with the latest models.\n\nExplore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
-      "duration": "PT1M4S",
-      "view_count": 4891,
-      "like_count": 52,
+      "published_at": "2026-12-18T01:18:17Z",
+      "description": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins.\nSee how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to understand where users drop off, what keeps them coming back, and which tools and skills they use most.\n\nChapters\n0:00 What’s new with ChatGPT plugins\n0:19 Plugin extensions in action with Bits & Bolts\n0:50 WebMCP and device permissions\n1:29 The new plugin submission flow\n1:54 Automated validation and fixing issues with Codex\n2:32 Submitting your plugin for review\n2:56 Automatic MCP server updates\n3:36 Introducing plugin analytics\n3:55 Understanding your activation funnel\n4:24 Measuring user retention\n4:37 Exploring tool and skill usage",
+      "duration": "PT5M31S",
+      "view_count": 20485,
+      "like_count": 246,
+      "comment_count": 32,
+      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs"
+    },
+    {
+      "id": "G0-g_luTZMc",
+      "title": "Keep the day moving | with ChatGPT",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-17T22:32:30Z",
+      "description": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
+      "duration": "PT30S",
+      "view_count": 7816,
+      "like_count": 55,
       "comment_count": 14,
-      "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
+      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc"
     },
     {
-      "id": "orzfno7-BBo",
-      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "id": "ag_WUtb08j8",
+      "title": "Make a thought a thing | with ChatGPT",
       "channel_title": "OpenAI",
-      "published_at": "2026-12-17T09:09:39Z",
-      "description": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further. \n\nRead the full story: https://openai.com/business/customer-stories/perfectted/",
-      "duration": "PT3M22S",
-      "view_count": 19097,
-      "like_count": 252,
-      "comment_count": 0,
-      "url": "https://www.youtube.com/watch?v=orzfno7-BBo"
+      "published_at": "2026-12-17T22:32:30Z",
+      "description": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+      "duration": "PT30S",
+      "view_count": 12306,
+      "like_count": 147,
+      "comment_count": 26,
+      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
     },
     {
-      "id": "UOM938uBhm0",
-      "title": "How MIXI uses Codex to test games and help employees build software",
+      "id": "vLfgtS5Kr7U",
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
       "channel_title": "OpenAI",
-      "published_at": "2026-12-17T04:55:00Z",
-      "description": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software.\n\nSee how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day.\n\nRead the full story:\nhttps://openai.com/business/customer-stories/mixi-codex/",
-      "duration": "PT2M14S",
-      "view_count": 58007,
-      "like_count": 379,
-      "comment_count": 0,
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
-    },
-    {
-      "id": "7XmtxeF4mck",
-      "title": "Messi asks ChatGPT to plan a family vacation",
-      "channel_title": "OpenAI",
-      "published_at": "2026-12-16T23:39:22Z",
-      "description": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned.\n\nTry it yourself: “Help us plan a trip with something fun for everyone.”",
-      "duration": "PT19S",
-      "view_count": 20975,
-      "like_count": 640,
-      "comment_count": 38,
-      "url": "https://www.youtube.com/watch?v=7XmtxeF4mck"
+      "published_at": "2026-12-17T22:32:30Z",
+      "description": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves?\n\nWith ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT.\n\nMusic: Gimme Some Lovin’ by The Spencer Davis Group, Can You Get to That by Funkadelic",
+      "duration": "PT1M",
+      "view_count": 8639,
+      "like_count": 112,
+      "comment_count": 23,
+      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-17T20:38:53Z",
+    "generated_at": "2026-12-18T10:40:19Z",
     "count": 5
   }
 }

@@ -20,8 +20,8 @@
       "published_at": "2026-12-17T14:00:04Z",
       "description": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins.\n\nNebius and Dassault Systèmes explore what AI factories can learn from aircraft design on the NVIDIA AI Podcast.",
       "duration": "PT37S",
-      "view_count": 1073,
-      "like_count": 35,
+      "view_count": 2119,
+      "like_count": 67,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
     },
@@ -32,8 +32,8 @@
       "published_at": "2026-12-17T11:00:10Z",
       "description": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassault Systèmes at GTC Berlin to explore AI factory economics, from virtual twins and simulation to reliable infrastructure and accelerated engineering.\n\nDiscover what AI factories can learn from aircraft design, how Nebius approaches performance and capacity utilization, and how Dassault Systèmes uses AI companions to help engineers explore more design possibilities. Plus, hear how NVIDIA Vera Rubin opens opportunities to optimize power, cooling, and AI output.\n\nThis is the 12-minute best-moments edit. The full-length episode is on your favorite podcast platform! \n\nIn this episode:\n00:00 Introduction: Turning Electrons Into Intelligence\n00:24 What AI Factories Can Learn From Aircraft Design\n01:53 Building Reliable AI Infrastructure With Nebius\n02:31 Designing AI Factories With Virtual Twins\n04:21 The Economics of Bringing AI Capacity Online\n05:34 Unlocking Engineering Innovation With Accelerated Computing\n07:27 How AI Companions Transform Engineering\n09:45 Optimizing AI Factory Output With Vera Rubin\n10:30 Closing: From Design to Operation\n\nGuests\nMarc Boroditsky; Chief Revenue Officer, Nebius\nStéphane Sireau; VP, High-Tech Industry, Dassault Systèmes\n\nExplore more insights from Dassault Systèmes and Nebius in their GTC Berlin sessions:\nhttps://www.nvidia.com/en-us/on-demand/session/gtcberlin26-sb61241/?ncid=so-yout-952610 \nhttps://www.nvidia.com/en-us/on-demand/session/gtcberlin26-sb61134/?ncid=so-yout-893254",
       "duration": "PT11M10S",
-      "view_count": 3486,
-      "like_count": 51,
+      "view_count": 4845,
+      "like_count": 66,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=KopRwfR2RJg"
     },
@@ -44,8 +44,8 @@
       "published_at": "2026-12-11T20:30:17Z",
       "description": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT39M44S",
-      "view_count": 12501,
-      "like_count": 117,
+      "view_count": 12749,
+      "like_count": 119,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
     },
@@ -56,7 +56,7 @@
       "published_at": "2026-12-10T18:45:59Z",
       "description": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC Washington, D.C. panel explores how researchers, government, and industry can adapt open models to local needs and help people make better-informed decisions.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT41M8S",
-      "view_count": 9563,
+      "view_count": 9593,
       "like_count": 71,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
@@ -68,15 +68,15 @@
       "published_at": "2026-12-10T00:36:20Z",
       "description": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs shape choices about data, models, infrastructure, security, and deployment, and what it takes to scale trusted AI across agencies.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "duration": "PT40M59S",
-      "view_count": 8134,
-      "like_count": 37,
+      "view_count": 8188,
+      "like_count": 38,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-17T20:38:53Z",
+    "generated_at": "2026-12-18T10:40:18Z",
     "count": 5
   }
 }
