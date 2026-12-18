@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-19",
+  "result": [
+    {
+      "id": "dsZYoxcd_zQ",
+      "title": "Lay down your own greatest hits with ChatGPT Voice.",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-18T19:52:10Z",
+      "description": "",
+      "duration": "PT1M10S",
+      "view_count": 148,
+      "like_count": 8,
+      "comment_count": 1,
+      "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ"
+    },
+    {
+      "id": "5QSvEFeWSXc",
+      "title": "Plan your next group trip with ChatGPT Sites",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-18T19:50:56Z",
+      "description": "Operators are standing by!\nIncluded in ChatGPT Plus and Pro.",
+      "duration": "PT1M22S",
+      "view_count": 105,
+      "like_count": 10,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc"
+    },
+    {
+      "id": "QPYTYjiotXQ",
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-18T19:00:27Z",
+      "description": "What would you build if your product could live inside ChatGPT?\n\nWe brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects.\n\nMeet five of the builders and see what they created 👇\n\n🏆 AskMRI — Xiya Tang of Moya Health took first place with a plugin that turns MRI scans into interactive 3D models of the brain to help doctors and medical students plan for surgery.\n\n🏠 SpatialOS — Kyle Bimm built a plugin that uses a 3D scan of your home to determine whether a new desk will fit by your window, right down to whether the cord will reach the outlet.\n\n🚗 Jerry — Ida Sultan and her team built a way to compare the monthly cost of owning different cars, factoring in everything from insurance to maintenance.\n\n🎯 Telori — Emmanuel Arriaga brought Telori’s AI coaching into ChatGPT, turning an idea from a conversation into a goal with concrete steps to get there.\n\n🔎 Parallel — George Pickett used Codex to extend Parallel’s web research plugin. Analytics from their first release had already shown him that building for ChatGPT was “a huge way to find new users.”\n\nBuild your own plugin for ChatGPT and Codex: https://developers.openai.com/plugins/quickstart\n\n#ChatGPT #Codex #OpenAI",
+      "duration": "PT1M30S",
+      "view_count": 1120,
+      "like_count": 63,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ"
+    },
+    {
+      "id": "-R7LTOhCTrg",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-18T18:00:34Z",
+      "description": "A seemingly harmless change in one file can break something in another.\n\nCodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+      "duration": "PT1M4S",
+      "view_count": 1464,
+      "like_count": 83,
+      "comment_count": 2,
+      "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg"
+    },
+    {
+      "id": "3ZQbp3FMCyA",
+      "title": "ChatGPT for Marketing | Market beyond your means",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-18T17:11:39Z",
+      "description": "This was going to be an email.\n\nWith ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign.\n\nOur new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads, draft emails, and measure results.\n\nMarket beyond your means.",
+      "duration": "PT1M10S",
+      "view_count": 20452,
+      "like_count": 503,
+      "comment_count": 73,
+      "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-18T20:38:32Z",
+    "count": 5
+  }
+}
