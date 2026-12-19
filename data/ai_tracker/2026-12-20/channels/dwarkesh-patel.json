@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-20",
+  "result": [
+    {
+      "id": "wbRudJPOFG4",
+      "title": "How powerful is the AI we can’t use?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-18T20:08:27Z",
+      "description": "",
+      "duration": "PT1M6S",
+      "view_count": 26522,
+      "like_count": 421,
+      "comment_count": 55,
+      "url": "https://www.youtube.com/watch?v=wbRudJPOFG4"
+    },
+    {
+      "id": "CLvemZ1GMH8",
+      "title": "How One AI Lab Could Outpower Every Nation",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-17T01:03:16Z",
+      "description": "",
+      "duration": "PT1M49S",
+      "view_count": 88371,
+      "like_count": 1559,
+      "comment_count": 152,
+      "url": "https://www.youtube.com/watch?v=CLvemZ1GMH8"
+    },
+    {
+      "id": "07CPHWmm988",
+      "title": "AI Labs Will Stop Releasing Their Best Models",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-15T20:15:11Z",
+      "description": "",
+      "duration": "PT1M38S",
+      "view_count": 123500,
+      "like_count": 2085,
+      "comment_count": 175,
+      "url": "https://www.youtube.com/watch?v=07CPHWmm988"
+    },
+    {
+      "id": "-8I-Vfmd66Q",
+      "title": "What will AI actually look like next year?",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-14T18:18:44Z",
+      "description": "",
+      "duration": "PT1M25S",
+      "view_count": 67522,
+      "like_count": 958,
+      "comment_count": 99,
+      "url": "https://www.youtube.com/watch?v=-8I-Vfmd66Q"
+    },
+    {
+      "id": "HcaejOboGlk",
+      "title": "AI labs shouldn’t get to keep the best AI for themselves",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-12T20:00:22Z",
+      "description": "",
+      "duration": "PT1M35S",
+      "view_count": 24666,
+      "like_count": 1037,
+      "comment_count": 82,
+      "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-19T19:53:40Z",
+    "count": 5
+  }
+}
