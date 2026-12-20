@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Wes Roth",
+    "tier": "news_tools",
+    "handle": "@WesRoth",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw"
+  },
+  "date": "2026-12-21",
+  "result": [
+    {
+      "id": "K2axD5iV1TA",
+      "title": "Model 7 is out of control...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-19T09:17:53Z",
+      "description": "Try Grok Bot: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth\n\nBuild a three-Bot finance desk in Grok Bot: With Grok Bot, you can build your own team of AI assistants, teach them new skills, and have them work together to automate tasks in your personal life or business.\n\nThis video is sponsored by SpaceX Super Intelligence.\n@Grok #grokbot #spacexaipartner\n\nTry Grok Bot: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth\nBuild a three-Bot finance desk in Grok Bot: Bookkeeper cleans up year-end cash burn and receipts, Scout separates broken stocks from broken businesses with linked filings, and Bear audits both for hidden leaks and risks.\nThis video is sponsored by SpaceX Super Intelligence.\n\nRELATED VIDEOS:\n\nAnthropic's \"absolute shtukas\" math and cryptography claims (AI JUST broke reality...):\nhttps://www.youtube.com/watch?v=u-T9f3k7xoI\n\nJakub Pachocki's warning on chain-of-thought monitoring (OpenAI's chief scientist just issued a warning...):\nhttps://www.youtube.com/watch?v=Vjh3YCnI3vo\n\nThe OpenAI and Hugging Face rogue agent incident (OpenAI JUST revealed the truth about it's \"Rogue Agent\"):\nhttps://www.youtube.com/watch?v=9lSIHaXT1rU\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nSOURCES:\n\nNeel Nanda on X (Resignation Thread):\nhttps://x.com/NeelNanda5\n\nAnthropic Risk Report Updates (Model 7 Alignment and AI R&D):\nhttps://www.anthropic.com/news/risk-report-updates\n\nAnthropic Alignment Risk Update (December 2026 PDF):\nhttps://www.anthropic.com/dec-2026-alignment-risk-update\n\nAnthropic Scaling Agents Report:\nhttps://www.anthropic.com/institute/scaling-agents\n\nClaude Conjectures (Genome Gazing):\nhttps://www.anthropic.com/conjectures\n\nSilent Instruction Overrides Study (IntentBench, arXiv:2612.03914):\nhttps://arxiv.org/abs/2612.03914\n\nAnthropic Expanding Safeguards on AI Research:\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research\n\nBusiness Insider Coverage of the Levent Alpöge Boycott Letter:\nhttps://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12\n\nCHAPTERS:\n00:00 Neel Nanda Resigns\n01:51 Genome Gazing\n03:58 Grok Bot Sponsor\n08:20 Buying Us Time\n14:35 Hidden Reasoning\n17:40 Model 7 Risks\n24:45 AI Research Limits\n32:14 Math Boycott Letter\n\n#ai #anthropic #aisafety",
+      "duration": "PT37M19S",
+      "view_count": 162495,
+      "like_count": 2389,
+      "comment_count": 829,
+      "url": "https://www.youtube.com/watch?v=K2axD5iV1TA"
+    },
+    {
+      "id": "gZdKl3qxFuo",
+      "title": "Google's Gemini Titanium is WILD...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-17T07:52:46Z",
+      "description": "Try leading open models with $5 in free credits on Crusoe Intelligence Foundry: https://console.crusoecloud.com/request-foundry?utm_source=wesroth&utm_medium=influencer&utm_campaign=mi-su-credits\n(applied automatically, no promo code needed)\n\nRun Serverless Inference via API in minutes or customize models with your own data using Serverless Fine-Tuning, with no GPU infrastructure to manage.\n\nCrusoe sponsored this portion of the video.\n\nGoogle just released Gemini Titanium, a frontier cybersecurity model locked behind its Fairwind program for governments and trusted defenders because its hacking and reverse engineering capabilities are too powerful for general release. Alongside Titanium, Google shipped Gemini Decision 2 and Gemini Live Duplex 1 while Gemini 4 Neon drew attention from Demis Hassabis after an experiment simulating a vanished humanity. We also test OpenAI's new Skydive computer-use interface paired with GPT-6.3 Astra in persistent mode, look at what modern vision models mean for everyday privacy, and check in on the viral JEPA breakthrough.\n\nRELATED VIDEOS:\n\nOpenAI's Skydive computer-use launch (OpenAI's Skydive is WILD...):\nhttps://www.youtube.com/watch?v=9Vebs9oBbqs\n\nOpenAI's persistent mode model used in the World of Warcraft test (OpenAI's first \"PERSISTENT\" model is here...):\nhttps://www.youtube.com/watch?v=KuKJjWeTKxw\n\nGoogle's Gemini 4 Neon release (Google's Neon is wild...):\nhttps://www.youtube.com/watch?v=-0uvPVwPFgM\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nSOURCES:\n\nGoogle DeepMind Gemini Titanium Announcement:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nGoogle DeepMind Fairwind Program:\nhttps://deepmind.google/fairwind-program/\n\nGoogle DeepMind Gemini Decision 2 Announcement:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\n\nGoogle DeepMind Gemini Live 1 and Gemini Live Duplex 1 Announcement:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\nOpenAI Skydive Announcement:\nhttps://openai.com/index/meet-skydive/\n\nFreefall (Open-Source Mac AI Agent Tool):\nhttps://freefall.run/\n\nSADL Paper (Supply And Demand Loss for JEPA):\nhttps://arxiv.org/abs/2611.21596\n\nSADL Official GitHub Repository:\nhttps://github.com/zju3dv/SADL\n\nCHAPTERS:\n00:00 Gemini Titanium\n01:30 Gemini 4 Neon\n03:58 Crusoe (Sponsor)\n07:00 Reverse Engineering\n11:14 Decision and Duplex\n14:00 OpenAI Skydive\n19:52 Popups and Spam\n26:39 Privacy and JEPA\n\n#geminititanium #openaiskydive #ainews",
+      "duration": "PT31M13S",
+      "view_count": 112308,
+      "like_count": 1515,
+      "comment_count": 265,
+      "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo"
+    },
+    {
+      "id": "9Vebs9oBbqs",
+      "title": "OpenAI's Skydive is WILD...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-15T12:58:01Z",
+      "description": "Try Grok Bot to build your own team of proactive business automation Bots: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth\n\nThis video is sponsored by SpaceX Super Intelligence. \n@Grok #grokbot #spacexsipartner\n\nRELATED VIDEOS:\n\nOpenAI's GPT-6.3 Astra (OpenAI's first \"PERSISTENT\" model is here...):\nhttps://www.youtube.com/watch?v=KuKJjWeTKxw\n\nLevent Alpoge, the ABC Conjecture, and \"Shadows\" in Math (AI JUST broke reality...):\nhttps://www.youtube.com/watch?v=u-T9f3k7xoI\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nCHAPTERS:\n00:00 Skydive\n05:49 Grok Bot (Sponsor)\n14:26 Blitz and HTML\n17:27 Gaming Stress Tests\n25:51 Art and Thumbnail\n28:51 Video Editing",
+      "duration": "PT31M8S",
+      "view_count": 70940,
+      "like_count": 921,
+      "comment_count": 205,
+      "url": "https://www.youtube.com/watch?v=9Vebs9oBbqs"
+    },
+    {
+      "id": "KuKJjWeTKxw",
+      "title": "OpenAI's first \"PERSISTENT\" model is here...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-12T00:49:58Z",
+      "description": "My two game benchmarks are coming soon, let me know if you want to participate!\n\nquick note: at 11:58 I say \"15% percent, for some reason the audio makes it sound like 50%\"\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\n\n\n#ai #openai #llm",
+      "duration": "PT15M59S",
+      "view_count": 215098,
+      "like_count": 2438,
+      "comment_count": 488,
+      "url": "https://www.youtube.com/watch?v=KuKJjWeTKxw"
+    },
+    {
+      "id": "u-T9f3k7xoI",
+      "title": "AI JUST broke reality...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-09T01:22:46Z",
+      "description": "What if everything we think of as numbers, from geometry and algebra to prime numbers and cryptography, are just shadows of a deeper mathematical object we never knew existed? We break down Anthropic researcher Levent Alpöge's viral claim of a unified breakthrough (\"absolute shtukas\") that could topple math's biggest open problems, why Elon Musk weighed in, and what Anthropic's sudden ban on cryptographic research in Claude's Terms of Service could mean for encryption and science.\n\nThe latest AI News. Learn about LLMs, Gen AI and get ready for the rollout of AGI. Wes Roth covers the latest happenings in the world of OpenAI, Google, Anthropic, NVIDIA and Open Source AI.\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nChapters:\n00:00 What If Numbers Are Just Shadows?\n01:53 Anthropic Researcher Claims to Topple Math's Biggest Problems\n04:32 What Is an \"Absolute Shtuka\"?\n05:30 The Shadow Puppet Analogy Explained\n08:15 Finding \"The Right Definition\"\n09:51 Elon Musk Weighs In & \"Meeting the Integers for the First Time\"\n13:51 Why AI Sees Solutions Humans Can't\n16:01 A Century of Scientific Progress in a Day\n16:57 Anthropic Bans Cryptographic Research on Claude\n18:00 AI Discovers a 5-Star System\n18:18 Welcome to the Singularity\n\n#ai #anthropic #claude",
+      "duration": "PT19M22S",
+      "view_count": 592996,
+      "like_count": 8554,
+      "comment_count": 2815,
+      "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-20T20:11:51Z",
+    "count": 5
+  }
+}
