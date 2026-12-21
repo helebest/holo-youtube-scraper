@@ -20,9 +20,9 @@
       "published_at": "2026-12-20T19:55:19Z",
       "description": "Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you’re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you’re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing this video\n02:37 The 10-minute challenge",
       "duration": "PT2M53S",
-      "view_count": 4116,
-      "like_count": 313,
-      "comment_count": 78,
+      "view_count": 312802,
+      "like_count": 4429,
+      "comment_count": 597,
       "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-12-19T17:04:35Z",
       "description": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s native audio and video understanding to the test!\n\nChapters\n\n0:00 Introduction\n1:09 Coding with GPT-6.3 Astra\n2:52 Persistent mode in Codex & 3D modeling\n5:01 Frontend design\n6:09 Native audio and video understanding",
       "duration": "PT8M16S",
-      "view_count": 429292,
-      "like_count": 5680,
-      "comment_count": 699,
+      "view_count": 493790,
+      "like_count": 6150,
+      "comment_count": 720,
       "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
     },
     {
@@ -44,8 +44,8 @@
       "published_at": "2026-12-19T15:00:35Z",
       "description": "82 projects. One day at OpenAI HQ.\n\nDevelopers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain.\n\nMeet the builders behind the Built for ChatGPT Hackathon.\n\n#ChatGPT #Codex #Hackathon",
       "duration": "PT1M30S",
-      "view_count": 5585,
-      "like_count": 274,
+      "view_count": 8058,
+      "like_count": 378,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8"
     },
@@ -56,9 +56,9 @@
       "published_at": "2026-12-18T23:37:19Z",
       "description": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video.\n\nOn Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan.\n\nLearn more about GPT‑6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT4M6S",
-      "view_count": 235519,
-      "like_count": 3433,
-      "comment_count": 489,
+      "view_count": 253411,
+      "like_count": 3557,
+      "comment_count": 496,
       "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo"
     },
     {
@@ -68,15 +68,15 @@
       "published_at": "2026-12-18T19:52:10Z",
       "description": "",
       "duration": "PT1M10S",
-      "view_count": 5311,
-      "like_count": 206,
-      "comment_count": 20,
+      "view_count": 7108,
+      "like_count": 246,
+      "comment_count": 23,
       "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-20T20:11:47Z",
+    "generated_at": "2026-12-21T12:04:15Z",
     "count": 5
   }
 }

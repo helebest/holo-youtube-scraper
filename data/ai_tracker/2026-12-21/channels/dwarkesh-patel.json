@@ -14,15 +14,27 @@
   "date": "2026-12-21",
   "result": [
     {
+      "id": "NK0tKg7lyAc",
+      "title": "The Only Way to Test AI Alignment Is to Ship It",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-20T21:20:37Z",
+      "description": "",
+      "duration": "PT1M24S",
+      "view_count": 5519,
+      "like_count": 148,
+      "comment_count": 13,
+      "url": "https://www.youtube.com/watch?v=NK0tKg7lyAc"
+    },
+    {
       "id": "wbRudJPOFG4",
       "title": "How powerful is the AI we can’t use?",
       "channel_title": "Dwarkesh Patel",
       "published_at": "2026-12-18T20:08:27Z",
       "description": "",
       "duration": "PT1M6S",
-      "view_count": 32554,
-      "like_count": 497,
-      "comment_count": 65,
+      "view_count": 34794,
+      "like_count": 532,
+      "comment_count": 71,
       "url": "https://www.youtube.com/watch?v=wbRudJPOFG4"
     },
     {
@@ -32,9 +44,9 @@
       "published_at": "2026-12-17T01:03:16Z",
       "description": "",
       "duration": "PT1M49S",
-      "view_count": 94914,
-      "like_count": 1657,
-      "comment_count": 160,
+      "view_count": 98931,
+      "like_count": 1730,
+      "comment_count": 161,
       "url": "https://www.youtube.com/watch?v=CLvemZ1GMH8"
     },
     {
@@ -44,9 +56,9 @@
       "published_at": "2026-12-15T20:15:11Z",
       "description": "",
       "duration": "PT1M38S",
-      "view_count": 126564,
-      "like_count": 2144,
-      "comment_count": 176,
+      "view_count": 129665,
+      "like_count": 2212,
+      "comment_count": 179,
       "url": "https://www.youtube.com/watch?v=07CPHWmm988"
     },
     {
@@ -56,27 +68,15 @@
       "published_at": "2026-12-14T18:18:44Z",
       "description": "",
       "duration": "PT1M25S",
-      "view_count": 70083,
-      "like_count": 992,
+      "view_count": 72325,
+      "like_count": 1013,
       "comment_count": 102,
       "url": "https://www.youtube.com/watch?v=-8I-Vfmd66Q"
-    },
-    {
-      "id": "HcaejOboGlk",
-      "title": "AI labs shouldn’t get to keep the best AI for themselves",
-      "channel_title": "Dwarkesh Patel",
-      "published_at": "2026-12-12T20:00:22Z",
-      "description": "",
-      "duration": "PT1M35S",
-      "view_count": 24934,
-      "like_count": 1042,
-      "comment_count": 82,
-      "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-20T20:11:43Z",
+    "generated_at": "2026-12-21T12:04:12Z",
     "count": 5
   }
 }
