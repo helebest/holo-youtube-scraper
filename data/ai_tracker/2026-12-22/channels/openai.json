@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-22",
+  "result": [
+    {
+      "id": "Q1ZCj4CJ8-o",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-21T19:00:34Z",
+      "description": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on.\n\nWhen the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%.\n\nIn this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to investigate potential bugs, understand dependencies across repositories, and catch issues that might otherwise go unnoticed.\n\nRead the full story: https://openai.com/business/customer-stories/qodo/",
+      "duration": "PT1M24S",
+      "view_count": 6168,
+      "like_count": 47,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
+    },
+    {
+      "id": "xEXg5UPsouw",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-21T17:25:22Z",
+      "description": "Everyone’s ready to dive into 2027. Almost everyone.\n\nHappy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+      "duration": "PT27S",
+      "view_count": 44558,
+      "like_count": 597,
+      "comment_count": 84,
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw"
+    },
+    {
+      "id": "Fe1KhJWR-UI",
+      "title": "The future of game development",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-21T14:12:43Z",
+      "description": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager.\n\nWe worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in Unreal Engine, drawing on what we learned from experts at Epic Games.\n\nRead the full story: https://openai.com/index/next-generation-game-development/",
+      "duration": "PT4M13S",
+      "view_count": 227731,
+      "like_count": 4332,
+      "comment_count": 597,
+      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI"
+    },
+    {
+      "id": "X4SyCMN4P8Y",
+      "title": "How physicists are using GPT-Ada",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-21T14:12:19Z",
+      "description": "GPT-Ada is the first AI model available through OpenAI Voyager. In two new preprints, physicists describe how they used it to make progress on decades-old problems in cosmology and particle physics.\n\nEva Silverstein and her collaborators explain how GPT-Ada helped them develop a simpler model of an accelerating universe. Nathaniel Craig shares how he used it to explore a new way to simulate the Standard Model of particle physics over time.\n\nLearn more: https://openai.com/index/gpt-ada-physics/",
+      "duration": "PT2M20S",
+      "view_count": 182510,
+      "like_count": 2250,
+      "comment_count": 229,
+      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y"
+    },
+    {
+      "id": "k6k-l4MAPCg",
+      "title": "Introducing OpenAI Voyager",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-21T14:10:11Z",
+      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe’ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT-Ada. We used it to create this entire video.\n\nLearn more: https://openai.com/index/voyager",
+      "duration": "PT1M19S",
+      "view_count": 1080004,
+      "like_count": 18217,
+      "comment_count": 1890,
+      "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-21T23:07:46Z",
+    "count": 5
+  }
+}
