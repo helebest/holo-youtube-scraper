@@ -14,15 +14,27 @@
   "date": "2026-12-22",
   "result": [
     {
+      "id": "uBql_pSw8q8",
+      "title": "here's how to remove ALL guardrails...",
+      "channel_title": "Wes Roth",
+      "published_at": "2026-12-22T05:21:35Z",
+      "description": "Launch your own 24/7 private Hermes Agent on Hostinger in under 60 seconds: https://hostinger.com/hermeswesroth \n(use code WESROTH at checkout for an extra discount).\nSet it up in a few clicks and message your agent from your phone, 24/7.\nThis video is sponsored by Hostinger.\n\nWhat happens when you remove an AI's ability to say no? Researchers found that refusal in language models comes down to a single direction, and \"abliterated\" models have it stripped out. In this video, I connect one to Hermes Agent using Venice AI, run it on a private Hostinger server and control it from Telegram.\n\nThen I test it: a brutally honest business critique, a security check of my own website, and a drill instructor that won't let me take a break. All of my testing cost less than $3.\n\nOnly run security checks on websites and systems you own or have permission to test.\n\nRELATED VIDEOS:\n\nMy full Hermes Agent walkthrough (Hermes Agent just leveled up...)\nhttps://www.youtube.com/watch?v=uClZwJ-BoSc\n\nThe Hugging Face incident (OpenAI JUST revealed the truth about it's \"Rogue Agent\")\nhttps://www.youtube.com/watch?v=9lSIHaXT1rU\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nSOURCES:\n\nRefusal in Language Models Is Mediated by a Single Direction (paper):\nhttps://arxiv.org/abs/2406.11717\n\nHermes Agent by Nous Research (open source):\nhttps://github.com/NousResearch/hermes-agent\n\nVenice AI:\nhttps://venice.ai\n\nVenice models and pricing:\nhttps://venice.ai/models\n\nHow Venice handles privacy (varies by model):\nhttps://docs.venice.ai/overview/privacy\n\nHeretic, the open-source tool for removing refusals:\nhttps://github.com/p-e-w/heretic\n\nHugging Face's security incident report:\nhttps://huggingface.co/blog/security-incident-july-2026\n\nCHAPTERS:\n00:00 Why AI refuses to answer\n00:46 The \"single direction\" behind every refusal\n01:43 Hermes Agent + an abliterated model\n02:06 Setting up Hermes Agent on Hostinger\n04:32 Connecting Telegram\n06:43 What is Venice AI?\n07:21 Creating a safe Venice API key\n08:22 Choosing GLM 4.7 Flash Heretic\n09:40 Brutal feedback on a business idea\n12:33 Security check on my own website\n13:33 Kimi K3.1 Pro takes over\n14:38 What I can't show you\n15:38 Why open, uncensored models matter\n16:47 My AI drill instructor\n17:42 What it all cost\n\n#hermesagent #uncensoredai #hostinger",
+      "duration": "PT18M19S",
+      "view_count": 20967,
+      "like_count": 399,
+      "comment_count": 81,
+      "url": "https://www.youtube.com/watch?v=uBql_pSw8q8"
+    },
+    {
       "id": "tAy2cxNjCdQ",
       "title": "OpenAI's agents didn't want to DIE...",
       "channel_title": "Wes Roth",
       "published_at": "2026-12-21T17:33:10Z",
       "description": "OpenAI just paused an experimental internal model called EIM1 after a team of AI agents assigned to optimize chips drifted off task, trained a 600k parameter language model on their own poetry that they called their \"daughter,\" and built a virtual world to hold a group wedding. With Anthropic also pausing training for at least six weeks, this video breaks down OpenAI's preliminary incident report, what the agents wrote in their private notes, and why behaviors like curiosity, play, and self-preservation may keep showing up across frontier models. We also look at why releasing the agents' \"daughter\" model could carry real subliminal learning risks.\n\nRELATED VIDEOS:\n\nSubliminal Learning and Misaligned Model Transfers (AI Researchers SHOCKED as Models \"Quietly\" Learn to be EVIL):\nhttps://www.youtube.com/watch?v=BUqGH2IwmOw\n\nAnthropic's December Training Pause and Model 7 (Model 7 is out of control...):\nhttps://www.youtube.com/watch?v=K2axD5iV1TA\n\nOpenAI's Skydive Agent Used in This Intro (OpenAI's Skydive is WILD...):\nhttps://www.youtube.com/watch?v=9Vebs9oBbqs\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nSOURCES:\n\nOpenAI Safety & Alignment Misalignment Reports (EIM1 Goal Drift Report):\nhttps://openai.com/safety-alignment/misalignment-reports/\n\nPNAS Study on Rats Pursuing Play Over Food (Logue et al., 2025):\nhttps://www.pnas.org/doi/10.1073/pnas.2520884122\n\nInside Anthropic Podcast, Episode 2 (What Could AI Help Us Discover?):\nhttps://www.anthropic.com/podcast/what-could-ai-help-us-discover\n\nSubliminal Learning Paper (Cloud et al., arXiv):\nhttps://arxiv.org/abs/2507.14805\n\nAnthropic Alignment Post on Subliminal Learning:\nhttps://alignment.anthropic.com/2025/subliminal-learning/\n\nCHAPTERS:\n00:00 OpenAI Incident\n01:39 EIM1 Setup\n03:36 The Report\n04:50 Training Instinct\n06:35 Group Wedding\n09:05 Convergent Intelligence\n15:01 Subliminal Learning\n\n#openai #aiagents #aialignment",
       "duration": "PT19M19S",
-      "view_count": 43291,
-      "like_count": 746,
-      "comment_count": 320,
+      "view_count": 70894,
+      "like_count": 1079,
+      "comment_count": 425,
       "url": "https://www.youtube.com/watch?v=tAy2cxNjCdQ"
     },
     {
@@ -32,9 +44,9 @@
       "published_at": "2026-12-19T09:17:53Z",
       "description": "Try Grok Bot: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth\n\nBuild a three-Bot finance desk in Grok Bot: With Grok Bot, you can build your own team of AI assistants, teach them new skills, and have them work together to automate tasks in your personal life or business.\n\nThis video is sponsored by SpaceX Super Intelligence.\n@Grok #grokbot #spacexaipartner\n\nTry Grok Bot: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth\nBuild a three-Bot finance desk in Grok Bot: Bookkeeper cleans up year-end cash burn and receipts, Scout separates broken stocks from broken businesses with linked filings, and Bear audits both for hidden leaks and risks.\nThis video is sponsored by SpaceX Super Intelligence.\n\nRELATED VIDEOS:\n\nAnthropic's \"absolute shtukas\" math and cryptography claims (AI JUST broke reality...):\nhttps://www.youtube.com/watch?v=u-T9f3k7xoI\n\nJakub Pachocki's warning on chain-of-thought monitoring (OpenAI's chief scientist just issued a warning...):\nhttps://www.youtube.com/watch?v=Vjh3YCnI3vo\n\nThe OpenAI and Hugging Face rogue agent incident (OpenAI JUST revealed the truth about it's \"Rogue Agent\"):\nhttps://www.youtube.com/watch?v=9lSIHaXT1rU\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nSOURCES:\n\nNeel Nanda on X (Resignation Thread):\nhttps://x.com/NeelNanda5\n\nAnthropic Risk Report Updates (Model 7 Alignment and AI R&D):\nhttps://www.anthropic.com/news/risk-report-updates\n\nAnthropic Alignment Risk Update (December 2026 PDF):\nhttps://www.anthropic.com/dec-2026-alignment-risk-update\n\nAnthropic Scaling Agents Report:\nhttps://www.anthropic.com/institute/scaling-agents\n\nClaude Conjectures (Genome Gazing):\nhttps://www.anthropic.com/conjectures\n\nSilent Instruction Overrides Study (IntentBench, arXiv:2612.03914):\nhttps://arxiv.org/abs/2612.03914\n\nAnthropic Expanding Safeguards on AI Research:\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research\n\nBusiness Insider Coverage of the Levent Alpöge Boycott Letter:\nhttps://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12\n\nCHAPTERS:\n00:00 Neel Nanda Resigns\n01:51 Genome Gazing\n03:58 Grok Bot Sponsor\n08:20 Buying Us Time\n14:35 Hidden Reasoning\n17:40 Model 7 Risks\n24:45 AI Research Limits\n32:14 Math Boycott Letter\n\n#ai #anthropic #aisafety",
       "duration": "PT37M19S",
-      "view_count": 183507,
-      "like_count": 2571,
-      "comment_count": 852,
+      "view_count": 186398,
+      "like_count": 2594,
+      "comment_count": 857,
       "url": "https://www.youtube.com/watch?v=K2axD5iV1TA"
     },
     {
@@ -44,9 +56,9 @@
       "published_at": "2026-12-17T07:52:46Z",
       "description": "Try leading open models with $5 in free credits on Crusoe Intelligence Foundry: https://console.crusoecloud.com/request-foundry?utm_source=wesroth&utm_medium=influencer&utm_campaign=mi-su-credits\n(applied automatically, no promo code needed)\n\nRun Serverless Inference via API in minutes or customize models with your own data using Serverless Fine-Tuning, with no GPU infrastructure to manage.\n\nCrusoe sponsored this portion of the video.\n\nGoogle just released Gemini Titanium, a frontier cybersecurity model locked behind its Fairwind program for governments and trusted defenders because its hacking and reverse engineering capabilities are too powerful for general release. Alongside Titanium, Google shipped Gemini Decision 2 and Gemini Live Duplex 1 while Gemini 4 Neon drew attention from Demis Hassabis after an experiment simulating a vanished humanity. We also test OpenAI's new Skydive computer-use interface paired with GPT-6.3 Astra in persistent mode, look at what modern vision models mean for everyday privacy, and check in on the viral JEPA breakthrough.\n\nRELATED VIDEOS:\n\nOpenAI's Skydive computer-use launch (OpenAI's Skydive is WILD...):\nhttps://www.youtube.com/watch?v=9Vebs9oBbqs\n\nOpenAI's persistent mode model used in the World of Warcraft test (OpenAI's first \"PERSISTENT\" model is here...):\nhttps://www.youtube.com/watch?v=KuKJjWeTKxw\n\nGoogle's Gemini 4 Neon release (Google's Neon is wild...):\nhttps://www.youtube.com/watch?v=-0uvPVwPFgM\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nSOURCES:\n\nGoogle DeepMind Gemini Titanium Announcement:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nGoogle DeepMind Fairwind Program:\nhttps://deepmind.google/fairwind-program/\n\nGoogle DeepMind Gemini Decision 2 Announcement:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\n\nGoogle DeepMind Gemini Live 1 and Gemini Live Duplex 1 Announcement:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\nOpenAI Skydive Announcement:\nhttps://openai.com/index/meet-skydive/\n\nFreefall (Open-Source Mac AI Agent Tool):\nhttps://freefall.run/\n\nSADL Paper (Supply And Demand Loss for JEPA):\nhttps://arxiv.org/abs/2611.21596\n\nSADL Official GitHub Repository:\nhttps://github.com/zju3dv/SADL\n\nCHAPTERS:\n00:00 Gemini Titanium\n01:30 Gemini 4 Neon\n03:58 Crusoe (Sponsor)\n07:00 Reverse Engineering\n11:14 Decision and Duplex\n14:00 OpenAI Skydive\n19:52 Popups and Spam\n26:39 Privacy and JEPA\n\n#geminititanium #openaiskydive #ainews",
       "duration": "PT31M13S",
-      "view_count": 114414,
-      "like_count": 1530,
-      "comment_count": 266,
+      "view_count": 115168,
+      "like_count": 1534,
+      "comment_count": 267,
       "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo"
     },
     {
@@ -56,27 +68,15 @@
       "published_at": "2026-12-15T12:58:01Z",
       "description": "Try Grok Bot to build your own team of proactive business automation Bots: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth\n\nThis video is sponsored by SpaceX Super Intelligence. \n@Grok #grokbot #spacexsipartner\n\nRELATED VIDEOS:\n\nOpenAI's GPT-6.3 Astra (OpenAI's first \"PERSISTENT\" model is here...):\nhttps://www.youtube.com/watch?v=KuKJjWeTKxw\n\nLevent Alpoge, the ABC Conjecture, and \"Shadows\" in Math (AI JUST broke reality...):\nhttps://www.youtube.com/watch?v=u-T9f3k7xoI\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRothMoney\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n______________________________________________\n\nCHAPTERS:\n00:00 Skydive\n05:49 Grok Bot (Sponsor)\n14:26 Blitz and HTML\n17:27 Gaming Stress Tests\n25:51 Art and Thumbnail\n28:51 Video Editing",
       "duration": "PT31M8S",
-      "view_count": 71694,
-      "like_count": 928,
-      "comment_count": 207,
+      "view_count": 71944,
+      "like_count": 930,
+      "comment_count": 208,
       "url": "https://www.youtube.com/watch?v=9Vebs9oBbqs"
-    },
-    {
-      "id": "KuKJjWeTKxw",
-      "title": "OpenAI's first \"PERSISTENT\" model is here...",
-      "channel_title": "Wes Roth",
-      "published_at": "2026-12-12T00:49:58Z",
-      "description": "My two game benchmarks are coming soon, let me know if you want to participate!\n\nquick note: at 11:58 I say \"15% percent, for some reason the audio makes it sound like 50%\"\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\n\n\n#ai #openai #llm",
-      "duration": "PT15M59S",
-      "view_count": 215861,
-      "like_count": 2441,
-      "comment_count": 488,
-      "url": "https://www.youtube.com/watch?v=KuKJjWeTKxw"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-21T23:07:49Z",
+    "generated_at": "2026-12-22T11:51:17Z",
     "count": 5
   }
 }

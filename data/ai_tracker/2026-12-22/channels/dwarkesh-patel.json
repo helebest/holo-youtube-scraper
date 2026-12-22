@@ -14,14 +14,26 @@
   "date": "2026-12-22",
   "result": [
     {
+      "id": "3nAJje4NWtI",
+      "title": "A 2018 Warning About AI That Came True",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-22T01:19:50Z",
+      "description": "",
+      "duration": "PT1M49S",
+      "view_count": 16713,
+      "like_count": 446,
+      "comment_count": 30,
+      "url": "https://www.youtube.com/watch?v=3nAJje4NWtI"
+    },
+    {
       "id": "NK0tKg7lyAc",
       "title": "The Only Way to Test AI Alignment Is to Ship It",
       "channel_title": "Dwarkesh Patel",
       "published_at": "2026-12-20T21:20:37Z",
       "description": "",
       "duration": "PT1M24S",
-      "view_count": 7138,
-      "like_count": 183,
+      "view_count": 7929,
+      "like_count": 195,
       "comment_count": 16,
       "url": "https://www.youtube.com/watch?v=NK0tKg7lyAc"
     },
@@ -32,8 +44,8 @@
       "published_at": "2026-12-18T20:08:27Z",
       "description": "",
       "duration": "PT1M6S",
-      "view_count": 36004,
-      "like_count": 550,
+      "view_count": 37149,
+      "like_count": 571,
       "comment_count": 71,
       "url": "https://www.youtube.com/watch?v=wbRudJPOFG4"
     },
@@ -44,9 +56,9 @@
       "published_at": "2026-12-17T01:03:16Z",
       "description": "",
       "duration": "PT1M49S",
-      "view_count": 101079,
-      "like_count": 1765,
-      "comment_count": 162,
+      "view_count": 103535,
+      "like_count": 1792,
+      "comment_count": 166,
       "url": "https://www.youtube.com/watch?v=CLvemZ1GMH8"
     },
     {
@@ -56,27 +68,15 @@
       "published_at": "2026-12-15T20:15:11Z",
       "description": "",
       "duration": "PT1M38S",
-      "view_count": 134481,
-      "like_count": 2318,
-      "comment_count": 187,
+      "view_count": 141273,
+      "like_count": 2432,
+      "comment_count": 200,
       "url": "https://www.youtube.com/watch?v=07CPHWmm988"
-    },
-    {
-      "id": "-8I-Vfmd66Q",
-      "title": "What will AI actually look like next year?",
-      "channel_title": "Dwarkesh Patel",
-      "published_at": "2026-12-14T18:18:44Z",
-      "description": "",
-      "duration": "PT1M25S",
-      "view_count": 73440,
-      "like_count": 1026,
-      "comment_count": 103,
-      "url": "https://www.youtube.com/watch?v=-8I-Vfmd66Q"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-21T23:07:42Z",
+    "generated_at": "2026-12-22T11:51:09Z",
     "count": 5
   }
 }
