@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Marques Brownlee",
+    "tier": "tier2_consumer",
+    "handle": "@mkbhd",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCBJycsmduvYEL83R_U4JriQ"
+  },
+  "date": "2026-12-23",
+  "result": [
+    {
+      "id": "_9Jn2j6tcO0",
+      "title": "Santa IS Real",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-21T22:27:23Z",
+      "description": "There is actually a full list: https://swipeblocked.com/",
+      "duration": "PT54S",
+      "view_count": 947786,
+      "like_count": 38483,
+      "comment_count": 1391,
+      "url": "https://www.youtube.com/watch?v=_9Jn2j6tcO0"
+    },
+    {
+      "id": "565uU9YEP18",
+      "title": "I'm Sorry for Starting This",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-19T02:11:29Z",
+      "description": "Should've seen this coming.\n\nProtect your new iPhone Duo with dbrand at http://dbrand.com/iphone-duo\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+      "duration": "PT13M41S",
+      "view_count": 5594887,
+      "like_count": 112335,
+      "comment_count": 5642,
+      "url": "https://www.youtube.com/watch?v=565uU9YEP18"
+    },
+    {
+      "id": "FKPw0JcmFrE",
+      "title": "Smartphone Awards 2026!",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-16T22:47:30Z",
+      "description": "The best (and worst) smartphones of 2026!\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD\n\n0:00 Intro\n1:03 Best Big Phone\n2:43 Best Small Phone\n3:51 Best Feature\n7:17 Best Camera\n10:52 Best Value\n13:14 Best Battery\n15:28 Best Design\n18:43 Best Foldable\n22:20 Most Improved\n25:00 Bust of the Year\n28:20 Phone of the Year",
+      "duration": "PT33M33S",
+      "view_count": 4722150,
+      "like_count": 95318,
+      "comment_count": 15213,
+      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE"
+    },
+    {
+      "id": "E-LHnS-93Do",
+      "title": "10Gbps!",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-09T19:40:07Z",
+      "description": "MKBHQ Internet",
+      "duration": "PT1M33S",
+      "view_count": 2253460,
+      "like_count": 76488,
+      "comment_count": 1994,
+      "url": "https://www.youtube.com/watch?v=E-LHnS-93Do"
+    },
+    {
+      "id": "m4sSThxGQL4",
+      "title": "Is Motorola... Back?",
+      "channel_title": "Marques Brownlee",
+      "published_at": "2026-12-06T20:48:09Z",
+      "description": "Out of nowhere, Moto Signature 27 is literally one of the best phones of the year.\n\nGet your last-minute Holiday shopping done with Best Buy at https://creatorlink.shop/4jXyrqT\n\n(Affiliate Link) Motorola Series 27: https://geni.us/rofwD\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\nPhone provided by Motorola for review.\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+      "duration": "PT15M17S",
+      "view_count": 9241590,
+      "like_count": 108120,
+      "comment_count": 6712,
+      "url": "https://www.youtube.com/watch?v=m4sSThxGQL4"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-22T21:34:43Z",
+    "count": 5
+  }
+}

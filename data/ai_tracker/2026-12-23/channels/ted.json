@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "TED",
+    "tier": "tier1_forum",
+    "handle": "@TED",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCAuUUnT6oDeKwE6v1NGQxug"
+  },
+  "date": "2026-12-23",
+  "result": [
+    {
+      "id": "UlBZJe-j0-I",
+      "title": "Electric cars are cool, but have you considered ostriches? #TEDTalks",
+      "channel_title": "TED",
+      "published_at": "2026-12-22T20:00:38Z",
+      "description": "Electric cars are cool, but have you considered ostriches? TED science curator David Biello explores the future of electric transportation with Kai, Kira and Masai — from batteries to flying cars. Watch the full episode of Actually Possible up now",
+      "duration": "PT1M27S",
+      "view_count": 1231,
+      "like_count": 62,
+      "comment_count": 5,
+      "url": "https://www.youtube.com/watch?v=UlBZJe-j0-I"
+    },
+    {
+      "id": "QtqM8g6kbTo",
+      "title": "Why Your Flying Car Will Be Electric | Actually Possible | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-22T16:00:27Z",
+      "description": "Kids today may never have to fill up a gas tank. TED science curator David Biello sits down with three curious kids to explore the electric technology that could make that possible. From silent school buses and battery-powered boats to flying cars, they explore what an electric future could look like, and what it would take for the US to get there within a decade.  (This episode is part of Actually Possible, where experts and kids explore how a better future is actually possible. This series is made with TED Countdown, an initiative to champion and accelerate solutions to the climate crisis.)\n\n0:00 - Actually Possible: Experts + Kids Explore a Better Future\n0:49 - Dirty diesel buses & ancient \"black goo\"\n3:09 - Enter the power of the battery\n4:33 -  Why aren't all cars electric? \n7:14 -  Electric trains, boats & planes?!\n8:32 - Where's my flying car?\n9:46 - Will my electric bill skyrocket?\n11:32 - Who's holding up the electric future?\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nhttps://youtu.be/QtqM8g6kbTo\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Transportation #ElectricFuture",
+      "duration": "PT13M6S",
+      "view_count": 19128,
+      "like_count": 88,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=QtqM8g6kbTo"
+    },
+    {
+      "id": "rctEOVDSdYw",
+      "title": "Clean Energy Got 99% Cheaper. Why Aren’t We Using It More? | Tom Steyer, Amy Harder | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-21T16:00:30Z",
+      "description": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom? Investor and climate activist Tom Steyer sits down with energy journalist Amy Harder to talk about a fix to the grid that could keep data centers running without new gas. Steyer also shares why the best way to get people to care about climate is to talk about their power bills. (Recorded at TED Countdown: The Next Ten on October 15, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/steyerharder\n\nhttps://youtu.be/rctEOVDSdYw\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #ClimateChange",
+      "duration": "PT12M38S",
+      "view_count": 98279,
+      "like_count": 754,
+      "comment_count": 102,
+      "url": "https://www.youtube.com/watch?v=rctEOVDSdYw"
+    },
+    {
+      "id": "U4C3aJNQ1wI",
+      "title": "How AI Agents Could Change Online Shopping | Tom Gruber | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-20T16:00:33Z",
+      "description": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don't need. What if there's another way? Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent that works only for you. (Recorded at TED@DubaiFutureWeek on November 18, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/tomgruber26\n\nhttps://youtu.be/U4C3aJNQ1wI\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #AI",
+      "duration": "PT13M37S",
+      "view_count": 80224,
+      "like_count": 427,
+      "comment_count": 59,
+      "url": "https://www.youtube.com/watch?v=U4C3aJNQ1wI"
+    },
+    {
+      "id": "qdA2RsUHUFA",
+      "title": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-19T16:00:25Z",
+      "description": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where machines succeed, where they stumble — and what those results reveal about our own minds. (Recorded at TEDxNewEngland on October 30, 2025)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/jenniferhu\n\nhttps://youtu.be/qdA2RsUHUFA \n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Technology",
+      "duration": "PT13M1S",
+      "view_count": 144598,
+      "like_count": 1138,
+      "comment_count": 47,
+      "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-22T21:34:42Z",
+    "count": 5
+  }
+}
