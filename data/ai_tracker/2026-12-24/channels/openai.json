@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "OpenAI",
+    "tier": "tier3_official",
+    "handle": "@OpenAI",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A"
+  },
+  "date": "2026-12-24",
+  "result": [
+    {
+      "id": "wEkJ3qe5adM",
+      "title": "Holiday Fireplace with dots",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-23T20:25:21Z",
+      "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/",
+      "duration": "PT1H",
+      "view_count": 1546,
+      "like_count": 156,
+      "comment_count": 58,
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
+    },
+    {
+      "id": "HW7Z91FmVYU",
+      "title": "What did you ship in 2026 that you’re most proud of?",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-23T19:01:17Z",
+      "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.\n\n🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s.\n💻 Theorem verified over 100 open-source projects for memory safety.\n🌎 Accordance expanded its tax library to cover more than 169 jurisdictions.\n🎬 Descript brought video editing to ChatGPT via MCP.\n\nYour turn. What did you ship?",
+      "duration": "PT1M",
+      "view_count": 870,
+      "like_count": 23,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU"
+    },
+    {
+      "id": "Ja10jidCRf8",
+      "title": "Create live music videos with Skydive",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-22T21:00:18Z",
+      "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+      "duration": "PT53S",
+      "view_count": 39860,
+      "like_count": 528,
+      "comment_count": 73,
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
+    },
+    {
+      "id": "LTjFyjJPhA0",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-22T19:48:07Z",
+      "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models.\n\nRead the full story: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
+      "duration": "PT1M",
+      "view_count": 19898,
+      "like_count": 174,
+      "comment_count": 25,
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0"
+    },
+    {
+      "id": "3Zat8CbqKqw",
+      "title": "What's new in ChatGPT for Financial Services",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-22T19:47:14Z",
+      "description": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.\n\nWith stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and PowerPoint.\n\nLearn more at https://openai.com/index/chatgpt-financial-services-updates/",
+      "duration": "PT1M48S",
+      "view_count": 190190,
+      "like_count": 1737,
+      "comment_count": 130,
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-23T21:24:40Z",
+    "count": 5
+  }
+}
