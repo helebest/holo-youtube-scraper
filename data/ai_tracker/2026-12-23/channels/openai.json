@@ -20,9 +20,9 @@
       "published_at": "2026-12-22T21:00:18Z",
       "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
       "duration": "PT53S",
-      "view_count": 1421,
-      "like_count": 109,
-      "comment_count": 27,
+      "view_count": 29446,
+      "like_count": 440,
+      "comment_count": 64,
       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-12-22T19:48:07Z",
       "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models.\n\nRead the full story: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
       "duration": "PT1M",
-      "view_count": 1308,
-      "like_count": 80,
-      "comment_count": 14,
+      "view_count": 15848,
+      "like_count": 150,
+      "comment_count": 22,
       "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0"
     },
     {
@@ -44,9 +44,9 @@
       "published_at": "2026-12-22T19:47:14Z",
       "description": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.\n\nWith stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and PowerPoint.\n\nLearn more at https://openai.com/index/chatgpt-financial-services-updates/",
       "duration": "PT1M48S",
-      "view_count": 6334,
-      "like_count": 382,
-      "comment_count": 46,
+      "view_count": 120287,
+      "like_count": 1321,
+      "comment_count": 110,
       "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw"
     },
     {
@@ -56,8 +56,8 @@
       "published_at": "2026-12-22T19:00:30Z",
       "description": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software.\n\nCo-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
       "duration": "PT21S",
-      "view_count": 793,
-      "like_count": 25,
+      "view_count": 3094,
+      "like_count": 70,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-12-21T19:00:34Z",
       "description": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on.\n\nWhen the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%.\n\nIn this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to investigate potential bugs, understand dependencies across repositories, and catch issues that might otherwise go unnoticed.\n\nRead the full story: https://openai.com/business/customer-stories/qodo/",
       "duration": "PT1M24S",
-      "view_count": 20472,
-      "like_count": 98,
+      "view_count": 22101,
+      "like_count": 101,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-22T21:34:45Z",
+    "generated_at": "2026-12-23T11:40:38Z",
     "count": 5
   }
 }
