@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Two Minute Papers",
+    "tier": "tier2_frontier",
+    "handle": "@TwoMinutePapers",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCbfYPyITQ-7l4upoX8nvctg"
+  },
+  "date": "2026-12-25",
+  "result": [
+    {
+      "id": "0m_ksWy_J9c",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel_title": "Two Minute Papers",
+      "published_at": "2026-12-24T19:59:42Z",
+      "description": "",
+      "duration": "PT32S",
+      "view_count": 1354,
+      "like_count": 28,
+      "comment_count": 2,
+      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c"
+    },
+    {
+      "id": "sv32lXG0BRQ",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "channel_title": "Two Minute Papers",
+      "published_at": "2026-12-24T16:44:59Z",
+      "description": "",
+      "duration": "PT44S",
+      "view_count": 2143,
+      "like_count": 38,
+      "comment_count": 2,
+      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ"
+    },
+    {
+      "id": "DUvM458rSL4",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+      "channel_title": "Two Minute Papers",
+      "published_at": "2026-12-22T17:09:08Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "duration": "PT7M58S",
+      "view_count": 110536,
+      "like_count": 2064,
+      "comment_count": 129,
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
+    },
+    {
+      "id": "WsdgTvE8N4A",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel_title": "Two Minute Papers",
+      "published_at": "2026-12-16T10:26:22Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "duration": "PT7M34S",
+      "view_count": 405505,
+      "like_count": 5719,
+      "comment_count": 489,
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A"
+    },
+    {
+      "id": "OvlxQGTuwow",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "channel_title": "Two Minute Papers",
+      "published_at": "2026-12-15T12:39:27Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/2131832153688113499\nhttps://x.com/norio/status/2131707015533871262\nhttps://x.com/emollick/status/2131471744556802165\nhttps://x.com/cfenghub/status/2131912233974223012\nhttps://x.com/earthtojake/status/2131870709098107222\nhttps://x.com/0x45o/status/2131834643787948391\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "duration": "PT6M13S",
+      "view_count": 257363,
+      "like_count": 3684,
+      "comment_count": 246,
+      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-24T21:21:08Z",
+    "count": 5
+  }
+}
