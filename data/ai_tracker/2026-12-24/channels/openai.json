@@ -20,9 +20,9 @@
       "published_at": "2026-12-23T20:25:21Z",
       "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/",
       "duration": "PT1H",
-      "view_count": 1546,
-      "like_count": 156,
-      "comment_count": 58,
+      "view_count": 20583,
+      "like_count": 411,
+      "comment_count": 105,
       "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
     },
     {
@@ -32,8 +32,8 @@
       "published_at": "2026-12-23T19:01:17Z",
       "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.\n\n🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s.\n💻 Theorem verified over 100 open-source projects for memory safety.\n🌎 Accordance expanded its tax library to cover more than 169 jurisdictions.\n🎬 Descript brought video editing to ChatGPT via MCP.\n\nYour turn. What did you ship?",
       "duration": "PT1M",
-      "view_count": 870,
-      "like_count": 23,
+      "view_count": 3230,
+      "like_count": 49,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU"
     },
@@ -44,9 +44,9 @@
       "published_at": "2026-12-22T21:00:18Z",
       "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
       "duration": "PT53S",
-      "view_count": 39860,
-      "like_count": 528,
-      "comment_count": 73,
+      "view_count": 45788,
+      "like_count": 565,
+      "comment_count": 86,
       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
     },
     {
@@ -56,9 +56,9 @@
       "published_at": "2026-12-22T19:48:07Z",
       "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models.\n\nRead the full story: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
       "duration": "PT1M",
-      "view_count": 19898,
-      "like_count": 174,
-      "comment_count": 25,
+      "view_count": 22369,
+      "like_count": 189,
+      "comment_count": 30,
       "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0"
     },
     {
@@ -68,15 +68,15 @@
       "published_at": "2026-12-22T19:47:14Z",
       "description": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.\n\nWith stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and PowerPoint.\n\nLearn more at https://openai.com/index/chatgpt-financial-services-updates/",
       "duration": "PT1M48S",
-      "view_count": 190190,
-      "like_count": 1737,
-      "comment_count": 130,
+      "view_count": 232821,
+      "like_count": 1933,
+      "comment_count": 139,
       "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-23T21:24:40Z",
+    "generated_at": "2026-12-24T11:45:34Z",
     "count": 5
   }
 }
