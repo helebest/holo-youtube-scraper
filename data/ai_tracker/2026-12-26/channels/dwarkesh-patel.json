@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-26",
+  "result": [
+    {
+      "id": "STDkVQCNCBM",
+      "title": "Why are simple chores so hard for robots? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-24T18:40:18Z",
+      "description": "",
+      "duration": "PT2M9S",
+      "view_count": 23623,
+      "like_count": 433,
+      "comment_count": 24,
+      "url": "https://www.youtube.com/watch?v=STDkVQCNCBM"
+    },
+    {
+      "id": "Nm6s_3kwdZw",
+      "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-23T18:30:19Z",
+      "description": "",
+      "duration": "PT1M12S",
+      "view_count": 23474,
+      "like_count": 393,
+      "comment_count": 30,
+      "url": "https://www.youtube.com/watch?v=Nm6s_3kwdZw"
+    },
+    {
+      "id": "ZbZjO1Qodh0",
+      "title": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-23T16:00:24Z",
+      "description": "",
+      "duration": "PT58S",
+      "view_count": 61123,
+      "like_count": 667,
+      "comment_count": 86,
+      "url": "https://www.youtube.com/watch?v=ZbZjO1Qodh0"
+    },
+    {
+      "id": "lVLinQ9gveU",
+      "title": "Will Most People Lose Their Jobs to AI? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-22T21:34:06Z",
+      "description": "",
+      "duration": "PT1M38S",
+      "view_count": 93291,
+      "like_count": 1300,
+      "comment_count": 188,
+      "url": "https://www.youtube.com/watch?v=lVLinQ9gveU"
+    },
+    {
+      "id": "ZEheHVY89Iw",
+      "title": "Are the big labs about to eat robotics? – Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-22T17:45:41Z",
+      "description": "Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world’s leading experts on RL.\n\nI pushed him on whether the big labs are just going to eat robotics.\n\nAIs are getting incredibly good at building simulations (building simulations is very RLable: are you able to write code that renders scenes/dynamics/deformation/etc that are indistinguishable from real footage?).\n\nAt the same time, computer use models like Skydive are getting really good at interleaving video, audio, and actions at incredibly high speeds.\n\nAnd what if we get automated AI researchers? They could iterate in simulation nonstop, designing algorithms that need very little fine-tuning on real-world data to master robot control (just as humans need very little fine-tuning within our lifetimes to master control of our own bodies). It seems like thousands of parallel robots could accumulate within weeks the amount of physical world experience that a human accumulates in the first 18 years of their life.\n\nSergey thinks simulation will be useful, but that ultimately, AIs need to be trained on actual outcomes. Just as LLMs were RLVRed on actual coding and math, robots will need to learn from acting in the real world.\n\nAnd there’s no internet of robot data to scrape, so he expects the most plentiful source to be deployed robots, whose experience makes the next model better.\n\nWe also discussed what the current LLM deployment tells us about robotics. So far, AI’s major economic impact has not been through replacing the median white-collar worker, like the accountant or the consultant.\n\nInstead, it’s been through intensifying the most valuable work (i.e. Jane Streeters or Meta engineers spending millions of dollars on tokens).\n\nThe implication for robotics might be that a large fraction of the initial robotics hardware over the next couple of years will be dedicated to higher-value use cases (like wiring up data centers, where finishing a week earlier is worth tens of millions of dollars), rather than widespread consumer household robotics.\n\n𝐄𝐏𝐈𝐒𝐎𝐃𝐄 𝐋𝐈𝐍𝐊𝐒\n* Transcript: https://www.dwarkesh.com/p/sergey-levine-2\n* Apple Podcasts: https://podcasts.apple.com/us/podcast/sergey-levine-will-we-unlock-general-purpose-robotics/id1516093381?i=1000808901254\n* Spotify: https://open.spotify.com/episode/0FHx82qoAncuHBkT7kydDH\n\n𝐒𝐏𝐎𝐍𝐒𝐎𝐑𝐒\n* Antithesis makes comprehensive software testing tractable by intelligently steering your tests toward the places bugs are most likely to be hiding. This makes it especially useful for catching bugs in complex, distributed systems like databases: the team behind Antithesis previously built FoundationDB, the database that powers iCloud. This is actually where they first developed an Antithesis-style solution to increase confidence in their own code. If you want to try it out on your software, go to https://antithesis.com/dwarkesh\n\n* WorkOS Atlas gives companies a secure way to let their employees vibe-code internal tools. Your IT team connects tools like Salesforce and Stripe to Atlas ahead of time. Then coding agents can ask Atlas for access to these tools, and admins can approve or deny requests as they come in. Atlas also hosts every vibe-coded app and puts it behind your company’s login, so you can make sure only the right people have access. Learn more at https://workos.com/atlas\n\n* Jane Street trains its own multi-trillion-parameter models, which means it ends up doing a lot of research on the science of deep learning. For example, two Jane Street researchers, Alex and Nitya, recently found evidence that classic scaling laws don’t hold for data weighting: small and large models pretty much ignore data weights, whereas medium-sized models take them into account. You can read their full writeup here: https://blog.janestreet.com/a-study-of-sequence-weighting-at-scale/. And if you’re excited by this sort of work, Jane Street is always hiring. Check out their research and engineering roles at https://janestreet.com/dwarkesh\n\nTo sponsor a future episode, visit https://dwarkesh.com/advertise.\n\n𝐓𝐈𝐌𝐄𝐒𝐓𝐀𝐌𝐏𝐒\n00:00:00 – Will LLMs just learn to use robots on their own?\n00:10:22 – Robotics has less data, so learning from experience will matter more\n00:17:09 – LLMs give robots the common sense they were missing\n00:24:17 – Robots could assemble IKEA furniture within a year\n00:28:02 – AI has to learn from its own actions to really understand the world\n00:36:55 – How robots will change the economy\n00:46:14 – Is it a good thing to automate physical work?\n00:55:14 – Is there a scaling law for robots?\n01:03:48 – Do we actually need continual learning?\n01:07:11 – Why RL works for coding but is much harder in the real world",
+      "duration": "PT1H10M46S",
+      "view_count": 404677,
+      "like_count": 3514,
+      "comment_count": 489,
+      "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-25T21:23:11Z",
+    "count": 5
+  }
+}

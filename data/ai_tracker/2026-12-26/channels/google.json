@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Google",
+    "tier": "tier3_official",
+    "handle": "@google",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA"
+  },
+  "date": "2026-12-26",
+  "result": [
+    {
+      "id": "1d1jVHOBHzQ",
+      "title": "In 2026, Alysa Liu rewrote the rules and became a top trending figure skater ⛸️ #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-22T17:08:42Z",
+      "description": "This year, #AlysaLiu stunned the world with her #FigureSkating and style.",
+      "duration": "PT7S",
+      "view_count": 3945579,
+      "like_count": 7861,
+      "comment_count": 59,
+      "url": "https://www.youtube.com/watch?v=1d1jVHOBHzQ"
+    },
+    {
+      "id": "ubTQ1TSgPDU",
+      "title": "In 2026, @Shakira shook the Search bar and became a top trending musician 💃 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-21T20:14:16Z",
+      "description": "The unofficial queen of soccer anthems had the world dancing to “Dai Dai” on repeat #GooglePartner #Shakira",
+      "duration": "PT34S",
+      "view_count": 8067191,
+      "like_count": 28522,
+      "comment_count": 549,
+      "url": "https://www.youtube.com/watch?v=ubTQ1TSgPDU"
+    },
+    {
+      "id": "AwwKGL3GUHw",
+      "title": "In 2026, after 13 years of waiting, GTA VI logged in as a top trending game 🌴 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-21T17:02:01Z",
+      "description": "Vice City is back. The memes can finally rest. #GTA6 #GrandTheftAuto #GTAVI",
+      "duration": "PT11S",
+      "view_count": 15288,
+      "like_count": 392,
+      "comment_count": 43,
+      "url": "https://www.youtube.com/watch?v=AwwKGL3GUHw"
+    },
+    {
+      "id": "IQe1htLUWik",
+      "title": "In 2026, “Choosin’ Texas” by @ellalangleymusic became a top trending song #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-19T00:03:53Z",
+      "description": "#EllaLangley broke records this year with #ChoosinTexas, the longest-running No. 1 hit in history.",
+      "duration": "PT11S",
+      "view_count": 3556918,
+      "like_count": 14644,
+      "comment_count": 152,
+      "url": "https://www.youtube.com/watch?v=IQe1htLUWik"
+    },
+    {
+      "id": "JFnMMPCUyw8",
+      "title": "In 2026, the @ValkyriesWNBA made history as champions and a top trending @WNBA team 🏆 #YearInSearch",
+      "channel_title": "Google",
+      "published_at": "2026-12-18T20:06:25Z",
+      "description": "Your 2026 #WNBA champions, the #GoldenStateValkyries, brought a title to the Bay 🏀 #GooglePartner",
+      "duration": "PT33S",
+      "view_count": 708294,
+      "like_count": 2208,
+      "comment_count": 60,
+      "url": "https://www.youtube.com/watch?v=JFnMMPCUyw8"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-25T21:23:15Z",
+    "count": 5
+  }
+}
