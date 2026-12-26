@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-27",
+  "result": [
+    {
+      "id": "qOfnhYx45o0",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-26T18:45:34Z",
+      "description": "",
+      "duration": "PT1M33S",
+      "view_count": 2321,
+      "like_count": 133,
+      "comment_count": 8,
+      "url": "https://www.youtube.com/watch?v=qOfnhYx45o0"
+    },
+    {
+      "id": "STDkVQCNCBM",
+      "title": "Why are simple chores so hard for robots? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-24T18:40:18Z",
+      "description": "",
+      "duration": "PT2M9S",
+      "view_count": 29239,
+      "like_count": 536,
+      "comment_count": 27,
+      "url": "https://www.youtube.com/watch?v=STDkVQCNCBM"
+    },
+    {
+      "id": "Nm6s_3kwdZw",
+      "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-23T18:30:19Z",
+      "description": "",
+      "duration": "PT1M12S",
+      "view_count": 27775,
+      "like_count": 445,
+      "comment_count": 34,
+      "url": "https://www.youtube.com/watch?v=Nm6s_3kwdZw"
+    },
+    {
+      "id": "ZbZjO1Qodh0",
+      "title": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-23T16:00:24Z",
+      "description": "",
+      "duration": "PT58S",
+      "view_count": 68841,
+      "like_count": 741,
+      "comment_count": 92,
+      "url": "https://www.youtube.com/watch?v=ZbZjO1Qodh0"
+    },
+    {
+      "id": "lVLinQ9gveU",
+      "title": "Will Most People Lose Their Jobs to AI? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-22T21:34:06Z",
+      "description": "",
+      "duration": "PT1M38S",
+      "view_count": 98776,
+      "like_count": 1369,
+      "comment_count": 197,
+      "url": "https://www.youtube.com/watch?v=lVLinQ9gveU"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-26T20:12:53Z",
+    "count": 5
+  }
+}

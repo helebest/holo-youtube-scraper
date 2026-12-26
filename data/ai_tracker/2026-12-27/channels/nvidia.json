@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "NVIDIA",
+    "tier": "tier3_official",
+    "handle": "@NVIDIA",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCHuiy8bXnmK5nisYHUd1J5g"
+  },
+  "date": "2026-12-27",
+  "result": [
+    {
+      "id": "Ot1dzVRdrNA",
+      "title": "Happy holidays from all of us at NVIDIA.",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-18T15:08:00Z",
+      "description": "💚",
+      "duration": "PT8S",
+      "view_count": 16933,
+      "like_count": 591,
+      "comment_count": 59,
+      "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA"
+    },
+    {
+      "id": "OQqZc8jLkHg",
+      "title": "Build it before you build it. ✈️",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-17T14:00:04Z",
+      "description": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins.\n\nNebius and Dassault Systèmes explore what AI factories can learn from aircraft design on the NVIDIA AI Podcast.",
+      "duration": "PT37S",
+      "view_count": 5243,
+      "like_count": 182,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
+    },
+    {
+      "id": "KopRwfR2RJg",
+      "title": "Building More Efficient AI Factories from Design to Production",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-17T11:00:10Z",
+      "description": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassault Systèmes at GTC Berlin to explore AI factory economics, from virtual twins and simulation to reliable infrastructure and accelerated engineering.\n\nDiscover what AI factories can learn from aircraft design, how Nebius approaches performance and capacity utilization, and how Dassault Systèmes uses AI companions to help engineers explore more design possibilities. Plus, hear how NVIDIA Vera Rubin opens opportunities to optimize power, cooling, and AI output.\n\nThis is the 12-minute best-moments edit. The full-length episode is on your favorite podcast platform! \n\nIn this episode:\n00:00 Introduction: Turning Electrons Into Intelligence\n00:24 What AI Factories Can Learn From Aircraft Design\n01:53 Building Reliable AI Infrastructure With Nebius\n02:31 Designing AI Factories With Virtual Twins\n04:21 The Economics of Bringing AI Capacity Online\n05:34 Unlocking Engineering Innovation With Accelerated Computing\n07:27 How AI Companions Transform Engineering\n09:45 Optimizing AI Factory Output With Vera Rubin\n10:30 Closing: From Design to Operation\n\nGuests\nMarc Boroditsky; Chief Revenue Officer, Nebius\nStéphane Sireau; VP, High-Tech Industry, Dassault Systèmes\n\nExplore more insights from Dassault Systèmes and Nebius in their GTC Berlin sessions:\nhttps://www.nvidia.com/en-us/on-demand/session/gtcberlin26-sb61241/?ncid=so-yout-952610 \nhttps://www.nvidia.com/en-us/on-demand/session/gtcberlin26-sb61134/?ncid=so-yout-893254",
+      "duration": "PT11M10S",
+      "view_count": 9019,
+      "like_count": 93,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg"
+    },
+    {
+      "id": "UbFxwXOqi9Y",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-11T20:30:17Z",
+      "description": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT39M44S",
+      "view_count": 14494,
+      "like_count": 136,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
+    },
+    {
+      "id": "aR-FiR0kMeQ",
+      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+      "channel_title": "NVIDIA",
+      "published_at": "2026-12-10T18:45:59Z",
+      "description": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC Washington, D.C. panel explores how researchers, government, and industry can adapt open models to local needs and help people make better-informed decisions.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "duration": "PT41M8S",
+      "view_count": 10016,
+      "like_count": 80,
+      "comment_count": 0,
+      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-26T20:12:59Z",
+    "count": 5
+  }
+}

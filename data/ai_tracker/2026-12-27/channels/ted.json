@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "TED",
+    "tier": "tier1_forum",
+    "handle": "@TED",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCAuUUnT6oDeKwE6v1NGQxug"
+  },
+  "date": "2026-12-27",
+  "result": [
+    {
+      "id": "aBu3eVtOgLo",
+      "title": "If you’ve got a complicated past with someone, this is your sign to revisit it #TEDTalks",
+      "channel_title": "TED",
+      "published_at": "2026-12-26T18:00:11Z",
+      "description": "Aria Florant cofounded a nonprofit to help accelerate the reparations movement in the US … but less than a year in, her partnership with her own cofounder fell apart. Drawing on what brought the two of them back together — plus lessons from South Africa, Germany and Colombia — she lays out a four-step process for repairing harm between two people or across an entire nation. Most people think reparations are all about money, she says, but true repair goes far beyond the financial.",
+      "duration": "PT1M46S",
+      "view_count": 1768,
+      "like_count": 106,
+      "comment_count": 7,
+      "url": "https://www.youtube.com/watch?v=aBu3eVtOgLo"
+    },
+    {
+      "id": "0QrcuwdifT8",
+      "title": "What We Can Learn from Parents with Disabilities | Marjorie Aunos | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-26T16:00:09Z",
+      "description": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that's because they're offering the right answers to the wrong questions. After years studying parents with disabilities (and then becoming one herself), she shares an approach to finding creative solutions that every parent can learn from. (Recorded at TEDxWesternU on January 27, 2023)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/marjorieaunos\n\nhttps://youtu.be/0QrcuwdifT8\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Culture",
+      "duration": "PT14M49S",
+      "view_count": 15338,
+      "like_count": 86,
+      "comment_count": 4,
+      "url": "https://www.youtube.com/watch?v=0QrcuwdifT8"
+    },
+    {
+      "id": "TGdBCAXS3tw",
+      "title": "If you want to work in the AI space, learn more about language models #TEDTalks",
+      "channel_title": "TED",
+      "published_at": "2026-12-25T18:00:23Z",
+      "description": "If you want to work in the AI space, Genta Winata recommends learning more about language models. He shares some of his journey becoming the Director of Applied Research at Capital One — and what it’s like to be at the intersection of innovation and technology. \n\n[Made possible with the support of @Capital One]",
+      "duration": "PT1M41S",
+      "view_count": 11067,
+      "like_count": 147,
+      "comment_count": 5,
+      "url": "https://www.youtube.com/watch?v=TGdBCAXS3tw"
+    },
+    {
+      "id": "JL0VqB-Qs7I",
+      "title": "Why Intuition Is the Heart of Music | Fabiola Reyna | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-25T16:00:13Z",
+      "description": "For guitarist and TED Fellow Fabiola Reyna, music is first and foremost a way of connecting — to ourselves, our ancestors and each other. They take us inside their creative process, discussing why great music starts with intuition, how they turned love and grief into an album and how they’re building space for people who feel stuck between cultures. (Recorded at TED Fellows Films on April 15, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/fabiolareyna\nhttps://youtu.be/JL0VqB-Qs7I\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks",
+      "duration": "PT7M12S",
+      "view_count": 59466,
+      "like_count": 220,
+      "comment_count": 8,
+      "url": "https://www.youtube.com/watch?v=JL0VqB-Qs7I"
+    },
+    {
+      "id": "LQg9BIJgdZU",
+      "title": "PSA for parents: You have influence over your child’s future, but you don’t have control #TEDTalks",
+      "channel_title": "TED",
+      "published_at": "2026-12-24T18:00:01Z",
+      "description": "Parents, take a deep breath: how your kids turn out isn't fully on you. Of course, parenting plays an important role in shaping who children become, but psychologist Yuko Munakata offers an alternative, research-backed reality that highlights how it's just one of many factors that influence the chaotic complexity of childhood development. A rethink for anyone wondering what made them who they are today and what it means to be a good parent.",
+      "duration": "PT1M9S",
+      "view_count": 16274,
+      "like_count": 358,
+      "comment_count": 6,
+      "url": "https://www.youtube.com/watch?v=LQg9BIJgdZU"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-26T20:12:54Z",
+    "count": 5
+  }
+}
