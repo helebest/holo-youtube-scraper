@@ -20,9 +20,9 @@
       "published_at": "2026-12-24T17:00:02Z",
       "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website.\n\nOn Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan.\n\nLearn more about GPT‑6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT3M43S",
-      "view_count": 192846,
-      "like_count": 2705,
-      "comment_count": 305,
+      "view_count": 212539,
+      "like_count": 2920,
+      "comment_count": 323,
       "url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
     },
     {
@@ -32,9 +32,9 @@
       "published_at": "2026-12-23T20:25:21Z",
       "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/",
       "duration": "PT1H",
-      "view_count": 30171,
-      "like_count": 490,
-      "comment_count": 124,
+      "view_count": 31692,
+      "like_count": 505,
+      "comment_count": 127,
       "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
     },
     {
@@ -44,8 +44,8 @@
       "published_at": "2026-12-23T19:01:17Z",
       "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.\n\n🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s.\n💻 Theorem verified over 100 open-source projects for memory safety.\n🌎 Accordance expanded its tax library to cover more than 169 jurisdictions.\n🎬 Descript brought video editing to ChatGPT via MCP.\n\nYour turn. What did you ship?",
       "duration": "PT1M",
-      "view_count": 5861,
-      "like_count": 82,
+      "view_count": 6190,
+      "like_count": 86,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU"
     },
@@ -56,8 +56,8 @@
       "published_at": "2026-12-22T21:00:18Z",
       "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
       "duration": "PT53S",
-      "view_count": 54999,
-      "like_count": 630,
+      "view_count": 57421,
+      "like_count": 653,
       "comment_count": 91,
       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-12-22T19:48:07Z",
       "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models.\n\nRead the full story: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
       "duration": "PT1M",
-      "view_count": 25300,
-      "like_count": 209,
+      "view_count": 25940,
+      "like_count": 214,
       "comment_count": 31,
       "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-25T21:23:14Z",
+    "generated_at": "2026-12-26T11:08:25Z",
     "count": 5
   }
 }
