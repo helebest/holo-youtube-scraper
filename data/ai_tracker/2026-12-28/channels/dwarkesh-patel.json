@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-28",
+  "result": [
+    {
+      "id": "Fmz0Fp_j188",
+      "title": "Robots will be everywhere and you won’t notice - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-27T18:24:46Z",
+      "description": "",
+      "duration": "PT1M23S",
+      "view_count": 4949,
+      "like_count": 168,
+      "comment_count": 24,
+      "url": "https://www.youtube.com/watch?v=Fmz0Fp_j188"
+    },
+    {
+      "id": "qOfnhYx45o0",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-26T18:45:34Z",
+      "description": "",
+      "duration": "PT1M33S",
+      "view_count": 52745,
+      "like_count": 1545,
+      "comment_count": 65,
+      "url": "https://www.youtube.com/watch?v=qOfnhYx45o0"
+    },
+    {
+      "id": "STDkVQCNCBM",
+      "title": "Why are simple chores so hard for robots? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-24T18:40:18Z",
+      "description": "",
+      "duration": "PT2M9S",
+      "view_count": 34447,
+      "like_count": 637,
+      "comment_count": 28,
+      "url": "https://www.youtube.com/watch?v=STDkVQCNCBM"
+    },
+    {
+      "id": "Nm6s_3kwdZw",
+      "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-23T18:30:19Z",
+      "description": "",
+      "duration": "PT1M12S",
+      "view_count": 33834,
+      "like_count": 516,
+      "comment_count": 35,
+      "url": "https://www.youtube.com/watch?v=Nm6s_3kwdZw"
+    },
+    {
+      "id": "ZbZjO1Qodh0",
+      "title": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-23T16:00:24Z",
+      "description": "",
+      "duration": "PT58S",
+      "view_count": 78306,
+      "like_count": 819,
+      "comment_count": 102,
+      "url": "https://www.youtube.com/watch?v=ZbZjO1Qodh0"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-27T20:48:29Z",
+    "count": 5
+  }
+}
