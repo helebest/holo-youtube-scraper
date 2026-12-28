@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T20:48:28Z",
+  "generated_at": "2026-12-28T13:29:26Z",
   "task_name": "ai_tracker",
   "mode": "latest_full",
   "timezone": "Asia/Shanghai",
   "channels_total": 17,
-  "channels_ok": 17,
-  "channels_failed": 0,
+  "channels_ok": 16,
+  "channels_failed": 1,
   "channels_skipped": 0,
-  "videos_total": 85
+  "videos_total": 80
 }

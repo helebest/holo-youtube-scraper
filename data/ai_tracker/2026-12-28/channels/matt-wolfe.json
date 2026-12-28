@@ -1,5 +1,5 @@
 {
-  "ok": true,
+  "ok": false,
   "task": "ai_tracker",
   "mode": "latest_full",
   "channel": {
@@ -12,71 +12,13 @@
     "resolved_channel_id": "UChpleBmo18P08aKCIgti38g"
   },
   "date": "2026-12-28",
-  "result": [
-    {
-      "id": "q91oImliFYw",
-      "title": "I Tested An \"AI Travel Agent\" On My Business Trip",
-      "channel_title": "Matt Wolfe",
-      "published_at": "2026-12-23T15:00:26Z",
-      "description": "I tested a free AI travel agent on the WORST travel week of my year… during CES in Las Vegas.\n\nHead to the link in the pinned comment to try @NavanEdge for yourself!\n\n#NavanEdge #AI #AITools #BusinessTravel\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
-      "duration": "PT1M49S",
-      "view_count": 7130,
-      "like_count": 136,
-      "comment_count": 14,
-      "url": "https://www.youtube.com/watch?v=q91oImliFYw"
-    },
-    {
-      "id": "SIB2b2K161o",
-      "title": "This 3D-Printed “Arm” Is Freakishly Strong",
-      "channel_title": "Matt Wolfe",
-      "published_at": "2026-12-22T19:35:10Z",
-      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
-      "duration": "PT48S",
-      "view_count": 17942,
-      "like_count": 469,
-      "comment_count": 8,
-      "url": "https://www.youtube.com/watch?v=SIB2b2K161o"
-    },
-    {
-      "id": "JZEhiOPv0Fs",
-      "title": "I Asked Claude Opus 5.6 to Impress Me...",
-      "channel_title": "Matt Wolfe",
-      "published_at": "2026-12-22T06:20:38Z",
-      "description": "Claude Opus and Sonnet 5.6 are here.\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\nResources From Today's Video:\nClaude 5.6 Announcement: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nFull Livestream: https://www.youtube.com/watch?v=e_MSUMAZ3B0\nSonnet Slide Edits: https://x.com/claudeai/status/2135145212263690320\nClaude Pricing: https://claude.com/pricing\nClaude 3D Builds: https://claude.com/resources/articles/claude-3d-builds\nHoliday Usage Boost: https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion\nFrontierCode 2.0: https://cognition.com/blog/frontier-code-2.0\nBenchCAD Demo: https://benchcad.com/blog/benchcad-2\nArtificial Analysis: https://artificialanalysis.ai/leaderboards/models\nBuseyBench Comparison: https://www.buseybench.com/compare?runs=run-claude-opus-5-6-openrouter-1797888258701-bh2zd%2Crun-claude-sonnet-5-6-openrouter-1797888262963-451qq\nPelican Drawings: https://x.com/simonw/status/2135106526583062812\nSimon’s Pelican Tests: https://simonwillison.net/2026/Dec/21/claude-5-6/\nClaire’s Sonnet Tests: https://www.youtube.com/watch?v=7ID1BI4H1wM&t=1899s\nSanta Tracker: https://x.com/clairevo/status/2135150145041993887\nTyler’s Cat Game: https://x.com/TylerNishida/status/2135121396691050799\nSurfing Game: https://x.com/Leo_Elory/status/2135137966590984366\nSurfing Breakdown: https://x.com/Leo_Elory/status/2135152231540257180\nEthan Mollick’s Post: https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep\nPlay Times Table: https://play-times-table.netlify.app/\nMoonslam: https://x.com/MatthewBerman/status/2135174002364805316\nOpus Deadline Test: https://www.youtube.com/watch?v=8uLH3ik23T0&t=705s\nChip to City: https://x.com/servasyy_ai/status/2135146778186125805\nEnisul Music Video: https://x.com/kieranklaassen/status/2135098380602982533\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nTime Stamps:\n0:00 Intro\n0:54 What’s New in Claude Opus 5.6 and Sonnet 5.6\n1:45 Pricing, Availability and Claude 3D Builds\n2:49 Benchmarks and Artificial Analysis\n4:12 Opus vs. Sonnet on the Same Website Prompt\n5:41 BuseyBench\n6:38 My Megabonk Test on Medium vs. Extra High\n8:17 Building and Riding a 3D Roller Coaster\n9:45 A Christmas Eve Home Video From 1994\n11:16 Turning the Home Video Into a Horror Game\n11:52 Creating a Realistic 3D Human\n12:31 Letting Claude Control Blender\n13:03 Opus vs. Astra on a 3D Wolf\n14:03 Turning the Wolf Into a Survival Game\n17:43 Opus vs. Astra Editing the Same Short\n21:01 Simon Willison’s Pelican Test\n21:27 How Claire Vo Used Sonnet at Work\n22:40 Times Table and Moonslam\n23:32 Chip to City and an Opus Music Video\n24:33 Should You Switch From ChatGPT to Claude?",
-      "duration": "PT26M27S",
-      "view_count": 159416,
-      "like_count": 2106,
-      "comment_count": 204,
-      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs"
-    },
-    {
-      "id": "e_MSUMAZ3B0",
-      "title": "Claude 5.6 Is Here! Let's Test It Live",
-      "channel_title": "Matt Wolfe",
-      "published_at": "2026-12-22T02:06:45Z",
-      "description": "Come hang out while I explore the world of AI in real time.\n\nWe'll test new AI tools, react to the latest news, watch videos, explore weird experiments, build cool stuff, and go down whatever rabbit holes we stumble across.\n\nNo script. No predetermined destination. Just curiosity, technology, and probably a little chaos.\n\nBring your questions, share cool stuff you've found, and let's see where this goes.",
-      "duration": "PT5H4M40S",
-      "view_count": 31197,
-      "like_count": 266,
-      "comment_count": 14,
-      "url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0"
-    },
-    {
-      "id": "kvvBeUA2fDU",
-      "title": "This Robot Bird Launched Itself Out of Water",
-      "channel_title": "Matt Wolfe",
-      "published_at": "2026-12-21T20:06:30Z",
-      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
-      "duration": "PT1M",
-      "view_count": 9859,
-      "like_count": 325,
-      "comment_count": 11,
-      "url": "https://www.youtube.com/watch?v=kvvBeUA2fDU"
-    }
-  ],
-  "error": null,
+  "result": [],
+  "error": {
+    "code": "HttpError",
+    "message": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2Cstatistics%2CcontentDetails&id=q91oImliFYw%2CSIB2b2K161o%2CJZEhiOPv0Fs%2Ce_MSUMAZ3B0%2CkvvBeUA2fDU%2CxgPeFszRqwY%2Cshv234jzvXY%2CgPHHwIfr_7Y%2CQOscc5DLlRQ%2CLMPo_oh-T1U%2CarDChGn9LJI%2CSNiOGPa752Q%2C3OWGetv_zGk%2Cz3k6g6RjQ9g%2C-HajZWdnZ-s%2C4jnAd8OTUCg%2CtFy9VPSs1Xw%2CBf2pAcn394M%2CF3-3L9NtaeY%2CMnpZBhxzFss%2CvWbrjkqwXkQ%2CXLluTk3LyKY%2C7URsZ4F9BNs%2CgUlFwEG_lD0%2C4omPdu3mAEE%2CBWpsNrkt6Z4%2CPQYURWk9-w0%2Cu1ozwejEwBo%2C8RNSJ6Ud4nY%2CGFxHjrYwoFk%2C7_pMINxEEPU%2CwqNIzUmNt9M%2CYbZDDCHDSnE%2C-oA6oLxWpJg%2ChT0qW_DRFLw%2CJVHkb8PTMvc%2CLxKNPrXBuyU%2CbtjS7OaffpM%2CETw45WHQ6Z4%2CX3r-mZtPfP8%2CG_Jrexy_5Bg%2CiTe0IB5Ugf8%2CIehCboBcYsA%2Cpvl3z_GyU2Y%2CXtb3Pua0e8s%2CMt54ez7xsiI%2CisqwXApzV5E%2CGcFRheDNh5U%2C2TM8W66NI_8%2CjKjir4-HmQI&key=[REDACTED]&alt=json returned \"The request cannot access user rating information. This error may occur because the request is not properly authorized to use the <code>myRating</code> parameter.\". Details: \"[{'message': 'The request cannot access user rating information. This error may occur because the request is not properly authorized to use the <code>myRating</code> parameter.', 'domain': 'youtube.video', 'reason': 'forbidden', 'location': 'myRating', 'locationType': 'parameter'}]\">"
+  },
   "meta": {
-    "generated_at": "2026-12-27T20:48:34Z",
-    "count": 5
+    "generated_at": "2026-12-28T13:29:32Z",
+    "count": 0
   }
 }
