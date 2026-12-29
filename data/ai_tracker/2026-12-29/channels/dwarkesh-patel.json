@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-29",
+  "result": [
+    {
+      "id": "RG5qK3J2fzs",
+      "title": "Why would we want robots to take our jobs? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-29T00:30:48Z",
+      "description": "",
+      "duration": "PT1M12S",
+      "view_count": 128,
+      "like_count": 10,
+      "comment_count": 2,
+      "url": "https://www.youtube.com/watch?v=RG5qK3J2fzs"
+    },
+    {
+      "id": "Fmz0Fp_j188",
+      "title": "Robots will be everywhere and you won’t notice - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-27T18:24:46Z",
+      "description": "",
+      "duration": "PT1M23S",
+      "view_count": 37806,
+      "like_count": 662,
+      "comment_count": 58,
+      "url": "https://www.youtube.com/watch?v=Fmz0Fp_j188"
+    },
+    {
+      "id": "qOfnhYx45o0",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-26T18:45:34Z",
+      "description": "",
+      "duration": "PT1M33S",
+      "view_count": 118948,
+      "like_count": 3401,
+      "comment_count": 142,
+      "url": "https://www.youtube.com/watch?v=qOfnhYx45o0"
+    },
+    {
+      "id": "STDkVQCNCBM",
+      "title": "Why are simple chores so hard for robots? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-24T18:40:18Z",
+      "description": "",
+      "duration": "PT2M9S",
+      "view_count": 41092,
+      "like_count": 730,
+      "comment_count": 30,
+      "url": "https://www.youtube.com/watch?v=STDkVQCNCBM"
+    },
+    {
+      "id": "Nm6s_3kwdZw",
+      "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-23T18:30:19Z",
+      "description": "",
+      "duration": "PT1M12S",
+      "view_count": 35942,
+      "like_count": 532,
+      "comment_count": 43,
+      "url": "https://www.youtube.com/watch?v=Nm6s_3kwdZw"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-29T00:40:14Z",
+    "count": 5
+  }
+}
