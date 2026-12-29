@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Matt Wolfe",
+    "tier": "news_tools",
+    "handle": "@mreflow",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UChpleBmo18P08aKCIgti38g"
+  },
+  "date": "2026-12-30",
+  "result": [
+    {
+      "id": "JvNhxEwfWo4",
+      "title": "Why I have mixed feelings about Anthropic...",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-29T19:04:50Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT1M27S",
+      "view_count": 4427,
+      "like_count": 197,
+      "comment_count": 29,
+      "url": "https://www.youtube.com/watch?v=JvNhxEwfWo4"
+    },
+    {
+      "id": "bEwEaXOyqTw",
+      "title": "A Little AI News, a Lot of Vibe Coding",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-29T02:22:35Z",
+      "description": "A Little AI News, a Lot of Vibe Coding\n\nWolf Simulator: https://github.com/mreflow/wolf-simulator/\nYouTuber Fighting Game: https://github.com/mreflow/neural-clash",
+      "duration": "PT4H35M21S",
+      "view_count": 31752,
+      "like_count": 268,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw"
+    },
+    {
+      "id": "KlnjMNbRzaQ",
+      "title": "The Most Powerful ChatGPT 6.3 Astra Prompts",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-28T15:16:20Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT54S",
+      "view_count": 19045,
+      "like_count": 480,
+      "comment_count": 22,
+      "url": "https://www.youtube.com/watch?v=KlnjMNbRzaQ"
+    },
+    {
+      "id": "q91oImliFYw",
+      "title": "I Tested An \"AI Travel Agent\" On My Business Trip",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-23T15:00:26Z",
+      "description": "I tested a free AI travel agent on the WORST travel week of my year… during CES in Las Vegas.\n\nHead to the link in the pinned comment to try @NavanEdge for yourself!\n\n#NavanEdge #AI #AITools #BusinessTravel\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT1M49S",
+      "view_count": 7711,
+      "like_count": 147,
+      "comment_count": 14,
+      "url": "https://www.youtube.com/watch?v=q91oImliFYw"
+    },
+    {
+      "id": "SIB2b2K161o",
+      "title": "This 3D-Printed “Arm” Is Freakishly Strong",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-22T19:35:10Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT48S",
+      "view_count": 18781,
+      "like_count": 487,
+      "comment_count": 10,
+      "url": "https://www.youtube.com/watch?v=SIB2b2K161o"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-29T22:16:29Z",
+    "count": 5
+  }
+}
