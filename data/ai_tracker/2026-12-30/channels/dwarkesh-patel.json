@@ -14,15 +14,27 @@
   "date": "2026-12-30",
   "result": [
     {
+      "id": "e6GHlIMnPZ4",
+      "title": "AI Labs Should Be Forced to Release Their Secret Models",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-29T23:10:53Z",
+      "description": "",
+      "duration": "PT1M32S",
+      "view_count": 8147,
+      "like_count": 214,
+      "comment_count": 25,
+      "url": "https://www.youtube.com/watch?v=e6GHlIMnPZ4"
+    },
+    {
       "id": "RG5qK3J2fzs",
       "title": "Why would we want robots to take our jobs? - Sergey Levine",
       "channel_title": "Dwarkesh Patel",
       "published_at": "2026-12-29T00:30:48Z",
       "description": "",
       "duration": "PT1M12S",
-      "view_count": 12859,
-      "like_count": 267,
-      "comment_count": 32,
+      "view_count": 15166,
+      "like_count": 301,
+      "comment_count": 39,
       "url": "https://www.youtube.com/watch?v=RG5qK3J2fzs"
     },
     {
@@ -32,9 +44,9 @@
       "published_at": "2026-12-27T18:24:46Z",
       "description": "",
       "duration": "PT1M23S",
-      "view_count": 41839,
-      "like_count": 722,
-      "comment_count": 62,
+      "view_count": 43945,
+      "like_count": 746,
+      "comment_count": 64,
       "url": "https://www.youtube.com/watch?v=Fmz0Fp_j188"
     },
     {
@@ -44,9 +56,9 @@
       "published_at": "2026-12-26T18:45:34Z",
       "description": "",
       "duration": "PT1M33S",
-      "view_count": 161165,
-      "like_count": 4570,
-      "comment_count": 195,
+      "view_count": 181204,
+      "like_count": 5132,
+      "comment_count": 211,
       "url": "https://www.youtube.com/watch?v=qOfnhYx45o0"
     },
     {
@@ -56,27 +68,15 @@
       "published_at": "2026-12-24T18:40:18Z",
       "description": "",
       "duration": "PT2M9S",
-      "view_count": 44958,
-      "like_count": 794,
-      "comment_count": 32,
+      "view_count": 47274,
+      "like_count": 831,
+      "comment_count": 34,
       "url": "https://www.youtube.com/watch?v=STDkVQCNCBM"
-    },
-    {
-      "id": "Nm6s_3kwdZw",
-      "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
-      "channel_title": "Dwarkesh Patel",
-      "published_at": "2026-12-23T18:30:19Z",
-      "description": "",
-      "duration": "PT1M12S",
-      "view_count": 36819,
-      "like_count": 552,
-      "comment_count": 42,
-      "url": "https://www.youtube.com/watch?v=Nm6s_3kwdZw"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-29T22:16:24Z",
+    "generated_at": "2026-12-30T12:02:14Z",
     "count": 5
   }
 }
