@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2026-12-31",
+  "result": [
+    {
+      "id": "e6GHlIMnPZ4",
+      "title": "AI Labs Should Be Forced to Release Their Secret Models",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-29T23:10:53Z",
+      "description": "",
+      "duration": "PT1M32S",
+      "view_count": 10468,
+      "like_count": 259,
+      "comment_count": 37,
+      "url": "https://www.youtube.com/watch?v=e6GHlIMnPZ4"
+    },
+    {
+      "id": "RG5qK3J2fzs",
+      "title": "Why would we want robots to take our jobs? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-29T00:30:48Z",
+      "description": "",
+      "duration": "PT1M12S",
+      "view_count": 16350,
+      "like_count": 323,
+      "comment_count": 41,
+      "url": "https://www.youtube.com/watch?v=RG5qK3J2fzs"
+    },
+    {
+      "id": "Fmz0Fp_j188",
+      "title": "Robots will be everywhere and you won’t notice - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-27T18:24:46Z",
+      "description": "",
+      "duration": "PT1M23S",
+      "view_count": 45202,
+      "like_count": 765,
+      "comment_count": 68,
+      "url": "https://www.youtube.com/watch?v=Fmz0Fp_j188"
+    },
+    {
+      "id": "qOfnhYx45o0",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-26T18:45:34Z",
+      "description": "",
+      "duration": "PT1M33S",
+      "view_count": 193973,
+      "like_count": 5499,
+      "comment_count": 238,
+      "url": "https://www.youtube.com/watch?v=qOfnhYx45o0"
+    },
+    {
+      "id": "STDkVQCNCBM",
+      "title": "Why are simple chores so hard for robots? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-24T18:40:18Z",
+      "description": "",
+      "duration": "PT2M9S",
+      "view_count": 48846,
+      "like_count": 858,
+      "comment_count": 34,
+      "url": "https://www.youtube.com/watch?v=STDkVQCNCBM"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-30T22:14:46Z",
+    "count": 5
+  }
+}
