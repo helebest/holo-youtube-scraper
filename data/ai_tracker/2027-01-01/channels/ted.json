@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "TED",
+    "tier": "tier1_forum",
+    "handle": "@TED",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCAuUUnT6oDeKwE6v1NGQxug"
+  },
+  "date": "2027-01-01",
+  "result": [
+    {
+      "id": "4hmZx4gv4Ro",
+      "title": "The best time to address homelessness? Before it happens. #TEDTalks",
+      "channel_title": "TED",
+      "published_at": "2026-12-31T18:00:31Z",
+      "description": "Homelessness can feel like an issue that’s too big and complicated to fix, something we've learned to walk past. Jen Loving, who leads the nonprofit Destination: Home, has spent her entire life proving that mindset is wrong. She shows why we must stop waiting until someone is pushed outside before intervening — and introduces Right at Home, a proven model helping communities across the US keep people from becoming homeless in the first place. (This ambitious idea is part of The Audacious Project, TED's initiative to inspire and fund global change.)",
+      "duration": "PT1M42S",
+      "view_count": 1597,
+      "like_count": 132,
+      "comment_count": 11,
+      "url": "https://www.youtube.com/watch?v=4hmZx4gv4Ro"
+    },
+    {
+      "id": "BydWNvvUuqA",
+      "title": "How to Build a Reputation That Gets You Job Referrals | Stephen Oommen | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-31T16:00:19Z",
+      "description": "In a job market where AI filters out resumes, floods hiring teams' inboxes and makes it hard to tell who's even real, a personal referral can go a long way. So how do you get one? Reputation expert Stephen Oommen breaks down what people who consistently get referred have in common — and shares a simple question that could unlock the network that's been right in front of you all along. (Recorded at TEDxUNYP on March 7, 2026) \n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/stephenoommen\n\nhttps://youtu.be/BydWNvvUuqA\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Business",
+      "duration": "PT16M48S",
+      "view_count": 13250,
+      "like_count": 189,
+      "comment_count": 11,
+      "url": "https://www.youtube.com/watch?v=BydWNvvUuqA"
+    },
+    {
+      "id": "Wm_ty0r23iU",
+      "title": "I Created a Fake Philosopher — and Fooled the World | Andrea Colamedici | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-30T16:00:27Z",
+      "description": "In 2025, Italian publisher Andrea Colamedici released a book by a little-known philosopher from Hong Kong. Critics praised it, newspapers interviewed its author and some called it the book of the year. There was just one catch: the author didn't exist. Colamedici had invented him and written the book in dialogue with AI. In this witty yet thought-provoking talk, he reveals what his experiment taught him about truth in the age of AI, and why we must keep thinking for ourselves in a world designed to think for us.\n (Recorded at TEDAI Vienna 2026 on October 30, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/andreacolamedici\n\nhttps://youtu.be/Wm_ty0r23iU\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #AI",
+      "duration": "PT13M46S",
+      "view_count": 54533,
+      "like_count": 306,
+      "comment_count": 31,
+      "url": "https://www.youtube.com/watch?v=Wm_ty0r23iU"
+    },
+    {
+      "id": "lH4EOcF4ygI",
+      "title": "If hearing your voice in a video makes you cringe, this might be the reason #TEDTalks",
+      "channel_title": "TED",
+      "published_at": "2026-12-29T18:00:14Z",
+      "description": "Your voice is indistinguishable from how other people see you, but your relationship with it is far from obvious. Rébecca Kleinberger studies how we use and understand our voices and the voices of others. She explains why you may not like the sound of your own voice on recordings, the differences between your outward, inward and inner voices -- and the extraordinary things you communicate without being aware of it.",
+      "duration": "PT1M31S",
+      "view_count": 22684,
+      "like_count": 592,
+      "comment_count": 12,
+      "url": "https://www.youtube.com/watch?v=lH4EOcF4ygI"
+    },
+    {
+      "id": "cHFcKnrlDh8",
+      "title": "What Countries with Young Democracies Can Teach the World | Janelle A.N. Persaud | TED",
+      "channel_title": "TED",
+      "published_at": "2026-12-29T16:00:38Z",
+      "description": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that's exactly why the world's most established democracies should listen to countries like hers. She explores what it takes for young democracies to thrive, offering insights on where democracy bends, where it breaks and how to shape it. (Followed by a short Q&A with TED’s Kelly Stoetzel) (Recorded at TED Democracy Philadelphia on June 13, 2026)\n\nJoin us in person at a TED conference: https://tedtalks.social/events\nBecome a TED Member to support our mission: https://ted.com/membership\nSubscribe to a TED newsletter: https://ted.com/newsletters\n\nFollow TED! \nInstagram: https://www.instagram.com/ted\nLinkedIn: https://www.linkedin.com/company/ted-conferences\nTikTok: https://www.tiktok.com/@tedtoks\nFacebook: https://facebook.com/TED\nX: https://www.twitter.com/TEDTalks\n\nThe TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content. Look for videos on Technology, Entertainment and Design as well as science, business, global issues, the arts and more. Visit https://TED.com for our entire library, transcripts, translations and personalized recommendations.\n\nWatch more: https://go.ted.com/janelleanpersaud\n\nhttps://youtu.be/cHFcKnrlDh8\n\nTED videos may be used for non-commercial purposes under a Creative Commons License, Attribution–Non Commercial–No Derivatives (or the CC BY – NC – ND 4.0 International) and in accordance with the TED Talks Usage Policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy. For more information on using TED for commercial purposes (e.g. employee learning, in a film or online course), submit a request at https://media-requests.ted.com\n\n#TED #TEDTalks #Democracy",
+      "duration": "PT11M37S",
+      "view_count": 54030,
+      "like_count": 191,
+      "comment_count": 21,
+      "url": "https://www.youtube.com/watch?v=cHFcKnrlDh8"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-31T21:58:46Z",
+    "count": 5
+  }
+}

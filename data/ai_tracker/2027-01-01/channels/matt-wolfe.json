@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Matt Wolfe",
+    "tier": "news_tools",
+    "handle": "@mreflow",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UChpleBmo18P08aKCIgti38g"
+  },
+  "date": "2027-01-01",
+  "result": [
+    {
+      "id": "rv4Y7M4uGGs",
+      "title": "My Biggest 2027 AI Prediction",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-31T15:00:08Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT51S",
+      "view_count": 3986,
+      "like_count": 121,
+      "comment_count": 11,
+      "url": "https://www.youtube.com/watch?v=rv4Y7M4uGGs"
+    },
+    {
+      "id": "gUOe-SmydV8",
+      "title": "AI News + Vibe Coding Games With Chat",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-31T02:40:45Z",
+      "description": "AI News + Vibe Coding Games With Chat\n\nZombie Game: https://github.com/mreflow/deadfall-game\nWolf Simulator: https://github.com/mreflow/wolf-simulator",
+      "duration": "PT3H31M23S",
+      "view_count": 17858,
+      "like_count": 134,
+      "comment_count": 9,
+      "url": "https://www.youtube.com/watch?v=gUOe-SmydV8"
+    },
+    {
+      "id": "5Tkm88jI2ZY",
+      "title": "How I Learned A New Language With AI",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-30T22:03:54Z",
+      "description": "I built a virtual restaurant in Mexico to practice speaking Spanish, and the entire experience is powered by @OpenAI  new voice model, GPT-Live 1.2.\n\nIt can now see you or your screen, better understand you in noisy environments, and even give you extra time to think before responding.\n\nWith 10 new voices to choose from, developers can now build more natural, real-time voice AI experiences through OpenAI's API.\n\n🔗 Head to the link in the pinned comment to check out GPT-Live 1.2!\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT1M47S",
+      "view_count": 6064,
+      "like_count": 219,
+      "comment_count": 16,
+      "url": "https://www.youtube.com/watch?v=5Tkm88jI2ZY"
+    },
+    {
+      "id": "JvNhxEwfWo4",
+      "title": "Why I have mixed feelings about Anthropic...",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-29T19:04:50Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT1M27S",
+      "view_count": 28642,
+      "like_count": 636,
+      "comment_count": 123,
+      "url": "https://www.youtube.com/watch?v=JvNhxEwfWo4"
+    },
+    {
+      "id": "bEwEaXOyqTw",
+      "title": "A Little AI News, a Lot of Vibe Coding",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-29T02:22:35Z",
+      "description": "A Little AI News, a Lot of Vibe Coding\n\nWolf Simulator: https://github.com/mreflow/wolf-simulator/\nYouTuber Fighting Game: https://github.com/mreflow/neural-clash",
+      "duration": "PT4H35M21S",
+      "view_count": 36052,
+      "like_count": 287,
+      "comment_count": 18,
+      "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-31T21:58:50Z",
+    "count": 5
+  }
+}

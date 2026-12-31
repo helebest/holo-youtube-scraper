@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Dwarkesh Patel",
+    "tier": "tier1_kol_interview",
+    "handle": "@dwarkeshpatel",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  "date": "2027-01-01",
+  "result": [
+    {
+      "id": "DOPeobaeRp4",
+      "title": "How could AI discover new laws of physics? - Terence Tao",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-31T16:30:19Z",
+      "description": "",
+      "duration": "PT1M56S",
+      "view_count": 4283,
+      "like_count": 178,
+      "comment_count": 1,
+      "url": "https://www.youtube.com/watch?v=DOPeobaeRp4"
+    },
+    {
+      "id": "e6GHlIMnPZ4",
+      "title": "AI Labs Should Be Forced to Release Their Secret Models",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-29T23:10:53Z",
+      "description": "",
+      "duration": "PT1M32S",
+      "view_count": 12138,
+      "like_count": 289,
+      "comment_count": 39,
+      "url": "https://www.youtube.com/watch?v=e6GHlIMnPZ4"
+    },
+    {
+      "id": "RG5qK3J2fzs",
+      "title": "Why would we want robots to take our jobs? - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-29T00:30:48Z",
+      "description": "",
+      "duration": "PT1M12S",
+      "view_count": 17826,
+      "like_count": 350,
+      "comment_count": 45,
+      "url": "https://www.youtube.com/watch?v=RG5qK3J2fzs"
+    },
+    {
+      "id": "Fmz0Fp_j188",
+      "title": "Robots will be everywhere and you won’t notice - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-27T18:24:46Z",
+      "description": "",
+      "duration": "PT1M23S",
+      "view_count": 49006,
+      "like_count": 813,
+      "comment_count": 78,
+      "url": "https://www.youtube.com/watch?v=Fmz0Fp_j188"
+    },
+    {
+      "id": "qOfnhYx45o0",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "channel_title": "Dwarkesh Patel",
+      "published_at": "2026-12-26T18:45:34Z",
+      "description": "",
+      "duration": "PT1M33S",
+      "view_count": 220970,
+      "like_count": 6317,
+      "comment_count": 281,
+      "url": "https://www.youtube.com/watch?v=qOfnhYx45o0"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2026-12-31T21:58:45Z",
+    "count": 5
+  }
+}
