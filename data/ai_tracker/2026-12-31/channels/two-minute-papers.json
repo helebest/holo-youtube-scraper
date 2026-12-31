@@ -14,13 +14,25 @@
   "date": "2026-12-31",
   "result": [
     {
+      "id": "wcggb08BiX4",
+      "title": "What Is Claude Doing On Your Computer?",
+      "channel_title": "Two Minute Papers",
+      "published_at": "2026-12-31T10:15:08Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nSources:\nhttps://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md\nhttps://thereallo.dev/blog/claude-code-prompt-steganography\nhttps://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366\nhttps://www.anthropic.com/company\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "duration": "PT5M1S",
+      "view_count": 10497,
+      "like_count": 1099,
+      "comment_count": 284,
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+    },
+    {
       "id": "i7cGwjQCk64",
       "title": "This is what AI should be doing",
       "channel_title": "Two Minute Papers",
       "published_at": "2026-12-26T09:19:22Z",
       "description": "",
       "duration": "PT32S",
-      "view_count": 2244,
+      "view_count": 2322,
       "like_count": 14,
       "comment_count": 5,
       "url": "https://www.youtube.com/watch?v=i7cGwjQCk64"
@@ -32,9 +44,9 @@
       "published_at": "2026-12-26T07:06:07Z",
       "description": "",
       "duration": "PT31S",
-      "view_count": 19390,
-      "like_count": 254,
-      "comment_count": 21,
+      "view_count": 20068,
+      "like_count": 265,
+      "comment_count": 22,
       "url": "https://www.youtube.com/watch?v=gizPI5W0L4g"
     },
     {
@@ -44,8 +56,8 @@
       "published_at": "2026-12-24T19:59:42Z",
       "description": "",
       "duration": "PT32S",
-      "view_count": 20949,
-      "like_count": 247,
+      "view_count": 21544,
+      "like_count": 261,
       "comment_count": 34,
       "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c"
     },
@@ -56,27 +68,15 @@
       "published_at": "2026-12-24T16:44:59Z",
       "description": "",
       "duration": "PT44S",
-      "view_count": 7506,
+      "view_count": 7570,
       "like_count": 88,
       "comment_count": 7,
       "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ"
-    },
-    {
-      "id": "DUvM458rSL4",
-      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-      "channel_title": "Two Minute Papers",
-      "published_at": "2026-12-22T17:09:08Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "duration": "PT7M58S",
-      "view_count": 130968,
-      "like_count": 2319,
-      "comment_count": 151,
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-30T22:14:48Z",
+    "generated_at": "2026-12-31T12:32:07Z",
     "count": 5
   }
 }

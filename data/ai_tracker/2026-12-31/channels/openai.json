@@ -14,15 +14,27 @@
   "date": "2026-12-31",
   "result": [
     {
+      "id": "jL8TOX4IxLQ",
+      "title": "Preview iOS apps in Codex Cloud",
+      "channel_title": "OpenAI",
+      "published_at": "2026-12-30T22:48:47Z",
+      "description": "You can now prototype and preview iPhone apps from your iPhone. \n\nOn desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.\n\nPreviews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building.",
+      "duration": "PT15S",
+      "view_count": 47429,
+      "like_count": 750,
+      "comment_count": 61,
+      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
+    },
+    {
       "id": "0R96QvzoPfI",
       "title": "Get the most out of GPT-6.3 Astra",
       "channel_title": "OpenAI",
       "published_at": "2026-12-24T17:00:02Z",
       "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website.\n\nOn Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan.\n\nLearn more about GPT‑6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
       "duration": "PT3M43S",
-      "view_count": 268997,
-      "like_count": 3462,
-      "comment_count": 412,
+      "view_count": 271536,
+      "like_count": 3493,
+      "comment_count": 415,
       "url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
     },
     {
@@ -32,9 +44,9 @@
       "published_at": "2026-12-23T20:25:21Z",
       "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/",
       "duration": "PT1H",
-      "view_count": 38899,
-      "like_count": 581,
-      "comment_count": 135,
+      "view_count": 39386,
+      "like_count": 588,
+      "comment_count": 136,
       "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
     },
     {
@@ -44,8 +56,8 @@
       "published_at": "2026-12-23T19:01:17Z",
       "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.\n\n🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s.\n💻 Theorem verified over 100 open-source projects for memory safety.\n🌎 Accordance expanded its tax library to cover more than 169 jurisdictions.\n🎬 Descript brought video editing to ChatGPT via MCP.\n\nYour turn. What did you ship?",
       "duration": "PT1M",
-      "view_count": 8304,
-      "like_count": 123,
+      "view_count": 8410,
+      "like_count": 125,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU"
     },
@@ -56,27 +68,15 @@
       "published_at": "2026-12-22T21:00:18Z",
       "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
       "duration": "PT53S",
-      "view_count": 67742,
-      "like_count": 747,
-      "comment_count": 96,
+      "view_count": 68453,
+      "like_count": 752,
+      "comment_count": 97,
       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
-    },
-    {
-      "id": "LTjFyjJPhA0",
-      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
-      "channel_title": "OpenAI",
-      "published_at": "2026-12-22T19:48:07Z",
-      "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models.\n\nRead the full story: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
-      "duration": "PT1M",
-      "view_count": 29598,
-      "like_count": 247,
-      "comment_count": 32,
-      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-30T22:14:50Z",
+    "generated_at": "2026-12-31T12:32:09Z",
     "count": 5
   }
 }
