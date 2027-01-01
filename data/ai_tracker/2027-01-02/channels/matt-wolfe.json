@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "task": "ai_tracker",
+  "mode": "latest_full",
+  "channel": {
+    "name": "Matt Wolfe",
+    "tier": "news_tools",
+    "handle": "@mreflow",
+    "channel_id": null,
+    "status": "active",
+    "enabled": true,
+    "resolved_channel_id": "UChpleBmo18P08aKCIgti38g"
+  },
+  "date": "2027-01-02",
+  "result": [
+    {
+      "id": "djqWBt0TY1A",
+      "title": "AI News: Anthropic Really Messed This Up",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2027-01-01T16:00:25Z",
+      "description": "Here's the AI News you probably missed\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\nResources From Today's Video:\nClaude Desktop Tracking: https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic\nUmber Finch Investigation: https://objective-see.org/blog/blog_0x8B.html\nOffline Test Results: https://x.com/wildvariable01/status/2137028909870858703\nAnthropic’s Disclosure: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nToken Gremlin: https://x.com/tokengremlin/status/2137328450562380045\nJen Zhu Scott: https://x.com/jenzhuscott/status/2137284360814678178\nMy Spyware Test: https://www.youtube.com/watch?v=bEwEaXOyqTw&t=3877s\nAddy Osmani’s Apology: https://x.com/addyosmani/status/2137782466043654191\nPrivacy Lawsuit: https://www.hallattorneys.com/dockets/anthropic\nAnthropic Refund Dispute: https://x.com/victortaelin/status/2138069426578805175\nTaelin’s Refund Request: https://x.com/VictorTaelin/status/2138069820495086032\nTaelin’s Follow-Up: https://x.com/VictorTaelin/status/2138070996611645870\nAI Research Restrictions: https://www.anthropic.com/news/expanding-safeguards-ai-research\nGary Marcus: https://x.com/garymarcus/status/2137526178978156644\nClaudeBot Web Crawling: https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler\nDario’s Security Proposal: https://x.com/darioamodei/status/2138418069097906601\nTeknium’s Reaction: https://x.com/teknium/status/2137901087164379480\nLydia’s Reply: https://www.youtube.com/watch?v=gUOe-SmydV8&t=562s\nClaude 5.6: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nMy Claude Review: https://www.youtube.com/watch?v=JZEhiOPv0Fs\nClaude 3D Builds: https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds\nSpaceX Training Report: https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html\nSpaceX Compute Deal: https://www.anthropic.com/news/higher-limits-spacex\nGrok 5 Beta: https://spacexsi.com/news/grok-5\nMusk’s Grok Benchmarks: https://x.com/elonmusk/status/2138440381725319215\nCodex iPhone Apps: https://x.com/OpenAIDevs/status/2137619257206976604\nCodex Preview Requirements: https://x.com/OpenAIDevs/status/2137619269257191865\nApple Xcode: https://developer.apple.com/xcode/\nApp Store Review: https://developer.apple.com/app-store/review/\nGPT-Ada: https://openai.com/index/next-generation-game-development/\nMy CRITTERZ Demo: https://www.youtube.com/watch?v=e_MSUMAZ3B0&t=532s\nClaude Saved Logins: https://x.com/claudeai/status/2135407515081064800\nSkydive for Windows: https://x.com/ChatGPT/status/2134029835479499198\nSkydive Mac Demo: https://www.youtube.com/watch?v=shv234jzvXY\nOpenAI Stereo Sound: https://x.com/OpenAIDevs/status/2135893530501685493\nSound Generation Availability: https://x.com/OpenAIDevs/status/2135893554274898085\nQwen Image 3.5: https://qwen.ai/blog?id=qwen-image-3.5\nDrivingBench: https://drivingbench.com/\nAstra Driving Test: https://drivingbench.com/trace/gpt-6-astra/2/\nGemini Driving Test: https://drivingbench.com/trace/v2/gemini-4-carbon/3/\n1X NEO Deliveries: https://www.1x.tech/discover/1x-delivery-update\nOptimus Soccer: https://x.com/Tesla/status/2138675713834365309\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nTime Stamps:\n0:00 Intro\n0:47 Why Everyone’s Mad at Anthropic\n7:55 Claude Opus 5.6 and Sonnet 5.6\n10:11 Did SpaceX Use Claude to Train Grok?\n11:16 Grok 5 Beta\n12:33 Build iPhone Apps With Codex\n14:14 GPT-Ada and CRITTERZ\n14:41 Claude Can Save Your Logins\n15:04 ChatGPT Skydive on Windows\n15:29 ChatGPT and Codex Get Stereo Sound\n15:54 Qwen Image 3.5\n16:15 DrivingBench Puts AI Behind the Wheel\n16:37 1X Starts Delivering NEO Robots\n16:55 Tesla Optimus Plays Soccer\n17:07 Final thoughts",
+      "duration": "PT18M9S",
+      "view_count": 48525,
+      "like_count": 1466,
+      "comment_count": 160,
+      "url": "https://www.youtube.com/watch?v=djqWBt0TY1A"
+    },
+    {
+      "id": "gkcx22Z7lqs",
+      "title": "I Used Photoshop With NO HANDS",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2027-01-01T14:01:49Z",
+      "description": "I made my next YouTube thumbnail in Photoshop without touching my mouse ONCE. \n\nWith @OpenAI new Skydive feature, you can control your computer just by talking to ChatGPT. You can even interrupt it and change your mind while it’s working.\n\nSkydive is available through the ChatGPT desktop app for Mac on select plans.\n\n🔗 Head to the link in the pinned comment to try Skydive for yourself!\n\n#OpenAI #ChatGPT #Skydive #AI #AITools #technology \n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\nResources From Today's Video:\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nTime Stamps:",
+      "duration": "PT1M19S",
+      "view_count": 4609,
+      "like_count": 142,
+      "comment_count": 15,
+      "url": "https://www.youtube.com/watch?v=gkcx22Z7lqs"
+    },
+    {
+      "id": "rv4Y7M4uGGs",
+      "title": "My Biggest 2027 AI Prediction",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-31T15:00:08Z",
+      "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT51S",
+      "view_count": 15046,
+      "like_count": 237,
+      "comment_count": 18,
+      "url": "https://www.youtube.com/watch?v=rv4Y7M4uGGs"
+    },
+    {
+      "id": "gUOe-SmydV8",
+      "title": "AI News + Vibe Coding Games With Chat",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-31T02:40:45Z",
+      "description": "AI News + Vibe Coding Games With Chat\n\nZombie Game: https://github.com/mreflow/deadfall-game\nWolf Simulator: https://github.com/mreflow/wolf-simulator",
+      "duration": "PT3H31M23S",
+      "view_count": 21271,
+      "like_count": 146,
+      "comment_count": 13,
+      "url": "https://www.youtube.com/watch?v=gUOe-SmydV8"
+    },
+    {
+      "id": "5Tkm88jI2ZY",
+      "title": "How I Learned A New Language With AI",
+      "channel_title": "Matt Wolfe",
+      "published_at": "2026-12-30T22:03:54Z",
+      "description": "I built a virtual restaurant in Mexico to practice speaking Spanish, and the entire experience is powered by @OpenAI  new voice model, GPT-Live 1.2.\n\nIt can now see you or your screen, better understand you in noisy environments, and even give you extra time to think before responding.\n\nWith 10 new voices to choose from, developers can now build more natural, real-time voice AI experiences through OpenAI's API.\n\n🔗 Head to the link in the pinned comment to check out GPT-Live 1.2!\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "duration": "PT1M47S",
+      "view_count": 8226,
+      "like_count": 284,
+      "comment_count": 19,
+      "url": "https://www.youtube.com/watch?v=5Tkm88jI2ZY"
+    }
+  ],
+  "error": null,
+  "meta": {
+    "generated_at": "2027-01-01T22:21:02Z",
+    "count": 5
+  }
+}
