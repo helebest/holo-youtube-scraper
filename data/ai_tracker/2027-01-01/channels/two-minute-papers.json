@@ -20,9 +20,9 @@
       "published_at": "2026-12-31T10:15:08Z",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nSources:\nhttps://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md\nhttps://thereallo.dev/blog/claude-code-prompt-steganography\nhttps://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366\nhttps://www.anthropic.com/company\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "duration": "PT5M1S",
-      "view_count": 108866,
-      "like_count": 3251,
-      "comment_count": 711,
+      "view_count": 177169,
+      "like_count": 4282,
+      "comment_count": 917,
       "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
     },
     {
@@ -32,7 +32,7 @@
       "published_at": "2026-12-26T09:19:22Z",
       "description": "",
       "duration": "PT32S",
-      "view_count": 2360,
+      "view_count": 2403,
       "like_count": 14,
       "comment_count": 5,
       "url": "https://www.youtube.com/watch?v=i7cGwjQCk64"
@@ -44,9 +44,9 @@
       "published_at": "2026-12-26T07:06:07Z",
       "description": "",
       "duration": "PT31S",
-      "view_count": 20324,
-      "like_count": 273,
-      "comment_count": 22,
+      "view_count": 20572,
+      "like_count": 278,
+      "comment_count": 21,
       "url": "https://www.youtube.com/watch?v=gizPI5W0L4g"
     },
     {
@@ -56,7 +56,7 @@
       "published_at": "2026-12-24T19:59:42Z",
       "description": "",
       "duration": "PT32S",
-      "view_count": 21962,
+      "view_count": 22152,
       "like_count": 267,
       "comment_count": 34,
       "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c"
@@ -68,7 +68,7 @@
       "published_at": "2026-12-24T16:44:59Z",
       "description": "",
       "duration": "PT44S",
-      "view_count": 7611,
+      "view_count": 7650,
       "like_count": 89,
       "comment_count": 7,
       "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ"
@@ -76,7 +76,7 @@
   ],
   "error": null,
   "meta": {
-    "generated_at": "2026-12-31T21:58:46Z",
+    "generated_at": "2027-01-01T12:59:35Z",
     "count": 5
   }
 }
