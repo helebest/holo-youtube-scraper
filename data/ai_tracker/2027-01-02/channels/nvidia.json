@@ -20,8 +20,8 @@
       "published_at": "2026-12-30T17:24:21Z",
       "description": "Experience the future of AI, from work to play, with NVIDIA at #CES2027.\n\nJanuary 5–9. See what’s ahead: nvidia.com/en-us/events/ces",
       "duration": "PT24S",
-      "view_count": 5827,
-      "like_count": 168,
+      "view_count": 6341,
+      "like_count": 184,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc"
     },
@@ -32,8 +32,8 @@
       "published_at": "2026-12-29T19:32:04Z",
       "description": "We caught up with Planet Labs Chief Technologist & VP of Spacecraft Kiruthika Devaraj to talk space, AI, and life outside of work.\n\nWatch the full interview on Instagram: https://nvda.ws/4BYQCSv",
       "duration": "PT33S",
-      "view_count": 3246,
-      "like_count": 78,
+      "view_count": 3457,
+      "like_count": 79,
       "comment_count": 7,
       "url": "https://www.youtube.com/watch?v=sdt2k-hHrSE"
     },
@@ -44,8 +44,8 @@
       "published_at": "2026-12-18T15:08:00Z",
       "description": "💚",
       "duration": "PT8S",
-      "view_count": 17993,
-      "like_count": 607,
+      "view_count": 18093,
+      "like_count": 609,
       "comment_count": 64,
       "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA"
     },
@@ -56,8 +56,8 @@
       "published_at": "2026-12-17T14:00:04Z",
       "description": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins.\n\nNebius and Dassault Systèmes explore what AI factories can learn from aircraft design on the NVIDIA AI Podcast.",
       "duration": "PT37S",
-      "view_count": 5638,
-      "like_count": 189,
+      "view_count": 5681,
+      "like_count": 190,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
     },
@@ -68,15 +68,15 @@
       "published_at": "2026-12-17T11:00:10Z",
       "description": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassault Systèmes at GTC Berlin to explore AI factory economics, from virtual twins and simulation to reliable infrastructure and accelerated engineering.\n\nDiscover what AI factories can learn from aircraft design, how Nebius approaches performance and capacity utilization, and how Dassault Systèmes uses AI companions to help engineers explore more design possibilities. Plus, hear how NVIDIA Vera Rubin opens opportunities to optimize power, cooling, and AI output.\n\nThis is the 12-minute best-moments edit. The full-length episode is on your favorite podcast platform! \n\nIn this episode:\n00:00 Introduction: Turning Electrons Into Intelligence\n00:24 What AI Factories Can Learn From Aircraft Design\n01:53 Building Reliable AI Infrastructure With Nebius\n02:31 Designing AI Factories With Virtual Twins\n04:21 The Economics of Bringing AI Capacity Online\n05:34 Unlocking Engineering Innovation With Accelerated Computing\n07:27 How AI Companions Transform Engineering\n09:45 Optimizing AI Factory Output With Vera Rubin\n10:30 Closing: From Design to Operation\n\nGuests\nMarc Boroditsky; Chief Revenue Officer, Nebius\nStéphane Sireau; VP, High-Tech Industry, Dassault Systèmes\n\nExplore more insights from Dassault Systèmes and Nebius in their GTC Berlin sessions:\nhttps://www.nvidia.com/en-us/on-demand/session/gtcberlin26-sb61241/?ncid=so-yout-952610 \nhttps://www.nvidia.com/en-us/on-demand/session/gtcberlin26-sb61134/?ncid=so-yout-893254",
       "duration": "PT11M10S",
-      "view_count": 10612,
-      "like_count": 105,
+      "view_count": 10807,
+      "like_count": 106,
       "comment_count": 0,
       "url": "https://www.youtube.com/watch?v=KopRwfR2RJg"
     }
   ],
   "error": null,
   "meta": {
-    "generated_at": "2027-01-01T22:21:00Z",
+    "generated_at": "2027-01-02T11:38:22Z",
     "count": 5
   }
 }
